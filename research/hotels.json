@@ -1,0 +1,827 @@
+{
+  "hotels": [
+    {
+      "id": "four-seasons-riyadh-kingdom-centre",
+      "name": "فورسيزونز الرياض في مركز المملكة",
+      "region": "الرياض",
+      "city": "الرياض",
+      "lat": 24.7136,
+      "lng": 46.6753,
+      "stars": 5,
+      "summary": "فندق فاخر داخل برج المملكة الشهير في العاصمة، يجمع التراث السعودي والفخامة العصرية بحسب موقعه الرسمي.",
+      "amenities": [
+        "سبا",
+        "مطاعم"
+      ],
+      "officialUrl": "https://www.fourseasons.com/ar/riyadh/",
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Kingdom_Centre_Tower_%28xiquinhosilva%29_-_Flickr.jpg/500px-Kingdom_Centre_Tower_%28xiquinhosilva%29_-_Flickr.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260902093116",
+          "author": "Xiquinho Silva",
+          "license": "CC BY (شرط النسب كما في صفحة الملف)",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kingdom_Centre_Tower_(xiquinhosilva)_-_Flickr.jpg"
+        }
+      ],
+      "sources": [
+        {
+          "name": "الموقع الرسمي",
+          "url": "https://www.fourseasons.com/ar/riyadh/"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "ritz-carlton-riyadh",
+      "name": "الريتز كارلتون الرياض",
+      "region": "الرياض",
+      "city": "الرياض",
+      "lat": 24.6656,
+      "lng": 46.6287,
+      "stars": 5,
+      "summary": "فندق خمس نجوم وسط حدائق واسعة قرب مركز الملك عبدالعزيز الدولي للمؤتمرات بحسب موقعه الرسمي.",
+      "amenities": [
+        "مسبح داخلي",
+        "نادي صحي",
+        "مطاعم",
+        "قاعات فعاليات"
+      ],
+      "officialUrl": "https://www.ritzcarlton.com/ar/hotels/ruhrz-the-ritz-carlton-riyadh/overview/",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي",
+          "url": "https://www.ritzcarlton.com/ar/hotels/ruhrz-the-ritz-carlton-riyadh/overview/"
+        },
+        {
+          "name": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/Category:Ritz-Carlton,_Riyadh"
+        }
+      ],
+      "coordNote": "من إحداثيات تصنيف Wikimedia Commons للفندق"
+    },
+    {
+      "id": "fairmont-riyadh",
+      "name": "فيرمونت الرياض",
+      "region": "الرياض",
+      "city": "الرياض",
+      "lat": 24.7136,
+      "lng": 46.6753,
+      "stars": 5,
+      "summary": "فندق خمس نجوم في بوابة الأعمال قرب مطار الملك خالد بحسب أكور.",
+      "amenities": [
+        "مسبح داخلي",
+        "سبا",
+        "مركز لياقة",
+        "مطاعم"
+      ],
+      "officialUrl": "https://www.fairmont.com/ar/hotels/riyadh/fairmont-riyadh.html",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي",
+          "url": "https://www.fairmont.com/ar/hotels/riyadh/fairmont-riyadh.html"
+        },
+        {
+          "name": "أكور ALL",
+          "url": "https://all.accor.com/hotel/A7X6/index.ar.shtml"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "intercontinental-riyadh",
+      "name": "إنتركونتيننتال الرياض",
+      "region": "الرياض",
+      "city": "الرياض",
+      "lat": 24.7136,
+      "lng": 46.6753,
+      "stars": 5,
+      "summary": "فندق وسط حدائق مورقة على طريق الملك سعود قرب برج المملكة والدرعية والمتحف الوطني بحسب IHG.",
+      "amenities": [
+        "مسبح",
+        "سبا",
+        "مطاعم",
+        "واي فاي"
+      ],
+      "officialUrl": "https://www.ihg.com/intercontinental/hotels/ae/ar/riyadh/ruhha/hoteldetail",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي IHG",
+          "url": "https://www.ihg.com/intercontinental/hotels/ae/ar/riyadh/ruhha/hoteldetail"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "hyatt-regency-riyadh-olaya",
+      "name": "حياة ريجنسي الرياض العليا",
+      "region": "الرياض",
+      "city": "الرياض",
+      "lat": 24.7136,
+      "lng": 46.6753,
+      "stars": 5,
+      "summary": "فندق خمس نجوم على شارع العليا قرب التحلية ومركز الملك عبدالله المالي بحسب حياة.",
+      "amenities": [],
+      "officialUrl": "https://www.hyatt.com/hyatt-regency/ar-AE/ruhhr-hyatt-regency-riyadh-olaya",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي",
+          "url": "https://www.hyatt.com/hyatt-regency/ar-AE/ruhhr-hyatt-regency-riyadh-olaya"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "rosewood-jeddah",
+      "name": "روزوود جدة",
+      "region": "مكة المكرمة",
+      "city": "جدة",
+      "lat": 21.4858,
+      "lng": 39.1925,
+      "stars": null,
+      "summary": "فندق على كورنيش جدة يطل على البحر الأحمر بحسب موقعه الرسمي.",
+      "amenities": [
+        "مطاعم",
+        "مرافق عافية"
+      ],
+      "officialUrl": "https://www.rosewoodhotels.com/ar/jeddah/default",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي",
+          "url": "https://www.rosewoodhotels.com/ar/jeddah/default"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "waldorf-astoria-jeddah-qasr-al-sharq",
+      "name": "والدورف أستوريا جدة – قصر الشرق",
+      "region": "مكة المكرمة",
+      "city": "جدة",
+      "lat": 21.4858,
+      "lng": 39.1925,
+      "stars": null,
+      "summary": "فندق فخم على كورنيش جدة الشمالي مطل على البحر الأحمر بحسب هيلتون.",
+      "amenities": [
+        "سبا",
+        "مطاعم",
+        "مسبح علاجي"
+      ],
+      "officialUrl": "https://www.hilton.com/ar/hotels/jedwawa-waldorf-astoria-jeddah-qasr-al-sharq/",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي هيلتون",
+          "url": "https://www.hilton.com/ar/hotels/jedwawa-waldorf-astoria-jeddah-qasr-al-sharq/"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "intercontinental-jeddah",
+      "name": "إنتركونتيننتال جدة",
+      "region": "مكة المكرمة",
+      "city": "جدة",
+      "lat": 21.4858,
+      "lng": 39.1925,
+      "stars": null,
+      "summary": "فندق على الواجهة البحرية بإطلالات على نافورة الملك فهد والبحر الأحمر بحسب IHG.",
+      "amenities": [
+        "مسبح",
+        "سبا",
+        "مركز لياقة",
+        "مطاعم",
+        "واي فاي"
+      ],
+      "officialUrl": "https://www.ihg.com/intercontinental/hotels/ae/ar/jeddah/jedha/hoteldetail",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي IHG",
+          "url": "https://www.ihg.com/intercontinental/hotels/ae/ar/jeddah/jedha/hoteldetail"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "fairmont-makkah-clock-royal-tower",
+      "name": "فيرمونت برج ساعة مكة الملكي",
+      "region": "مكة المكرمة",
+      "city": "مكة المكرمة",
+      "lat": 21.3891,
+      "lng": 39.8579,
+      "stars": 5,
+      "summary": "فندق خمس نجوم في أبراج الساعة على خطوات من المسجد الحرام بإطلالات على الكعبة بحسب فيرمونت.",
+      "amenities": [
+        "مطاعم",
+        "غرف صلاة خاصة",
+        "سبا"
+      ],
+      "officialUrl": "https://www.fairmont.com/ar/hotels/makkah/makkah-clock-royal-tower.html",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي",
+          "url": "https://www.fairmont.com/ar/hotels/makkah/makkah-clock-royal-tower.html"
+        },
+        {
+          "name": "أكور ALL",
+          "url": "https://all.accor.com/hotel/A5F2/index.ar.shtml"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "intercontinental-dar-al-tawhid-makkah",
+      "name": "إنتركونتيننتال دار التوحيد مكة",
+      "region": "مكة المكرمة",
+      "city": "مكة المكرمة",
+      "lat": 21.3891,
+      "lng": 39.8579,
+      "stars": 5,
+      "summary": "فندق خمس نجوم على خطوات من الكعبة وباب الملك فهد بحسب IHG ومنصة اكتشف مكة.",
+      "amenities": [
+        "مطاعم",
+        "مصليات خاصة",
+        "مواقف سيارات",
+        "واي فاي"
+      ],
+      "officialUrl": "https://www.ihg.com/intercontinental/hotels/ae/ar/makkah/qcahd/hoteldetail",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي IHG",
+          "url": "https://www.ihg.com/intercontinental/hotels/ae/ar/makkah/qcahd/hoteldetail"
+        },
+        {
+          "name": "اكتشف مكة",
+          "url": "https://www.discovermakkah.sa/accommodation"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "anwar-al-madinah-movenpick",
+      "name": "أنوار المدينة موفنبيك",
+      "region": "المدينة المنورة",
+      "city": "المدينة المنورة",
+      "lat": 24.4672,
+      "lng": 39.6111,
+      "stars": 5,
+      "summary": "فندق خمس نجوم في المنطقة المركزية قرب المسجد النبوي متصل بمركز تسوق بحسب موفنبيك.",
+      "amenities": [
+        "مواقف تحت الأرض",
+        "مطاعم"
+      ],
+      "officialUrl": "https://movenpick.accor.com/ar/hotels/madinah/B4M6.html",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي موفنبيك",
+          "url": "https://movenpick.accor.com/ar/hotels/madinah/B4M6.html"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "intercontinental-dar-al-iman-madinah",
+      "name": "دار الإيمان إنتركونتيننتال المدينة",
+      "region": "المدينة المنورة",
+      "city": "المدينة المنورة",
+      "lat": 24.4672,
+      "lng": 39.6111,
+      "stars": 5,
+      "summary": "فندق خمس نجوم على ساحة المسجد النبوي في المنطقة المركزية بحسب IHG وويكيبيديا.",
+      "amenities": [
+        "مطاعم",
+        "سبا",
+        "مواقف سيارات",
+        "واي فاي"
+      ],
+      "officialUrl": "https://www.ihg.com/intercontinental/hotels/ae/ar/madinah/medha/hoteldetail",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي IHG",
+          "url": "https://www.ihg.com/intercontinental/hotels/ae/ar/madinah/medha/hoteldetail"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://ar.wikipedia.org/wiki/%D9%81%D9%86%D8%AF%D9%82_%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%A5%D9%8A%D9%85%D8%A7%D9%86"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "madinah-hilton",
+      "name": "هيلتون المدينة المنورة",
+      "region": "المدينة المنورة",
+      "city": "المدينة المنورة",
+      "lat": 24.472,
+      "lng": 39.6108,
+      "stars": 5,
+      "summary": "فندق مقابل المسجد النبوي على شارع الملك فهد، على مسافة مشي قصيرة من بوابة 25 بحسب هيلتون؛ تصنيفه خمس نجوم في قائمة ويكيبيديا.",
+      "amenities": [
+        "مطاعم",
+        "مركز لياقة",
+        "مواقف مجانية",
+        "واي فاي مجاني"
+      ],
+      "officialUrl": "https://www.hilton.com/ar/hotels/medhihi-madinah-hilton/",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي هيلتون",
+          "url": "https://www.hilton.com/ar/hotels/medhihi-madinah-hilton/"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D9%81%D9%86%D8%A7%D8%AF%D9%82_%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9"
+        }
+      ],
+      "coordNote": "إحداثيات موقع الفندق كما ظهرت في نتيجة بحث هيلتون"
+    },
+    {
+      "id": "movenpick-qassim-buraidah",
+      "name": "موفنبيك القصيم",
+      "region": "القصيم",
+      "city": "بريدة",
+      "lat": 26.326,
+      "lng": 43.975,
+      "stars": 5,
+      "summary": "فندق خمس نجوم على طريق الملك خالد في بريدة قرب المناطق التجارية بحسب أكور.",
+      "amenities": [
+        "مطاعم",
+        "نادي صحي",
+        "قاعة مناسبات"
+      ],
+      "officialUrl": "https://all.accor.com/hotel/B4N1/index.ar.shtml",
+      "images": [],
+      "sources": [
+        {
+          "name": "أكور ALL",
+          "url": "https://all.accor.com/hotel/B4N1/index.ar.shtml"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "radisson-blu-buraidah",
+      "name": "راديسون بلو بريدة",
+      "region": "القصيم",
+      "city": "بريدة",
+      "lat": 26.4053,
+      "lng": 43.913,
+      "stars": 4,
+      "summary": "فندق في حي الريان ببريدة قرب المنطقة الصناعية وغرفة القصيم بحسب راديسون؛ أربع نجوم بحسب مصدر سياحي موثق.",
+      "amenities": [
+        "واي فاي مجاني",
+        "مطعم",
+        "مركز لياقة",
+        "بوفيه إفطار"
+      ],
+      "officialUrl": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-buraidah",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي راديسون",
+          "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-buraidah"
+        },
+        {
+          "name": "وجهات القصيم",
+          "url": "https://qrdmo.com/d/17"
+        }
+      ],
+      "coordNote": "إحداثيات منصة وجهات القصيم الرسمية"
+    },
+    {
+      "id": "golden-tulip-al-waha-unaizah",
+      "name": "جولدن توليب الواحة عنيزة",
+      "region": "القصيم",
+      "city": "عنيزة",
+      "lat": 26.0973,
+      "lng": 43.9855,
+      "stars": null,
+      "summary": "فندق على طريق الملك عبدالعزيز في الصالحية بعنيزة، معروف أيضاً باسم فندق الواحة؛ لم يتحقق رابط رسمي خاص به فتُرك فارغاً.",
+      "amenities": [
+        "مسبح خارجي",
+        "مركز لياقة",
+        "مواقف مجانية"
+      ],
+      "officialUrl": "",
+      "images": [],
+      "sources": [
+        {
+          "name": "موضوع – دليل سفر",
+          "url": "https://travel.mawdoo3.com/s/%D9%83%D9%84-%D9%85%D8%A7-%D8%AA%D8%AD%D8%AA%D8%A7%D8%AC-%D9%85%D8%B9%D8%B1%D9%81%D8%AA%D9%87-%D8%B9%D9%86-%D9%81%D9%86%D8%AF%D9%82-%D8%AC%D9%88%D9%84%D8%AF%D9%86-%D8%AA%D9%88%D9%84%D9%8A%D8%A8-%D9%81%D9%8A-%D8%B9%D9%86%D9%8A%D8%B2%D8%A9"
+        }
+      ],
+      "coordNote": "إحداثيات موقع الفندق كما ظهرت في نتيجة بحث العنوان"
+    },
+    {
+      "id": "kempinski-al-othman-al-khobar",
+      "name": "كمبينسكي العثمان الخبر",
+      "region": "الشرقية",
+      "city": "الخبر",
+      "lat": 26.2172,
+      "lng": 50.1971,
+      "stars": 5,
+      "summary": "فندق خمس نجوم على طريق الملك سعود في قلب منطقة الأعمال والتسوق بالخبر بحسب كمبينسكي.",
+      "amenities": [
+        "سبا",
+        "مطاعم",
+        "قاعات اجتماعات ومناسبات"
+      ],
+      "officialUrl": "https://www.kempinski.com/ar/hotel-al-othman",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي كمبينسكي",
+          "url": "https://www.kempinski.com/ar/hotel-al-othman"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "movenpick-al-khobar",
+      "name": "موفنبيك الخبر",
+      "region": "الشرقية",
+      "city": "الخبر",
+      "lat": 26.2172,
+      "lng": 50.1971,
+      "stars": 5,
+      "summary": "فندق خمس نجوم على كورنيش الخبر بإطلالات على الخليج العربي بحسب موفنبيك.",
+      "amenities": [
+        "مطاعم",
+        "قاعات اجتماعات"
+      ],
+      "officialUrl": "https://movenpick.accor.com/ar/middle-east/saudi-arabia/al-khobar/hotel-al-khobar.html",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي موفنبيك",
+          "url": "https://movenpick.accor.com/ar/middle-east/saudi-arabia/al-khobar/hotel-al-khobar.html"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "sheraton-dammam",
+      "name": "شيراتون الدمام ومركز المؤتمرات",
+      "region": "الشرقية",
+      "city": "الدمام",
+      "lat": 26.4525,
+      "lng": 50.1202,
+      "stars": 5,
+      "summary": "فندق خمس نجوم في وسط الدمام بإطلالات على الخليج ومركز مؤتمرات كبير بحسب ماريوت.",
+      "amenities": [
+        "مسبح خارجي",
+        "مركز لياقة",
+        "سبا",
+        "مطاعم"
+      ],
+      "officialUrl": "https://www.marriott.com/en-us/hotels/dmmsi-sheraton-dammam-hotel-and-convention-centre/overview/",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي ماريوت",
+          "url": "https://www.marriott.com/en-us/hotels/dmmsi-sheraton-dammam-hotel-and-convention-centre/overview/"
+        }
+      ],
+      "coordNote": "إحداثيات موقع الفندق كما ظهرت في نتيجة بحث ماريوت"
+    },
+    {
+      "id": "intercontinental-al-ahsa",
+      "name": "إنتركونتيننتال الأحساء",
+      "region": "الشرقية",
+      "city": "الهفوف",
+      "lat": 25.3647,
+      "lng": 49.5866,
+      "stars": 5,
+      "summary": "فندق خمس نجوم في منطقة الأعمال والتسوق بالهفوف قرب قصر إبراهيم وسوق القيصرية وجبل القارة بحسب IHG.",
+      "amenities": [
+        "مسبح",
+        "مركز لياقة",
+        "مطاعم",
+        "واي فاي"
+      ],
+      "officialUrl": "https://www.ihg.com/intercontinental/hotels/ae/ar/al-ahsa/hofha/hoteldetail",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي IHG",
+          "url": "https://www.ihg.com/intercontinental/hotels/ae/ar/al-ahsa/hofha/hoteldetail"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "citadines-abha",
+      "name": "سيتادينز أبها",
+      "region": "عسير",
+      "city": "أبها",
+      "lat": 18.2164,
+      "lng": 42.5053,
+      "stars": null,
+      "summary": "شقق فندقية على طريق الملك فهد في أبها قرب المطار وجبال عسير بحسب أسكوت.",
+      "amenities": [
+        "مسبح خارجي",
+        "مركز لياقة",
+        "واي فاي مجاني"
+      ],
+      "officialUrl": "https://www.discoverasr.com/ar/citadines/saudi-arabia/citadines-abha",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي أسكوت",
+          "url": "https://www.discoverasr.com/ar/citadines/saudi-arabia/citadines-abha"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "intercontinental-abha-al-soudah",
+      "name": "إنتركونتيننتال أبها – السودة",
+      "region": "عسير",
+      "city": "أبها",
+      "lat": 18.2164,
+      "lng": 42.5053,
+      "stars": null,
+      "summary": "فندق في منطقة السودة الجبلية قرب أبها؛ رابط IHG القديم لم يعد يفتح صفحة الفندق فتُرك الرسمي فارغاً.",
+      "amenities": [
+        "مسبح داخلي",
+        "مركز لياقة"
+      ],
+      "officialUrl": "",
+      "images": [],
+      "sources": [
+        {
+          "name": "دليل سعودي",
+          "url": "https://saudidir.com/ar/ksa/intercontinental-abha/"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "blue-inn-boutique-abha",
+      "name": "بلو إن بوتيك أبها",
+      "region": "عسير",
+      "city": "أبها",
+      "lat": 18.2164,
+      "lng": 42.5053,
+      "stars": null,
+      "summary": "فندق بوتيك بتصميم عصري على شارع الملك سعود في أبها قرب حديقة الأندلس بحسب تايم أوت الرياض؛ لم يتحقق رابط رسمي فتُرك فارغاً.",
+      "amenities": [
+        "مطعم",
+        "مسبح داخلي",
+        "مركز لياقة",
+        "واي فاي مجاني"
+      ],
+      "officialUrl": "",
+      "images": [],
+      "sources": [
+        {
+          "name": "تايم أوت الرياض",
+          "url": "https://ar.timeoutriyadh.com/hotels/%d9%81%d9%86%d8%a7%d8%af%d9%82-%d8%a3%d8%a8%d9%87%d8%a7"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "banyan-tree-alula",
+      "name": "بانيان تري العلا",
+      "region": "تبوك",
+      "city": "العلا",
+      "lat": 26.7556,
+      "lng": 37.8629,
+      "stars": 5,
+      "summary": "منتجع فلل خمس نجوم في وادي عشار بالعلا قرب الحِجر بحسب بانيان تري واستكشف العلا.",
+      "amenities": [
+        "مسبح",
+        "سبا",
+        "مطاعم",
+        "واي فاي مجاني"
+      ],
+      "officialUrl": "https://www.banyantree.com/ar/saudi-arabia/alula",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي",
+          "url": "https://www.banyantree.com/ar/saudi-arabia/alula"
+        },
+        {
+          "name": "استكشف العلا",
+          "url": "https://www.experiencealula.com/ar/hotels-and-stays/banyan-tree-alula"
+        }
+      ],
+      "coordNote": "إحداثيات GPS من صفحة أكور للفندق"
+    },
+    {
+      "id": "habitas-alula",
+      "name": "هابيتاس العلا",
+      "region": "تبوك",
+      "city": "العلا",
+      "lat": 26.6086,
+      "lng": 37.9236,
+      "stars": 5,
+      "summary": "منتجع مستدام خمس نجوم في وادي عشار بين بساتين النخيل ومنحدرات الحجر الرملي بحسب استكشف العلا.",
+      "amenities": [
+        "مسبح",
+        "سبا",
+        "مطعم",
+        "واي فاي مجاني"
+      ],
+      "officialUrl": "https://www.ourhabitas.com/ar/alula/",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي",
+          "url": "https://www.ourhabitas.com/ar/alula/"
+        },
+        {
+          "name": "استكشف العلا",
+          "url": "https://www.experiencealula.com/ar/hotels-and-stays/habitas-alula-resort"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "hilton-garden-inn-tabuk",
+      "name": "هيلتون جاردن إن تبوك",
+      "region": "تبوك",
+      "city": "تبوك",
+      "lat": 28.4027,
+      "lng": 36.5942,
+      "stars": 4,
+      "summary": "فندق على طريق الأمير سلطان في تبوك قرب المطار وقلعة تبوك بحسب هيلتون.",
+      "amenities": [
+        "مسبح خارجي",
+        "مركز لياقة",
+        "مطعم",
+        "مواقف مجانية",
+        "واي فاي مجاني"
+      ],
+      "officialUrl": "https://www.hilton.com/ar/hotels/tuugigi-hilton-garden-inn-tabuk/",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي هيلتون",
+          "url": "https://www.hilton.com/ar/hotels/tuugigi-hilton-garden-inn-tabuk/"
+        }
+      ],
+      "coordNote": "إحداثيات موقع الفندق كما ظهرت في نتيجة البحث"
+    },
+    {
+      "id": "intercontinental-taif",
+      "name": "إنتركونتيننتال الطائف",
+      "region": "مكة المكرمة",
+      "city": "الطائف",
+      "lat": 21.2703,
+      "lng": 40.4158,
+      "stars": null,
+      "summary": "فندق على طريق المطار في الطائف بمناخها المعتدل وطبيعتها الخضراء بحسب IHG؛ تصنيف النجوم متعارض بين المصادر فتُرك null.",
+      "amenities": [
+        "مسبح",
+        "مركز لياقة",
+        "مطعم",
+        "واي فاي"
+      ],
+      "officialUrl": "https://www.ihg.com/intercontinental/hotels/ae/ar/taif/tifha/hoteldetail",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي IHG",
+          "url": "https://www.ihg.com/intercontinental/hotels/ae/ar/taif/tifha/hoteldetail"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "le-meridien-al-hada-taif",
+      "name": "لو ميريديان الهدا",
+      "region": "مكة المكرمة",
+      "city": "الطائف",
+      "lat": 21.3594,
+      "lng": 40.275,
+      "stars": null,
+      "summary": "فندق على قمة جبال الهدا بالطائف بإطلالات على المدينة والريف؛ رابط ماريوت القديم أعاد 404 فتُرك الرسمي فارغاً.",
+      "amenities": [
+        "مسبح",
+        "مركز لياقة",
+        "ساونا"
+      ],
+      "officialUrl": "",
+      "images": [],
+      "sources": [
+        {
+          "name": "مجلة سيدتي",
+          "url": "https://www.sayidaty.net/node/1467886/%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9/%D9%81%D9%86%D8%A7%D8%AF%D9%82-%D9%88%D9%85%D9%86%D8%AA%D8%AC%D8%B9%D8%A7%D8%AA/%D8%A3%D9%81%D8%AE%D9%85-%D9%81%D9%86%D8%A7%D8%AF%D9%82-%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81"
+        }
+      ],
+      "coordNote": "إحداثيات موقع الفندق كما ظهرت في نتيجة البحث"
+    },
+    {
+      "id": "millennium-hail",
+      "name": "ميلينيوم حائل",
+      "region": "حائل",
+      "city": "حائل",
+      "lat": 27.5114,
+      "lng": 41.7208,
+      "stars": null,
+      "summary": "فندق أمام مدينة حائل الاقتصادية موجه لرجال الأعمال بحسب ميلينيوم؛ تصنيف النجوم متعارض في الصفحة الرسمية فتُرك null.",
+      "amenities": [
+        "مسبح",
+        "سبا",
+        "نادي صحي",
+        "مرافق اجتماعات",
+        "واي فاي مجاني"
+      ],
+      "officialUrl": "https://www.millenniumhotels.com/ar/hail/millennium-hotel-hail/",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي ميلينيوم",
+          "url": "https://www.millenniumhotels.com/ar/hail/millennium-hotel-hail/"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "grand-millennium-jazan",
+      "name": "جراند ميلينيوم جازان",
+      "region": "جازان",
+      "city": "جازان",
+      "lat": 16.8892,
+      "lng": 42.5511,
+      "stars": 5,
+      "summary": "فندق خمس نجوم في حرم جامعة جازان قرب مطار جازان بحسب ميلينيوم.",
+      "amenities": [
+        "مسبح",
+        "سبا",
+        "مركز لياقة",
+        "مطعم",
+        "واي فاي"
+      ],
+      "officialUrl": "https://www.millenniumhotels.com/ar/jazan/grand-millennium-jazan",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي ميلينيوم",
+          "url": "https://www.millenniumhotels.com/ar/jazan/grand-millennium-jazan"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "park-inn-najran",
+      "name": "بارك إن باي راديسون نجران",
+      "region": "نجران",
+      "city": "نجران",
+      "lat": 17.4917,
+      "lng": 44.1322,
+      "stars": null,
+      "summary": "فندق في وسط نجران قرب قصر تركي آل ماضي وقلعة رعوم وسد وادي نجران بحسب راديسون.",
+      "amenities": [
+        "مطعم",
+        "مسبح",
+        "مواقف سيارات"
+      ],
+      "officialUrl": "https://www.radissonhotels.com/ar-ae/hotels/park-inn-najran",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي راديسون",
+          "url": "https://www.radissonhotels.com/ar-ae/hotels/park-inn-najran"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    },
+    {
+      "id": "hala-inn-arar",
+      "name": "هلا إن عرعر",
+      "region": "الحدود الشمالية",
+      "city": "عرعر",
+      "lat": 30.9753,
+      "lng": 41.0381,
+      "stars": null,
+      "summary": "فندق قرب وسط عرعر والمراكز التجارية والمرافق الحكومية بحسب موقعه الرسمي.",
+      "amenities": [
+        "مطعم",
+        "واي فاي مجاني",
+        "خدمة غرف"
+      ],
+      "officialUrl": "https://halainnhotel.sa/",
+      "images": [],
+      "sources": [
+        {
+          "name": "الموقع الرسمي",
+          "url": "https://halainnhotel.sa/"
+        }
+      ],
+      "coordNote": "تقريبية على مستوى المدينة"
+    }
+  ]
+}

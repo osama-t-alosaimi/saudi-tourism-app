@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>سياحة السعودية | معالم وفنادق المناطق الـ13</title>
+<meta name="description" content="دليل سياحي مستقل لمعالم المملكة العربية السعودية وفنادقها في المناطق الثلاث عشرة: الدرعية والعلا والحجر وجدة التاريخية والقصيم وعسير وفرسان وغيرها، مع خريطة تفاعلية ومخطط رحلات.">
+<meta name="theme-color" content="#2b1a0e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="سياحة السعودية">
+<link rel="preconnect" href="https://commons.wikimedia.org">
+<link rel="preconnect" href="https://upload.wikimedia.org">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hero" id="hero">
+  <div class="hero-media" id="heroMedia" aria-hidden="true"></div>
+  <div class="hero-shade"></div>
+  <div class="wrap hero-inner">
+    <div class="topbar">
+      <div class="brand"><img src="icons/icon-192.png" alt="" class="brand-icon"><span>سياحة <b>السعودية</b></span></div>
+      <div class="top-actions">
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="الوضع الليلي/النهاري" title="ليلي/نهاري"></button>
+        <button class="icon-btn" id="notifyBtn" type="button" aria-label="تنبيهات داخل التطبيق" title="التنبيهات"></button>
+        <button class="btn gold small hidden" id="installBtn" type="button">ثبّت التطبيق</button>
+      </div>
+    </div>
+    <p class="hero-kicker" id="heroKicker">من الدرعية إلى فرسان</p>
+    <h1 id="heroTitle">اكتشف معالم السعودية</h1>
+    <p class="hero-sub" id="heroSub">ثلاث عشرة منطقة، من حي الطريف وحجر العلا إلى جبال عسير وجزر فرسان وواحات القصيم — معالم موثقة وفنادق وخريطة ومخطط رحلة في جيبك.</p>
+    <p class="hero-place" id="heroPlace"></p>
+    <div class="search-box">
+      <span class="search-ic" aria-hidden="true"></span>
+      <input id="searchInput" type="search" placeholder="ابحث: العلا، تمور، شاطئ، جبال، فندق…" aria-label="بحث ذكي">
+      <button class="search-clear hidden" id="searchClear" type="button" aria-label="مسح البحث">×</button>
+    </div>
+    <div class="hero-stats" id="heroStats"></div>
+  </div>
+</header>
+
+<nav class="main-tabs wrap" role="tablist" aria-label="الأقسام">
+  <button class="main-tab active" id="tabLandmarks" role="tab" type="button"><span class="tab-ic" data-ic="landmark"></span>المعالم السياحية<span class="tab-count" id="countLandmarks"></span></button>
+  <button class="main-tab" id="tabHotels" role="tab" type="button"><span class="tab-ic" data-ic="hotel"></span>الفنادق<span class="tab-count" id="countHotels"></span></button>
+  <button class="main-tab" id="tabPlan" role="tab" type="button"><span class="tab-ic" data-ic="route"></span>خطط رحلتك</button>
+</nav>
+
+<main class="wrap" id="main">
+  <section id="browseSection">
+    <div class="region-strip" id="regionStrip" aria-label="اختيار المنطقة"></div>
+    <article class="region-card hidden" id="regionCard"></article>
+
+    <div class="toolbar">
+      <div class="chips" id="catChips" aria-label="تصنيفات"></div>
+      <div class="toolbar-row">
+        <label class="sort-label">فرز
+          <select id="sortSelect">
+            <option value="featured">المميزة أولاً</option>
+            <option value="nearest">الأقرب إليّ</option>
+            <option value="rated">الأعلى تقييماً في التطبيق</option>
+            <option value="alpha">أبجدي</option>
+          </select>
+        </label>
+        <button class="btn ghost small" id="locateBtn" type="button">حدد موقعي</button>
+        <button class="btn ghost small" id="favFilterBtn" type="button" aria-pressed="false">مفضلتي</button>
+        <div class="view-toggle" role="group" aria-label="طريقة العرض">
+          <button class="view-btn active" id="viewGrid" type="button">بطاقات</button>
+          <button class="view-btn" id="viewMap" type="button">خريطة</button>
+        </div>
+      </div>
+      <p class="loc-note hidden" id="locNote"></p>
+    </div>
+
+    <div id="mapWrap" class="map-wrap hidden">
+      <div class="map-head">
+        <strong id="mapTitle">خريطة المعالم</strong>
+        <span class="map-hint">اضغط أي نقطة لفتح المكان · الخريطة تخطيطية مدمجة تعمل دون اتصال</span>
+        <span class="map-zoom">
+          <button class="btn ghost small" id="mapZoomIn" type="button" aria-label="تكبير">+</button>
+          <button class="btn ghost small" id="mapZoomOut" type="button" aria-label="تصغير">−</button>
+        </span>
+      </div>
+      <div class="map-stage" id="mapStage"></div>
+      <div class="map-legend"><span class="dot dot-landmark"></span>معلم <span class="dot dot-hotel"></span>فندق <span class="dot dot-me"></span>موقعك</div>
+    </div>
+
+    <p class="results-note" id="resultsNote"></p>
+    <div class="grid" id="grid"></div>
+    <div class="empty hidden" id="emptyState">
+      <h3>لا نتائج مطابقة</h3>
+      <p>جرّب كلمة أخرى أو امسح المرشحات. البحث يفهم مرادفات مثل: بحر، جبل، تراث، تمور، واحة.</p>
+      <button class="btn gold" id="resetFilters" type="button">إعادة تعيين المرشحات</button>
+    </div>
+  </section>
+
+  <section id="planSection" class="hidden">
+    <div class="plan-card">
+      <h2>خطط رحلتك</h2>
+      <p>اختر المنطقة وعدد الأيام واهتمامك، ونبني لك مساراً مقترحاً من المعالم الموجودة فعلاً في التطبيق، مع أقرب فندق لكل يوم. احفظه أو شاركه.</p>
+      <div class="plan-form">
+        <label>المنطقة<select id="planRegion"></select></label>
+        <label>عدد الأيام<select id="planDays"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select></label>
+        <label>الاهتمام<select id="planInterest">
+          <option value="">الكل</option><option value="تراث">تراث وتاريخ</option><option value="طبيعة">طبيعة</option>
+          <option value="ساحل">ساحل وبحر</option><option value="جبال">جبال</option><option value="مدينة">مدينة وعائلي</option>
+        </select></label>
+        <button class="btn gold" id="planBuild" type="button">ابنِ المسار</button>
+      </div>
+      <div id="planResult"></div>
+      <div class="plan-actions hidden" id="planActions">
+        <button class="btn ghost" id="planSave" type="button">حفظ في جهازي</button>
+        <button class="btn ghost" id="planShare" type="button">مشاركة المسار</button>
+      </div>
+      <div id="savedPlans"></div>
+    </div>
+  </section>
+
+  <section class="share-card">
+    <div>
+      <h2>شارك التطبيق</h2>
+      <p>أرسل الرابط أو امسح الرمز لفتح «سياحة السعودية» على جوال آخر، وثبّته من Chrome بخيار «تثبيت التطبيق».</p>
+      <div class="share-row">
+        <button class="btn gold" id="shareBtn" type="button">مشاركة الرابط</button>
+        <button class="btn ghost" id="copyLinkBtn" type="button">نسخ الرابط</button>
+      </div>
+    </div>
+    <img id="qrImg" alt="رمز QR لرابط التطبيق" width="132" height="132" loading="lazy">
+  </section>
+</main>
+
+<footer class="wrap footer">
+  <p><strong>سياحة السعودية</strong> — دليل سياحي مستقل، ليس جهة رسمية ولا يدّعي اعتماداً حكومياً.</p>
+  <p class="fine">الصور من Wikimedia Commons بتراخيص حرة مع نسبة المصور أسفل كل صفحة، أو أنماط تصميمية عند تعذر صورة مرخصة. الأسعار لا تظهر إلا موثقة ومؤرخة، وإلا «السعر عند التواصل». المفضلة والتقييمات والتعليقات تُحفظ على جهازك في هذا الإصدار.</p>
+  <p class="fine" id="dataVersion"></p>
+</footer>
+
+<div class="detail hidden" id="detail" role="dialog" aria-modal="true" aria-label="تفاصيل المكان">
+  <div class="detail-sheet" id="detailSheet"></div>
+</div>
+<div class="toast hidden" id="toast" role="status"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

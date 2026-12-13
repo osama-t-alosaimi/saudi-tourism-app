@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>إدارة سياحة السعودية</title>
+<meta name="theme-color" content="#0a4d4a">
+<meta name="robots" content="noindex,nofollow">
+<link rel="manifest" href="admin.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/admin-192.png">
+<link rel="apple-touch-icon" href="icons/admin-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="إدارة السعودية">
+<link rel="stylesheet" href="css/style.css">
+<style>
+body{background:#eef4f2}
+.admin-wrap{max-width:860px;margin-inline:auto;padding:16px}
+.admin-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.admin-head h1{font-size:1.45rem;margin:0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:16px 0}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;text-align:center;box-shadow:var(--shadow)}
+.tile b{display:block;font-size:1.5rem;color:var(--teal)}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:12px;box-shadow:var(--shadow)}
+summary{padding:15px 18px;font-weight:800;cursor:pointer;font-size:1.05rem}
+.det-body{padding:0 18px 18px}
+form.place-form{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+form.place-form label{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:.92rem}
+form.place-form .full{grid-column:1/-1}
+.list-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 0;border-top:1px dashed var(--line)}
+.list-row small{color:var(--muted)}
+.note{background:#fff7e0;border:1px solid #e6c47a;border-radius:14px;padding:12px 16px}
+@media(max-width:560px){form.place-form{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="admin-wrap">
+  <div class="admin-head">
+    <h1>إدارة سياحة السعودية</h1>
+    <span>
+      <button class="btn gold small hidden" id="installAdmin" type="button">ثبّت لوحة الإدارة</button>
+      <a class="btn ghost small" href="index.html">فتح التطبيق</a>
+    </span>
+  </div>
+  <p class="note">لوحة مستقلة غير ظاهرة للزوار. تعديلاتك تُحفظ على هذا الجهاز وتظهر في التطبيق عليه فوراً؛
+  للنشر على جميع الزوار: صدّر JSON ثم ارفعه إلى مستودع المشروع (data/places.json).
+  لا تضف صورة إلا مرخصة أو بإذن، ولا سعراً إلا موثقاً ومؤرخاً.</p>
+
+  <div class="tiles" id="statTiles"></div>
+
+  <details open>
+    <summary>إضافة / تعديل معلم</summary>
+    <div class="det-body">
+      <form class="place-form" id="landmarkForm"></form>
+    </div>
+  </details>
+
+  <details>
+    <summary>إضافة / تعديل فندق وغرفه</summary>
+    <div class="det-body">
+      <form class="place-form" id="hotelForm"></form>
+    </div>
+  </details>
+
+  <details open>
+    <summary>المعالم الحالية</summary>
+    <div class="det-body"><input type="text" id="adminSearchL" placeholder="ابحث في المعالم…" style="width:100%"><div id="landmarkList"></div></div>
+  </details>
+
+  <details>
+    <summary>الفنادق الحالية</summary>
+    <div class="det-body"><input type="text" id="adminSearchH" placeholder="ابحث في الفنادق…" style="width:100%"><div id="hotelList"></div></div>
+  </details>
+
+  <details>
+    <summary>تصدير / استيراد / إعادة تعيين</summary>
+    <div class="det-body">
+      <p>صدّر نسخة كاملة من البيانات المعدّلة، أو استورد ملفاً سابقاً، أو عد إلى بيانات النشر الأصلية.</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn gold" id="exportBtn" type="button">تصدير JSON</button>
+        <label class="btn ghost" style="cursor:pointer">استيراد JSON<input type="file" id="importFile" accept="application/json" hidden></label>
+        <button class="btn ghost" id="resetBtn" type="button">إعادة تعيين لبيانات النشر</button>
+      </div>
+      <p id="adminMsg" style="font-weight:700;color:var(--teal)"></p>
+    </div>
+  </details>
+</div>
+<div class="toast hidden" id="toast" role="status"></div>
+<script src="js/admin.js"></script>
+</body>
+</html>

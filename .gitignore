@@ -8,3 +8,4 @@ android/*.keystore
 android/build/
 android/assets/
 *.apk
+*.aab

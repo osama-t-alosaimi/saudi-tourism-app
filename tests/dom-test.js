@@ -17,7 +17,7 @@ const assert = require("assert");
   await wait(3500);
   const cards = () => doc.querySelectorAll("#grid .card").length;
   console.log("landmark cards:", cards());
-  assert.strictEqual(cards(), 52, "52 landmark cards");
+  assert.strictEqual(cards(), 84, "84 landmark cards");
   assert(doc.querySelector("#countHotels").textContent === "32", "hotel count");
   assert(doc.querySelectorAll(".region-pill").length === 14, "region pills");
   assert(doc.querySelector("#heroPlace").textContent.length > 3, "hero place");
@@ -37,20 +37,20 @@ const assert = require("assert");
   console.log("search علا cards:", cards());
   assert(cards() >= 2, "synonym search");
   doc.querySelector("#searchClear").click(); await wait(300);
-  assert.strictEqual(cards(), 52, "after clear");
+  assert.strictEqual(cards(), 84, "after clear");
 
   // فلتر ساحل
   [...doc.querySelectorAll(".chip")].find(b => b.dataset.cat === "ساحل").click();
   await wait(300);
   console.log("coast cards:", cards());
-  assert(cards() >= 3 && cards() < 52, "coast filter");
+  assert(cards() >= 3 && cards() < 84, "coast filter");
   [...doc.querySelectorAll(".chip")].find(b => b.dataset.cat === "").click(); await wait(300);
 
   // خريطة
   doc.querySelector("#viewMap").click(); await wait(300);
   const pins = doc.querySelectorAll(".map-pin").length;
   console.log("map pins:", pins);
-  assert.strictEqual(pins, 52, "map pins");
+  assert.strictEqual(pins, 84, "map pins");
   doc.querySelector("#viewGrid").click(); await wait(200);
 
   // تفاصيل معلم + مفضلة + تقييم + تعليق
@@ -120,7 +120,7 @@ const assert = require("assert");
   assert(cards() >= 1, "search while on hotels tab");
   doc.querySelector("#searchClear").click(); await wait(250);
   doc.querySelector("#tabLandmarks").click(); await wait(300);
-  assert.strictEqual(cards(), 52, "direct landmarks tab click back");
+  assert.strictEqual(cards(), 84, "direct landmarks tab click back");
   assert(doc.documentElement.scrollWidth <= Math.max(doc.documentElement.clientWidth, 1) || cs(doc.body).overflowX === "hidden", "no horizontal shift");
 
   // v1.3.0: تبديل اللغات والاتجاه والبحث متعدد اللغات
@@ -153,7 +153,7 @@ const assert = require("assert");
     assert.strictEqual(doc.documentElement.dir, dir, code + " dir");
     assert.strictEqual(doc.documentElement.lang, code, code + " lang attr");
     assert(doc.querySelector("#tabHotels").textContent.trim().length > 1, code + " hotels tab");
-    assert.strictEqual(cards(), 52, code + " cards still render");
+    assert.strictEqual(cards(), 84, code + " cards still render");
     console.log("language", code, "tab:", doc.querySelector("#tabLandmarks").textContent.replace(/\s+/g," ").trim());
   }
   doc.querySelector("#langBtn").click(); await wait(150);
@@ -169,7 +169,7 @@ const assert = require("assert");
   await wait(3000);
   const adoc = admin.window.document;
   console.log("admin tiles:", adoc.querySelector("#statTiles").textContent.replace(/\s+/g, " ").slice(0, 120));
-  assert(adoc.querySelectorAll("#landmarkList .list-row").length === 52, "admin landmarks list");
+  assert(adoc.querySelectorAll("#landmarkList .list-row").length === 84, "admin landmarks list");
   assert(adoc.querySelectorAll("#hotelList .list-row").length === 32, "admin hotels list");
   assert(adoc.querySelector('#landmarkForm [name="name"]'), "admin form");
 

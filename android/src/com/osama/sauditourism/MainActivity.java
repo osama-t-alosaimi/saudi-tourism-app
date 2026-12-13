@@ -27,7 +27,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
- * Saudi Tourism — the web app bundled inside the APK.
+ * Rahhal Saudi — the web app bundled inside the APK.
  * Pages are served from assets under a virtual https origin so that
  * fetch(), localStorage and media seeking behave like the hosted site,
  * while landmarks, hotels and all six languages work with no connection.
@@ -66,7 +66,7 @@ public class MainActivity extends Activity {
         settings.setSupportZoom(false);
         settings.setCacheMode(WebSettings.LOAD_DEFAULT);
         settings.setGeolocationEnabled(true);
-        settings.setUserAgentString(settings.getUserAgentString() + " SaudiTourismApp/1.0");
+        settings.setUserAgentString(settings.getUserAgentString() + " RahhalSaudiApp/1.4");
 
         webView.setWebChromeClient(new WebChromeClient() {
             @Override

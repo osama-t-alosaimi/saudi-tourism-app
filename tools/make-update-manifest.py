@@ -20,11 +20,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # The admin panel stays out of the visitor app.
 FILES = [
     "index.html",
+    "privacy.html",
     "manifest.webmanifest",
     "sw.js",
     "css/style.css",
     "js/i18n.js",
     "js/app.js",
+    "js/auth.js",
+    "js/config.js",
     "data/places.json",
     "data/regions.json",
     "icons/icon-192.png",
@@ -44,8 +47,9 @@ def main() -> None:
     else:
         version = 1
 
+    files = list(FILES)
     entries = []
-    for rel in FILES:
+    for rel in files:
         path = os.path.join(ROOT, rel)
         if not os.path.isfile(path):
             print(f"missing, skipped: {rel}", file=sys.stderr)

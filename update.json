@@ -1,44 +1,59 @@
 {
-  "version": 1,
+  "version": 4,
   "files": [
     {
       "path": "index.html",
-      "sha256": "a95a24fe94accda5b15eee2a88680d7414c46b92fb68389c7a3fe9971a7ed90f",
-      "bytes": 10537
+      "sha256": "6064eabaad3f6dab25f9daba3fd8077ca5470a6f09012c80b7c0340427070982",
+      "bytes": 10934
+    },
+    {
+      "path": "privacy.html",
+      "sha256": "5a230ff297393692d2df0c04754521c69dc18340d3d51087f834fa9731e3eb31",
+      "bytes": 12474
     },
     {
       "path": "manifest.webmanifest",
-      "sha256": "78bc054d33b30bc8067b6bed5c0f7796b02df9ff4c87ad69036760cf5164aa2b",
-      "bytes": 745
+      "sha256": "5011b0151eaa88ecfdfddb0b23c2ddcc7c72c4b34c9d80b6b4082aaacd640f85",
+      "bytes": 805
     },
     {
       "path": "sw.js",
-      "sha256": "625e31b49f3294a3b63334ff894c463af8f1f8900138fb022a21baec229a80c1",
-      "bytes": 1531
+      "sha256": "6a3ac3d855c7e3d4eca1ba45ba57e2efebd1a90f73ab08e967e55afe905ad02c",
+      "bytes": 1560
     },
     {
       "path": "css/style.css",
-      "sha256": "a4022f66b5d517ec849030a39900a0a57b950a8327c1e74eace1f72e61f03192",
-      "bytes": 22717
+      "sha256": "27fa4598752d30d6cca7c24c6281fb4b1072e488c1b004c6f50281764839879e",
+      "bytes": 28210
     },
     {
       "path": "js/i18n.js",
-      "sha256": "1032d34ffc6bf150c489ad1ac0288a286dfa51c8a947d7624ef514a290c7063b",
-      "bytes": 54080
+      "sha256": "f1b147ac7e9433dd572403588219ee848f71b8653f214993e3b6080701444a7d",
+      "bytes": 66239
     },
     {
       "path": "js/app.js",
-      "sha256": "85ead9985f4b3d9f680c136a2094657caba4b91548a2067102d3e4783d92384c",
-      "bytes": 47840
+      "sha256": "e813a7328c0e834eec7b99bc746c8e82144d078430b8ad835d02abcc64800be2",
+      "bytes": 49472
+    },
+    {
+      "path": "js/auth.js",
+      "sha256": "ee0e9e368d731d9e5b95d3e53207baa658679ccecc2992de14730259be568a5f",
+      "bytes": 16962
+    },
+    {
+      "path": "js/config.js",
+      "sha256": "31bb61d7bed3fa9f825dcf42daff1ad252a5c3e260133f64935fdcaf30ae64b3",
+      "bytes": 1409
     },
     {
       "path": "data/places.json",
-      "sha256": "8906d4669787f31f67dcafc329595c079eb0402f779ae964f57d04654dd8f51d",
-      "bytes": 181781
+      "sha256": "a61213f9ce49d03b58334b30fc17ab9d0f79b148a8f01217c70ecf5557b9d1a5",
+      "bytes": 265990
     },
     {
       "path": "data/regions.json",
-      "sha256": "c3562ab11fcff234ed4eb92fceeee686cb54a360fee7d8169d5b2ffbad10a336",
+      "sha256": "a2912bdca239575c65bf1ae7c4ae87c3f9c0f55182ec1d840e0b3104dacb0f0c",
       "bytes": 12796
     },
     {

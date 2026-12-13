@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.osama.sauditourism"
-    android:versionCode="130"
-    android:versionName="1.3.0">
+    android:versionCode="150"
+    android:versionName="1.5.0">
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
@@ -12,7 +12,7 @@
     <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="36" />
 
     <application
-        android:label="سياحة السعودية"
+        android:label="رحّال السعودية"
         android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"

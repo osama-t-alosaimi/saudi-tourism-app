@@ -34,7 +34,7 @@ assert(places.landmarks.some(p => t.matchesQuery(p, "علا")), "synonym علا"
 
 // القوائم والمرشحات
 t.state.tab = "landmarks"; t.state.region = "القصيم"; t.state.cat = ""; t.state.query = "";
-assert.strictEqual(t.currentList().length, 5, "Qassim landmarks");
+assert.strictEqual(t.currentList().length, 11, "Qassim landmarks");
 t.state.region = ""; t.state.cat = "ساحل";
 assert(t.currentList().length >= 3, "coast filter " + t.currentList().length);
 t.state.cat = ""; t.state.tab = "hotels";

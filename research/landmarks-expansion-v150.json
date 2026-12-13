@@ -1,0 +1,1268 @@
+{
+ "version": "1.5.0-research",
+ "updatedAt": "2026-12-14",
+ "note": "معالم إضافية موثقة لتوسيع v1.5.0 (32 معلماً؛ الإجمالي بعد الدمج 84). الصور من Wikimedia Commons بتراخيص حرة موثقة مع النسبة؛ حيث تعذرت صورة مرخصة مؤكدة تُركت images فارغة. الإحداثيات نقاط ممثلة للمواقع الواسعة (وادي الرمة، فيفاء، واحة الأحساء).",
+ "landmarks": [
+  {
+   "id": "jabal-thawr",
+   "name": "جبل ثور وغار ثور",
+   "nameEn": "Jabal Thawr and Thawr Cave",
+   "region": "مكة المكرمة",
+   "regionEn": "Makkah",
+   "city": "مكة المكرمة",
+   "cityEn": "Makkah",
+   "category": "ديني",
+   "lat": 21.3775,
+   "lng": 39.85083,
+   "summary": "الجبل الذي اختبأ فيه النبي ﷺ وأبو بكر رضي الله عنه ثلاثة أيام في طريق الهجرة إلى المدينة.",
+   "summaryEn": "The mountain where the Prophet Muhammad and Abu Bakr sheltered for three days during the Hijra to Madinah.",
+   "description": "جنوب المسجد الحرام بنحو أربعة إلى خمسة كيلومترات يرتفع جبل ثور الصخري نحو 750 متراً فوق سطح البحر، وقرب قمته يقع غار ثور الضيق الذي لا يتسع إلا لعدد قليل. يصعد الزوار إليه عبر مسار جبلي وعر يستغرق ساعة أو أكثر، وتكشف القمة إطلالة واسعة على أحياء مكة الجنوبية وجبالها. ارتبط الغار بأشهر لحظات السيرة النبوية، إذ مكث فيه النبي ﷺ وصاحبه أبو بكر الصديق رضي الله عنه ثلاث ليالٍ حتى خفت طلب قريش، ثم انطلقا في طريق الهجرة إلى المدينة المنورة.",
+   "history": "وقعت حادثة الغار سنة 622م في بداية الهجرة النبوية، وذكرها القرآن الكريم في سورة التوبة بقوله تعالى «إذ هما في الغار». ومنذ ذلك الحين صار الجبل مقصداً للزوار على مر العصور.",
+   "importance": "من أبرز معالم السيرة النبوية في مكة المكرمة، وشاهد مادي على حدث الهجرة الذي بدأ به التقويم الهجري.",
+   "facts": [
+    "يقع جنوب المسجد الحرام بنحو 4–5 كم",
+    "اختبأ فيه النبي ﷺ وأبو بكر رضي الله عنه ثلاثة أيام سنة 622م",
+    "يقع الغار قرب قمة الجبل التي ترتفع نحو 750 متراً",
+    "ذُكر الغار في سورة التوبة"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jabele_thor_-_panoramio.jpg?width=1200",
+     "author": "Abdul Razzaq Phulpoto",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jabele_thor_-_panoramio.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jabal_Thawr"
+    }
+   ]
+  },
+  {
+   "id": "mount-arafat",
+   "name": "جبل عرفة (جبل الرحمة)",
+   "nameEn": "Mount Arafat (Jabal al-Rahmah)",
+   "region": "مكة المكرمة",
+   "regionEn": "Makkah",
+   "city": "مكة المكرمة",
+   "cityEn": "Makkah",
+   "category": "ديني",
+   "lat": 21.35472,
+   "lng": 39.98389,
+   "summary": "التل الذي يقف عنده الحجاج يوم عرفة، أعظم أيام الحج، ويعلوه عمود أبيض مميز.",
+   "summaryEn": "The granite hill where pilgrims gather on the Day of Arafat, the climax of Hajj.",
+   "description": "على بعد نحو عشرين كيلومتراً شرق مكة المكرمة يمتد سهل عرفة الواسع، وفي وسطه يبرز جبل الرحمة، تل غرانيتي يرتفع نحو 65 متراً فوق السهل تعلوه قمة يتوّجها عمود أبيض يبلغ طوله نحو سبعة أمتار. في التاسع من ذي الحجة يتوافد ملايين الحجاج إلى السهل والجبل للوقوف بعرفة من الزوال حتى الغروب، وهو ركن الحج الأعظم. تحيط بالمنطقة الطرق والمخيمات ومحطات القطار التي تنقل الحجاج بين المشاعر المقدسة.",
+   "history": "ارتبطت عرفة في الموروث الإسلامي بلقاء آدم وحواء عليهما السلام، وفيها خطب النبي ﷺ خطبة الوداع في حجة الوداع سنة 10هـ/632م، ونزلت آية إكمال الدين.",
+   "importance": "قلب شعيرة الحج؛ فلا حج لمن فاته الوقوف بعرفة، ويُعد يومه من أعظم أيام السنة عند المسلمين.",
+   "facts": [
+    "يبعد نحو 20–22 كم شرق مكة المكرمة",
+    "يرتفع التل نحو 65–70 متراً فوق سهل عرفة",
+    "يعلو قمته عمود أبيض بطول نحو 7 أمتار",
+    "الوقوف بعرفة في 9 ذي الحجة ركن الحج الأعظم"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jabal-e-Rehmat_(Mount_of_Mercy_Mount_Arafat).jpg?width=1200",
+     "author": "Fahad Faisal",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jabal-e-Rehmat_(Mount_of_Mercy_Mount_Arafat).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mount_Arafat"
+    },
+    {
+     "name": "Saudipedia",
+     "url": "https://saudipedia.com/en/jabal-al-rahmah"
+    }
+   ]
+  },
+  {
+   "id": "abraj-al-bait",
+   "name": "أبراج البيت (برج الساعة)",
+   "nameEn": "Abraj Al-Bait (Makkah Clock Tower)",
+   "region": "مكة المكرمة",
+   "regionEn": "Makkah",
+   "city": "مكة المكرمة",
+   "cityEn": "Makkah",
+   "category": "ثقافي",
+   "lat": 21.41889,
+   "lng": 39.82639,
+   "summary": "مجمع أبراج شاهق يطل على المسجد الحرام، يتوّجه برج ساعة من الأطول في العالم.",
+   "summaryEn": "A seven-tower complex overlooking the Grand Mosque, crowned by one of the world's tallest clock towers.",
+   "description": "جنوب المسجد الحرام مباشرة يقوم مجمع أبراج البيت، سبعة أبراج على قاعدة ضخمة تضم فنادق ومراكز تسوق ومساكن لخدمة الحجاج والمعتمرين. يهيمن على المشهد البرج المركزي الذي يرتفع نحو 601 متر، وتحمل واجهاته الأربع وجوه ساعة عملاقة تقارب 43×43 متراً تُرى من مسافات بعيدة في مكة، ويعلوها هلال ضخم. اكتمل المجمع سنة 2012 وصار علامة بصرية ملازمة لأفق مكة المكرمة الحديث.",
+   "history": "أُنشئ المجمع ضمن مشروع وقف الملك عبدالعزيز لتطوير المنطقة المركزية حول الحرم واستيعاب أعداد متزايدة من الزوار، وافتُتحت أبراجه تباعاً حتى اكتماله سنة 2012.",
+   "importance": "من أطول مباني العالم وأكبر وجوه الساعات، ونموذج لعمارة الضيافة الحديثة في خدمة ضيوف الرحمن.",
+   "facts": [
+    "يتكون المجمع من 7 أبراج جنوب المسجد الحرام",
+    "ارتفاع برج الساعة نحو 601 متر",
+    "وجوه الساعة بنحو 43×43 متراً، من الأكبر عالمياً",
+    "اكتمل البناء سنة 2012"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraj_Al_Bait_Tower.jpg?width=1200",
+     "author": "King Eliot",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Abraj_Al_Bait_Tower.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Saudi_Arabia"
+    }
+   ]
+  },
+  {
+   "id": "al-hada",
+   "name": "الهدا وطريقه الجبلي",
+   "nameEn": "Al-Hada and Its Mountain Road",
+   "region": "مكة المكرمة",
+   "regionEn": "Makkah",
+   "city": "الطائف",
+   "cityEn": "Taif",
+   "category": "طبيعي",
+   "lat": 21.36861,
+   "lng": 40.28472,
+   "summary": "مصيف جبلي بارد فوق جبال السروات يصله بمكة أحد أشهر الطرق الجبلية المتعرجة في المملكة.",
+   "summaryEn": "A cool mountain resort above the Sarawat escarpment, linked to Makkah by a famous winding mountain road.",
+   "description": "على حافة جبال السروات غرب الطائف تقع الهدا على ارتفاع يقارب ألفي متر، حيث يعتدل الطقس صيفاً وتنتشر المزارع والمنتجعات وإطلالات الجروف. يشتهر المكان بطريق الهدا الجبلي الذي ينحدر نحو 22 كيلومتراً بمنعطفات حادة وأنفاق نحو وادي نعمان ومكة المكرمة، بفارق ارتفاع يقارب 1500 متر، ويُعد من أجمل الطرق الجبلية في المملكة وأكثرها إثارة. يعمل تلفريك الهدا بين القمة وأسفل الجبل فيمنح الزوار مشهداً بانورامياً للطريق والوديان.",
+   "history": "افتُتح طريق مكة–الطائف الجبلي عبر الهدا سنة 1965م، فاختصر رحلة كانت تستغرق أياماً عبر الدروب الجبلية، وصارت الهدا مصيفاً معروفاً لأهل مكة وجدة.",
+   "importance": "وجهة صيفية رئيسية في منطقة مكة المكرمة، وطريقها الجبلي معلم هندسي وسياحي بحد ذاته.",
+   "facts": [
+    "ترتفع المنطقة نحو 2000 متر عن سطح البحر",
+    "طول الطريق الجبلي نحو 22 كم بمنعطفات حادة",
+    "فارق الارتفاع بين الهدا ووادي نعمان يقارب 1500 متر",
+    "افتُتح طريق مكة–الطائف الجبلي سنة 1965م"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Hada_mountain_road%2C_al-Taif%2C_Saudi_Arabia_(5).jpg?width=1200",
+     "author": "Richard Mortel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al-Hada_mountain_road,_al-Taif,_Saudi_Arabia_(5).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Al_Hada"
+    }
+   ]
+  },
+  {
+   "id": "al-shafa",
+   "name": "الشفا",
+   "nameEn": "Al-Shafa",
+   "region": "مكة المكرمة",
+   "regionEn": "Makkah",
+   "city": "الطائف",
+   "cityEn": "Taif",
+   "category": "طبيعي",
+   "lat": 21.06944,
+   "lng": 40.31194,
+   "summary": "قرية جبلية خضراء جنوب غرب الطائف تشتهر ببساتين الفاكهة وورد الطائف وقممها العالية.",
+   "summaryEn": "A green mountain village southwest of Taif, famed for fruit orchards, Taif roses and high peaks.",
+   "description": "على بعد نحو 25 كيلومتراً جنوب غرب الطائف تتدرج الشفا على سفوح جبال السروات بارتفاع يتراوح بين 2200 و2500 متر، فتنعم بطقس بارد صيفاً وضباب موسمي يلف قممها. تنتشر حولها بساتين المشمش والخوخ والرمان وحقول ورد الطائف الشهير الذي تُقطف أزهاره فجراً لصناعة العطور. يقرب منها جبل دكا، من أعلى قمم المنطقة، وتطل منحدراتها الغربية على أودية تهامة العميقة في مشهد يجمع الخضرة والجروف.",
+   "history": "عُرفت الشفا منذ قرون بقراها الزراعية الجبلية ومدرجاتها، وكانت جزءاً من مصايف الطائف التي قصدها أهل الحجاز هرباً من حر الصيف.",
+   "importance": "من أبرز وجهات السياحة الجبلية والزراعية في الطائف، وموطن رئيسي لورد الطائف العطري.",
+   "facts": [
+    "تقع جنوب غرب الطائف بنحو 25 كم",
+    "ارتفاعها بين 2200 و2500 متر تقريباً",
+    "تشتهر ببساتين الفاكهة وورد الطائف",
+    "يقرب منها جبل دكا من أعلى قمم السروات"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jabal_Dakka%2C_Al_Shafa.jpg?width=1200",
+     "author": "Saanina",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jabal_Dakka,_Al_Shafa.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ash_Shafa"
+    },
+    {
+     "name": "Saudipedia",
+     "url": "https://saudipedia.com/en/taif-governorate"
+    }
+   ]
+  },
+  {
+   "id": "al-rahmah-mosque",
+   "name": "مسجد الرحمة (المسجد العائم)",
+   "nameEn": "Al-Rahmah Mosque (Floating Mosque)",
+   "region": "مكة المكرمة",
+   "regionEn": "Makkah",
+   "city": "جدة",
+   "cityEn": "Jeddah",
+   "category": "ديني",
+   "lat": 21.64861,
+   "lng": 39.10083,
+   "summary": "مسجد أبيض يقوم على ركائز فوق مياه البحر الأحمر على كورنيش جدة فيبدو عائماً عند المد.",
+   "summaryEn": "A white mosque standing on piles over the Red Sea on Jeddah's Corniche, appearing to float at high tide.",
+   "description": "على الكورنيش الشمالي لجدة يقف مسجد الرحمة فوق ركائز خرسانية في مياه البحر الأحمر، فإذا ارتفع المد أحاطت به المياه من كل جانب وبدا كأنه يعوم على السطح، ومن هنا جاء لقبه المسجد العائم. بُني سنة 1985 على مساحة تقارب 2400 متر مربع، وتتوّجه قبة رئيسية فيروزية تحيط بها 52 قبة صغيرة و23 مظلة خارجية، ويتسع لنحو ألفي مصلٍّ. يجمع تصميمه بين العمارة الإسلامية التقليدية والحديثة، وهو من أكثر معالم جدة تصويراً خاصة عند الغروب.",
+   "history": "افتُتح المسجد سنة 1985 وكان اسمه أولاً مسجد السيدة فاطمة، ثم غُيّر إلى مسجد الرحمة، ويوصف بأنه أول مسجد يُبنى فوق سطح البحر.",
+   "importance": "أيقونة معمارية على واجهة جدة البحرية ووجهة للصلاة والزيارة على الكورنيش.",
+   "facts": [
+    "بُني سنة 1985 على ركائز فوق البحر الأحمر",
+    "مساحته نحو 2400 متر مربع",
+    "تحيط بقبته الرئيسية 52 قبة صغيرة و23 مظلة",
+    "كان اسمه أولاً مسجد السيدة فاطمة"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Rahmah_Mosque_7.jpg?width=1200",
+     "author": "Tahir mq",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al-Rahmah_Mosque_7.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Al-Rahmah_Mosque"
+    },
+    {
+     "name": "Saudipedia",
+     "url": "https://saudipedia.com/en/al-rahma-mosque"
+    },
+    {
+     "name": "SPA",
+     "url": "https://www.spa.gov.sa/en/N2276744"
+    }
+   ]
+  },
+  {
+   "id": "nassif-house",
+   "name": "بيت نصيف",
+   "nameEn": "Nassif House",
+   "region": "مكة المكرمة",
+   "regionEn": "Makkah",
+   "city": "جدة",
+   "cityEn": "Jeddah",
+   "category": "ثقافي",
+   "lat": 21.48389,
+   "lng": 39.18778,
+   "summary": "بيت حجري مرجاني برواشين خشبية في جدة التاريخية، أقام فيه الملك عبدالعزيز عند دخوله جدة.",
+   "summaryEn": "A coral-stone tower house with wooden rawashin in Historic Jeddah, once home to King Abdulaziz.",
+   "description": "في قلب حي البلد بجدة، على سوق العلوي، يقوم بيت نصيف بواجهاته المغطاة بالرواشين الخشبية المنحوتة التي تظلل النوافذ وتلطف الهواء. بُني بالحجر المرجاني المعروف بالكاشور المجلوب من ساحل البحر الأحمر، وبدأ تشييده سنة 1872 لعمر نصيف أفندي واكتمل بحلول 1881، ويضم عشرات الغرف حول فناء داخلي وسلّماً واسعاً قيل إنه صُمم لتصعد عليه الدواب محملة بالماء والمؤن. أمام البيت شجرة نيم عتيقة صارت علامة للعنوان، واليوم يعمل مركزاً ثقافياً ومتحفاً ضمن جدة التاريخية المدرجة في التراث العالمي.",
+   "history": "أقام الملك عبدالعزيز آل سعود في البيت بعد دخوله جدة سنة 1925م، ثم آلت ملكيته للدولة في السبعينيات فحُوّل إلى مكتبة ثم مركز ثقافي ومتحف.",
+   "importance": "أشهر بيوت جدة التاريخية ونموذج رفيع لعمارة الحجر المرجاني والرواشين على ساحل البحر الأحمر.",
+   "facts": [
+    "بدأ بناؤه سنة 1872 واكتمل بحلول 1881",
+    "بُني لعمر نصيف أفندي على سوق العلوي بالبلد",
+    "أقام فيه الملك عبدالعزيز سنة 1925م",
+    "مبني بالحجر المرجاني (الكاشور) ورواشين خشبية"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bayt_Nasif%2C_1872%2C_old_Jeddah%2C_Saudi_Arabia_(5)_(50703484406).jpg?width=1200",
+     "author": "Richard Mortel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bayt_Nasif,_1872,_old_Jeddah,_Saudi_Arabia_(5)_(50703484406).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Nasseef_House"
+    },
+    {
+     "name": "Saudipedia",
+     "url": "https://saudipedia.com/en/nassif-house"
+    },
+    {
+     "name": "Archnet",
+     "url": "https://www.archnet.org/sites/3794"
+    }
+   ]
+  },
+  {
+   "id": "mount-uhud",
+   "name": "جبل أحد",
+   "nameEn": "Mount Uhud",
+   "region": "المدينة المنورة",
+   "regionEn": "Madinah",
+   "city": "المدينة المنورة",
+   "cityEn": "Madinah",
+   "category": "ديني",
+   "lat": 24.51028,
+   "lng": 39.61389,
+   "summary": "الجبل الشمالي للمدينة الذي وقعت عند سفحه غزوة أحد واستشهد عنده حمزة رضي الله عنه.",
+   "summaryEn": "The mountain north of Madinah at whose foot the Battle of Uhud was fought in 625 CE.",
+   "description": "شمال المدينة المنورة يمتد جبل أحد نحو سبعة كيلومترات ونصف بسلسلة صخرية حمراء ترتفع قمته إلى 1077 متراً، ويفصله عن المدينة وادي قناة وبساتين النخيل. عند سفحه الجنوبي وقعت غزوة أحد سنة 3هـ/625م، ويقرب منه جبل الرماة الصغير ومقبرة شهداء أحد حيث دُفن حمزة بن عبدالمطلب رضي الله عنه وسبعون من الصحابة. يزور المكان الحجاج والمعتمرون للسلام على الشهداء واستحضار دروس المعركة.",
+   "history": "وقعت غزوة أحد في شوال سنة 3هـ بين المسلمين وقريش، واستشهد فيها نحو سبعين صحابياً في مقدمتهم حمزة عم النبي ﷺ الملقب بسيد الشهداء.",
+   "importance": "من أعظم معالم السيرة النبوية في المدينة، قال فيه النبي ﷺ «أحد جبل يحبنا ونحبه».",
+   "facts": [
+    "ارتفاعه 1077 متراً وطوله نحو 7.5 كم",
+    "وقعت غزوة أحد عند سفحه سنة 3هـ/625م",
+    "استشهد نحو 70 صحابياً منهم حمزة رضي الله عنه",
+    "يقع شمال المدينة المنورة قرب وادي قناة"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jabal-e-Uhud.jpg?width=1200",
+     "author": "Bintladen",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jabal-e-Uhud.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mount_Uhud"
+    }
+   ]
+  },
+  {
+   "id": "masjid-al-qiblatain",
+   "name": "مسجد القبلتين",
+   "nameEn": "Masjid al-Qiblatain",
+   "region": "المدينة المنورة",
+   "regionEn": "Madinah",
+   "city": "المدينة المنورة",
+   "cityEn": "Madinah",
+   "category": "ديني",
+   "lat": 24.4840861,
+   "lng": 39.5789083,
+   "summary": "مسجد ارتبط في الموروث بتحويل القبلة من بيت المقدس إلى الكعبة، وكان له محرابان.",
+   "summaryEn": "The mosque traditionally linked to the change of the qibla from Jerusalem to the Kaaba.",
+   "description": "على تل في حي بني سلمة شمال غرب المدينة المنورة، على بعد نحو خمسة كيلومترات من المسجد النبوي، يقوم مسجد القبلتين بقبتيه البيضاوين ومئذنته الواحدة. أُسس في السنة الثانية للهجرة، ويُروى أن النبي ﷺ كان يصلي فيه بأصحابه حين نزل أمر تحويل القبلة إلى الكعبة فاستداروا أثناء الصلاة، فصار للمسجد محرابان: واحد نحو بيت المقدس وآخر نحو مكة. البناء الحالي حديث من سنة 1987 بتصميم المعماري عبدالواحد الوكيل، ويقصده زوار المدينة ضمن جولة معالم السيرة.",
+   "history": "يعود تأسيسه إلى سنة 2هـ/623م، وتختلف الروايات في تفاصيل حادثة تحويل القبلة والمسجد الذي وقعت فيه، لكن الموروث المديني ربطها بهذا الموضع.",
+   "importance": "شاهد على لحظة مفصلية في تاريخ العبادة الإسلامية حين تحولت القبلة إلى الكعبة المشرفة.",
+   "facts": [
+    "يقع نحو 5 كم شمال غرب المسجد النبوي",
+    "أُسس سنة 2هـ/623م",
+    "كان فيه محرابان نحو بيت المقدس ونحو الكعبة",
+    "البناء الحالي من سنة 1987 بتصميم عبدالواحد الوكيل"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Masjid_al-Qiblatain.jpg?width=1200",
+     "author": "Aiman titi",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Masjid_al-Qiblatain.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Masjid_al-Qiblatain"
+    }
+   ]
+  },
+  {
+   "id": "hejaz-railway-museum",
+   "name": "محطة سكة حديد الحجاز ومتحفها",
+   "nameEn": "Hejaz Railway Station and Museum",
+   "region": "المدينة المنورة",
+   "regionEn": "Madinah",
+   "city": "المدينة المنورة",
+   "cityEn": "Madinah",
+   "category": "ثقافي",
+   "lat": 24.46194,
+   "lng": 39.60099,
+   "summary": "المحطة الطرفية الجنوبية لخط دمشق–المدينة العثماني، تحولت مبانيها وقاطراتها إلى متحف.",
+   "summaryEn": "The southern terminus of the Ottoman Damascus–Madinah railway, now a museum with historic locomotives.",
+   "description": "في حي العنبرية غرب المسجد النبوي بنحو كيلومتر، بجوار مسجد العنبرية، تقوم محطة سكة حديد الحجاز بمبانيها الحجرية ذات الأقواس وورشة إصلاح القاطرات والساحات التي تحتضن قاطرات وعربات بخارية قديمة. كانت المحطة نهاية الخط القادم من دمشق عبر الأردن وتبوك، واختصر وصوله سنة 1908 رحلة الحجاج من نحو أربعين يوماً إلى أيام معدودة. توقف الخط بعد الحرب العالمية الأولى، ثم رُممت المحطة وحُوّلت إلى متحف يعرض تاريخ المدينة المنورة وسكة الحجاز.",
+   "history": "بدأ إنشاء خط حديد الحجاز سنة 1900م في عهد السلطان عبدالحميد الثاني بتبرعات المسلمين، ووصل إلى المدينة وافتُتحت محطته سنة 1908م، ثم تضرر في الحرب العالمية الأولى ولم يعد للعمل جنوباً.",
+   "importance": "أهم شاهد باقٍ على مشروع سكة حديد الحجاز، ونموذج للعمارة العثمانية في المدينة المنورة.",
+   "facts": [
+    "المحطة الطرفية الجنوبية لخط دمشق–المدينة",
+    "وصل الخط وافتُتحت المحطة سنة 1908م",
+    "تقع في حي العنبرية بجوار مسجد العنبرية",
+    "تضم قاطرات وعربات بخارية وورشة إصلاح تاريخية"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Madinah_Museum.JPG?width=1200",
+     "author": "Imam Khairul Annas",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Madinah_Museum.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hejaz_Railway_Museum"
+    },
+    {
+     "name": "The Hejaz Railway",
+     "url": "https://www.thehejazrailway.com/medina-station"
+    },
+    {
+     "name": "Saudipedia",
+     "url": "https://saudipedia.com/en/list-of-contents-of-al-madinah-al-munawwarah-museum"
+    }
+   ]
+  },
+  {
+   "id": "alula-old-town",
+   "name": "البلدة القديمة بالعلا (الديرة)",
+   "nameEn": "AlUla Old Town (Ad-Deerah)",
+   "region": "المدينة المنورة",
+   "regionEn": "Madinah",
+   "city": "العلا",
+   "cityEn": "AlUla",
+   "category": "أثري",
+   "lat": 26.6254,
+   "lng": 37.9147,
+   "summary": "بلدة طينية عمرها نحو سبعة قرون ببيوت متلاصقة وأزقة ضيقة تحت جبل موسى بالعلا.",
+   "summaryEn": "A seven-century-old mud-brick town of tightly packed houses beneath the cliffs of AlUla.",
+   "description": "عند سفح الجروف الرملية في وادي العلا تتكئ البلدة القديمة المعروفة بالديرة، نحو 870 وحدة سكنية طينية متلاصقة تتخللها أزقة ضيقة مسقوفة وأكثر من 400 متجر وخمس ساحات، بُنيت بعض جدرانها بأحجار معاد استخدامها من آثار دادان ولحيان القريبة. سكنها الأهالي قروناً حتى غادرها آخرهم في الثمانينيات إلى الأحياء الحديثة، فبقيت مدينة صامتة تحفظ تخطيط البلدات الواحية. تخضع البلدة اليوم لترميم واسع من الهيئة الملكية للعلا وأعيد فتح أجزاء منها للزوار والمقاهي والحرف.",
+   "history": "يرجع أصل البلدة إلى نحو القرن الثاني عشر أو الثالث عشر الميلادي على طريق البخور والحج، واستمرت مأهولة نحو سبعة قرون حتى هُجرت في الثمانينيات من القرن العشرين.",
+   "importance": "أكبر بلدة طينية تاريخية باقية في شمال غرب المملكة، وقلب تجربة العلا التراثية.",
+   "facts": [
+    "نحو 870 وحدة سكنية طينية وأكثر من 400 متجر",
+    "عمرها نحو سبعة قرون",
+    "أُعيد استخدام أحجار دادانية ولحيانية في بعض مبانيها",
+    "غادرها آخر سكانها في الثمانينيات"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Ula_Old_Town_2021.jpg?width=1200",
+     "author": "Richard Mortel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al-Ula_Old_Town_2021.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Old_Town,_Al-Ula"
+    },
+    {
+     "name": "Saudipedia",
+     "url": "https://saudipedia.com/en/alula-old-town"
+    }
+   ]
+  },
+  {
+   "id": "dadan",
+   "name": "دادان (الخريبة)",
+   "nameEn": "Dadan (Al-Khuraybah)",
+   "region": "المدينة المنورة",
+   "regionEn": "Madinah",
+   "city": "العلا",
+   "cityEn": "AlUla",
+   "category": "أثري",
+   "lat": 26.6562,
+   "lng": 37.9137,
+   "summary": "عاصمة مملكتي دادان ولحيان على طريق البخور، بمقابر منحوتة في الجرف ونقوش قديمة.",
+   "summaryEn": "Capital of the Dadanite and Lihyanite kingdoms on the incense route, with cliff-carved tombs.",
+   "description": "شمال البلدة القديمة بالعلا يمتد موقع الخريبة الأثري حيث قامت دادان، عاصمة مملكة دادان ثم مملكة لحيان بين القرنين السادس والأول قبل الميلاد تقريباً. كشفت الحفريات بقايا مدينة ومعبداً كبيراً ومنصات حجرية، وفي الجرف الصخري المشرف عليها نُحتت مقابر واجهاتها مزخرفة، أشهرها مقبرتا الأسود بنحتهما البارز. تنتشر في الموقع نقوش بالخطين الداداني واللحياني توثق ملوكاً وكهنة وقوافل، وتشهد على دور العلا محطة رئيسية على طريق البخور بين جنوب الجزيرة والشام.",
+   "history": "ازدهرت دادان مملكةً تجارية في الألف الأول قبل الميلاد، وخلفها اللحيانيون الذين مدّوا نفوذهم شمالاً، وذُكرت دادان في نصوص قديمة وفي القرآن الكريم ضمن قوافل التجارة.",
+   "importance": "من أهم عواصم الممالك العربية القديمة في شمال غرب الجزيرة، ومفتاح فهم حضارة العلا قبل الأنباط.",
+   "facts": [
+    "عاصمة مملكتي دادان ثم لحيان تقريباً بين القرنين 6 و1 ق.م",
+    "تقع على طريق البخور في وادي العلا",
+    "فيها مقابر منحوتة في الجرف منها مقبرتا الأسود",
+    "تضم نقوشاً دادانية ولحيانية وبقايا معبد"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_site_of_Dadan_at_al-Ula%2C_1st_millenium_BCE%2C_Saudi_Arabia_38.jpg?width=1200",
+     "author": "Prof. Mortel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ancient_site_of_Dadan_at_al-Ula,_1st_millenium_BCE,_Saudi_Arabia_38.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dedanites"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/al-Ula"
+    }
+   ]
+  },
+  {
+   "id": "khaybar",
+   "name": "واحة خيبر",
+   "nameEn": "Khaybar Oasis",
+   "region": "المدينة المنورة",
+   "regionEn": "Madinah",
+   "city": "خيبر",
+   "cityEn": "Khaybar",
+   "category": "أثري",
+   "lat": 25.69861,
+   "lng": 39.2925,
+   "summary": "واحة نخيل وحصون بازلتية شمال المدينة، استيطانها يمتد من العصر البرونزي إلى غزوة خيبر.",
+   "summaryEn": "A palm oasis with basalt fortresses north of Madinah, settled since the Bronze Age.",
+   "description": "على بعد نحو 153 كيلومتراً شمال المدينة المنورة تنبسط واحة خيبر بين حقول الحرة البازلتية السوداء، بساتين نخيل تسقيها العيون وتتخللها قرى طينية مهجورة وحصون حجرية على المرتفعات، أشهرها حصن القموص. كشفت أبحاث حديثة استيطاناً من العصر البرونزي، منه موقع النطاة المسوّر الذي يعود إلى نحو 2400–1500 قبل الميلاد، ما يجعل الواحة من أقدم مراكز الاستقرار في شمال الحجاز. وفي سنة 7هـ/628م وقعت غزوة خيبر الشهيرة في السيرة النبوية.",
+   "history": "سكنت الواحة جماعات متعاقبة منذ العصر البرونزي، وازدهرت بمزارعها وحصونها في الجاهلية وصدر الإسلام، وارتبط اسمها بغزوة خيبر سنة 628م.",
+   "importance": "واحة تاريخية تجمع آثار ما قبل التاريخ ومعالم السيرة، وجزء من مشروع تطوير العلا وخيبر السياحي.",
+   "facts": [
+    "تبعد نحو 153 كم شمال المدينة المنورة",
+    "فيها موقع النطاة من العصر البرونزي نحو 2400–1500 ق.م",
+    "وقعت غزوة خيبر سنة 7هـ/628م",
+    "تشتهر بحصونها البازلتية وبساتين النخيل"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qamus_-_top_view.jpg?width=1200",
+     "author": "Hardscarf",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Qamus_-_top_view.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Khaybar"
+    }
+   ]
+  },
+  {
+   "id": "yanbu-old-town",
+   "name": "ينبع البحر التاريخية",
+   "nameEn": "Historic Yanbu Al-Bahr",
+   "region": "المدينة المنورة",
+   "regionEn": "Madinah",
+   "city": "ينبع",
+   "cityEn": "Yanbu",
+   "category": "ساحلي",
+   "lat": 24.0809,
+   "lng": 38.0582,
+   "summary": "ميناء المدينة المنورة التاريخي على البحر الأحمر ببيوت الحجر المرجاني والرواشين.",
+   "summaryEn": "Madinah's historic Red Sea port, with coral-stone houses and wooden rawashin.",
+   "description": "على ساحل البحر الأحمر تقع ينبع البحر، الميناء التاريخي للمدينة المنورة وبوابتها البحرية عبر القرون، حيث استقبلت قوافل التجارة والحجاج القادمين بحراً. في حيّها القديم، ومنه حي السور، تصطف بيوت الحجر المرجاني بواجهات الرواشين الخشبية المزخرفة وأزقة ضيقة تظللها المباني، شاهدة على ازدهار المدينة في العهد العثماني. لعبت ينبع دوراً عسكرياً في الحرب العالمية الأولى، ومنذ السبعينيات قامت إلى جوارها ينبع الصناعية الحديثة، فجمعت المدينة بين الميناء التراثي والصناعة والشواطئ والغوص.",
+   "history": "عُرفت ينبع منذ العصور القديمة محطة على طرق التجارة والبخور البحرية، وازدهرت في العهدين المملوكي والعثماني ميناءً للمدينة المنورة، ثم صارت قاعدة بحرية وصناعية حديثة.",
+   "importance": "وجهة ساحلية تجمع التراث العمراني الحجازي والشواطئ والأنشطة البحرية في منطقة المدينة المنورة.",
+   "facts": [
+    "الميناء التاريخي للمدينة المنورة على البحر الأحمر",
+    "بيوتها القديمة من الحجر المرجاني والرواشين",
+    "ازدهرت في العهد العثماني ولها دور في الحرب العالمية الأولى",
+    "قامت ينبع الصناعية الحديثة منذ السبعينيات"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Traditional_architecture_in_old_Yanbu%2C_Saudi_Arabia_(9).jpg?width=1200",
+     "author": "Richard Mortel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Traditional_architecture_in_old_Yanbu,_Saudi_Arabia_(9).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Yanbu"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Yanbu_Commercial_Port"
+    }
+   ]
+  }
+,
+  {
+   "id": "al-khabra-heritage-town",
+   "name": "بلدة الخبراء التراثية",
+   "nameEn": "Al-Khabra Heritage Town",
+   "region": "القصيم",
+   "regionEn": "Qassim",
+   "city": "رياض الخبراء",
+   "cityEn": "Riyadh Al-Khabra",
+   "category": "أثري",
+   "lat": 26.0638,
+   "lng": 43.6508,
+   "summary": "بلدة طينية دائرية التخطيط على وادي الرمة بمئات المنازل والجامع والسوق والأبواب الأربعة.",
+   "summaryEn": "A circular mud-brick town on Wadi al-Rummah with hundreds of houses around its mosque and market.",
+   "description": "على الضفة الشمالية لوادي الرمة، على بعد نحو ستين كيلومتراً عن بريدة، تقوم بلدة الخبراء التراثية بتخطيط دائري نادر: مئات المنازل الطينية المتلاصقة تلتف حول السوق والجامع في القلب، ويحيط بها سور تفتح فيه أربعة أبواب. تحفظ الأزقة الضيقة والمجالس والمساجد صورة بلدات القصيم الزراعية التي عاشت على ماء الوادي وبساتين النخيل. رُممت البلدة وأُعيد تأهيل أجزاء منها للزيارة والفعاليات التراثية، فصارت من أبرز شواهد العمارة الطينية في المنطقة.",
+   "history": "اختلف المؤرخون في سنة تأسيسها، ومن أشهر الأقوال أنها أُسست سنة 1115هـ/1703م، وازدهرت بلدةً زراعية وتجارية على ضفاف وادي الرمة قبل أن ينتقل سكانها إلى رياض الخبراء الحديثة.",
+   "importance": "من أكمل البلدات الطينية الباقية في القصيم ونموذج فريد للتخطيط الدائري في نجد.",
+   "facts": [
+    "تقع على الضفة الشمالية لوادي الرمة نحو 60 كم عن بريدة",
+    "نحو 350–400 منزل طيني بتخطيط دائري حول السوق والجامع",
+    "لها أربعة أبواب في سورها",
+    "من أشهر أقوال تأسيسها سنة 1115هـ/1703م"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2%D8%A8%D9%84%D8%AF%D8%A9_%D8%A7%D9%84%D8%AE%D8%A8%D8%B1%D8%A7%D8%A1.jpg?width=1200",
+     "author": "Heritage Commission (هيئة التراث)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:2%D8%A8%D9%84%D8%AF%D8%A9_%D8%A7%D9%84%D8%AE%D8%A8%D8%B1%D8%A7%D8%A1.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Saudipedia",
+     "url": "https://saudipedia.com/%D8%A8%D9%84%D8%AF%D8%A9-%D8%A7%D9%84%D8%AE%D8%A8%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9"
+    },
+    {
+     "name": "Alkhabra Village",
+     "url": "https://alkhabravillage.sa/history.html"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%AF%D8%A9_%D8%A7%D9%84%D8%AE%D8%A8%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9"
+    }
+   ]
+  },
+  {
+   "id": "hasat-al-nasla",
+   "name": "حصاة النصلة (صخرة عنترة)",
+   "nameEn": "Hasat al-Nasla (Antarah's Rock)",
+   "region": "القصيم",
+   "regionEn": "Qassim",
+   "city": "عيون الجواء",
+   "cityEn": "Uyun Al-Jawa",
+   "category": "أثري",
+   "lat": 26.553883,
+   "lng": 43.59389,
+   "summary": "صخرة رملية حمراء مخروطية تحمل نقوشاً ثمودية، ارتبطت في الموروث بعنترة وعبلة.",
+   "summaryEn": "A conical red sandstone rock with Thamudic inscriptions, linked in folklore to Antarah and Abla.",
+   "description": "شمال غاف الجواء في محافظة عيون الجواء تنتصب حصاة النصلة، كتلة رملية حمراء مخروطية نحتتها الرياح فانفردت عن الجبال حولها ومن هنا جاء اسمها. على سطحها نقوش ثمودية ورسوم للجمال والوعول ووسوم قبائل قديمة تشهد على مرور القوافل والرعاة بالمكان منذ قرون طويلة. وفي الذاكرة الشعبية ارتبطت الصخرة المجاورة، صخرة عنترة، بقصة الشاعر الجاهلي عنترة بن شداد وعبلة في أرض الجواء التي ذكرها في معلقته، وهي نسبة أدبية شعبية لا دليل أثرياً قاطعاً عليها، لكنها منحت المكان شهرته.",
+   "history": "تحمل الصخرة نقوشاً ثمودية تعود إلى قرون ما قبل الإسلام وبعده، وتقع في منطقة الجواء التي ورد ذكرها في الشعر الجاهلي.",
+   "importance": "موقع نقوش صخرية مهم في القصيم، ونقطة التقاء بين الآثار والأدب العربي القديم في الذاكرة الشعبية.",
+   "facts": [
+    "صخرة رملية حمراء مخروطية شمال غاف الجواء",
+    "عليها نقوش ثمودية ورسوم جمال ووعول ووسوم",
+    "ارتبطت في الموروث الشعبي بعنترة وعبلة",
+    "تقع في منطقة الجواء المذكورة في معلقة عنترة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D8%A9_%D8%A7%D9%84%D9%86%D8%B5%D9%84%D8%A9"
+    },
+    {
+     "name": "Saudipedia",
+     "url": "https://saudipedia.com/%D9%82%D8%B5%D8%B1-%D9%88%D8%B5%D8%AE%D8%B1%D8%A9-%D8%B9%D9%86%D8%AA%D8%B1%D8%A9"
+    },
+    {
+     "name": "SPA",
+     "url": "https://www.spa.gov.sa/en/N2691496"
+    }
+   ]
+  },
+  {
+   "id": "al-ghada-park",
+   "name": "منتزهات الغضا",
+   "nameEn": "Al-Ghada Parks",
+   "region": "القصيم",
+   "regionEn": "Qassim",
+   "city": "عنيزة",
+   "cityEn": "Unaizah",
+   "category": "طبيعي",
+   "lat": 26.0445,
+   "lng": 43.8753,
+   "summary": "أكبر حديقة نباتية لأشجار الغضا في العالم بحسب غينيس، غابة صحراوية جنوب عنيزة.",
+   "summaryEn": "The world's largest saxaul botanical garden according to Guinness, a desert forest south of Unaizah.",
+   "description": "جنوب عنيزة بنحو ستة عشر كيلومتراً تمتد منتزهات الغضا، غابة صحراوية واسعة من أشجار الغضا ذات الأغصان الدقيقة الخضراء التي تثبّت الرمال وتقاوم الجفاف والملوحة. في سنة 2021 دخلت المنطقة موسوعة غينيس للأرقام القياسية بوصفها أكبر حديقة نباتية لأشجار الغضا في العالم بمساحة مسجلة تتجاوز 172 مليون متر مربع. يقصدها الأهالي للنزهات البرية والتخييم في موسم الشتاء والربيع، وتعد رئة خضراء وحزاماً بيئياً يحمي عنيزة من زحف الرمال.",
+   "history": "حمت عنيزة أشجار الغضا منذ عقود ومنعت الاحتطاب فيها، فتحولت المنطقة إلى متنزه طبيعي ومحمية مجتمعية قبل تسجيلها عالمياً سنة 2021.",
+   "importance": "إنجاز بيئي عالمي للقصيم ونموذج لحماية الغطاء النباتي الصحراوي بمبادرة محلية.",
+   "facts": [
+    "سُجلت في غينيس سنة 2021 أكبر حديقة غضا في العالم",
+    "مساحتها المسجلة نحو 172 مليون متر مربع",
+    "تبعد نحو 16 كم عن عنيزة",
+    "شجرة الغضا تثبّت الرمال وتتحمل الجفاف"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Guinness World Records",
+     "url": "https://www.guinnessworldrecords.ae/world-records/663832-largest-saxaul-botanical-garden"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%BA%D8%B6%D8%A7_(%D8%A7%D9%82%D8%B5%D9%8A%D9%85)"
+    }
+   ]
+  },
+  {
+   "id": "wadi-al-rummah",
+   "name": "وادي الرمة",
+   "nameEn": "Wadi al-Rummah",
+   "region": "القصيم",
+   "regionEn": "Qassim",
+   "city": "عنيزة",
+   "cityEn": "Unaizah",
+   "category": "طبيعي",
+   "lat": 26.135851,
+   "lng": 43.945558,
+   "summary": "أطول أودية الجزيرة العربية، يعبر القصيم من الغرب إلى الشرق ويسقي بساتينه عند جريانه.",
+   "summaryEn": "The longest wadi in Arabia, crossing Qassim from west to east and watering its farms when it flows.",
+   "description": "يبدأ وادي الرمة من حرات قرب المدينة المنورة ويتجه شرقاً أكثر من خمسمائة كيلومتر عابراً القصيم بين جبال أبانات وبساتين عنيزة وبريدة ورياض الخبراء، حتى ينتهي في رمال الثويرات شرق المنطقة. في مواسم الأمطار الغزيرة يجري الوادي بسيل عريض يملأ مجراه الرملي الواسع ويغذي المياه الجوفية والمزارع على ضفافه، وفي الجفاف يتحول إلى ممر رملي تحفه أشجار الطلح والسدر. تشير الدراسات إلى أنه كان قبل نحو عشرة آلاف سنة نهراً أطول بكثير يمتد نحو الخليج عبر وادي الباطن. النقطة المثبتة هنا على مجراه شمال عنيزة.",
+   "history": "كان الوادي شريان حياة بلدات القصيم الزراعية عبر القرون، وقامت على ضفافه بلدات مثل الخبراء وعنيزة، وارتبط جريانه في الذاكرة المحلية بسنوات الخصب.",
+   "importance": "أهم ظاهرة طبيعية في القصيم وأطول أودية شبه الجزيرة العربية، ومورد مائي وبيئي رئيسي للمنطقة.",
+   "facts": [
+    "أطول أودية الجزيرة العربية بطول يزيد على 500 كم",
+    "ينبع من حرات قرب المدينة وينتهي في رمال الثويرات",
+    "يمر ببلدات القصيم ومنها عنيزة وبريدة والخبراء",
+    "كان نهراً أطول قبل نحو 10,000 سنة"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_al-Rummah_Al_Badayea_Nov_2018_-4.jpeg?width=1200",
+     "author": "Slayym",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Wadi_al-Rummah_Al_Badayea_Nov_2018_-4.jpeg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Wadi_al-Rummah"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%B1%D9%85%D8%A9"
+    }
+   ]
+  },
+  {
+   "id": "buraydah-date-market",
+   "name": "مدينة التمور وسوق بريدة للتمور",
+   "nameEn": "Buraydah Date City and Date Market",
+   "region": "القصيم",
+   "regionEn": "Qassim",
+   "city": "بريدة",
+   "cityEn": "Buraydah",
+   "category": "ثقافي",
+   "lat": 26.3147,
+   "lng": 43.9811,
+   "summary": "سوق موسمي جنوب بريدة يوصف بأنه من أكبر أسواق التمور في العالم بأصناف تتجاوز ثلاثين.",
+   "summaryEn": "A seasonal market south of Buraydah described as one of the world's largest date markets.",
+   "description": "جنوب بريدة على طريق الملك عبدالعزيز تمتد مدينة التمور على مساحة تقارب 165 ألف متر مربع، وفي موسمها الذي يبدأ عادة في أغسطس ويستمر شهرين إلى ثلاثة تتحول إلى سوق مفتوح تعرض فيه آلاف الأطنان من تمور القصيم. يتنافس المزارعون والتجار على أكثر من ثلاثين صنفاً في مقدمتها السكري، ملك تمور القصيم، والبرحي والخلاص، وتقام حول السوق فعاليات كرنفال بريدة للتمور من مزادات ومسابقات ومعارض. صار السوق موعداً سنوياً يجذب التجار والزوار من داخل المملكة وخارجها.",
+   "history": "عُرفت بريدة منذ قرون بسوقها للتمور المرتبط ببساتين القصيم، ثم نُظم السوق في مدينة التمور الحديثة وصار كرنفاله الدولي واجهة لمنتج المنطقة الأول.",
+   "importance": "واجهة اقتصادية وثقافية للقصيم ومنطقة إنتاج التمور، ومن أكبر أسواق التمور الموسمية في العالم.",
+   "facts": [
+    "يبدأ موسمه عادة في أغسطس ويستمر شهرين إلى ثلاثة",
+    "يعرض أكثر من 30 صنفاً أشهرها السكري والبرحي والخلاص",
+    "مساحة مدينة التمور نحو 165 ألف متر مربع",
+    "يقع جنوب بريدة على طريق الملك عبدالعزيز"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Date_City_in_Buraidah_4.JPG?width=1200",
+     "author": "Suliman Al-Kurishan",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Date_City_in_Buraidah_4.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%82_%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9_%D9%84%D9%84%D8%AA%D9%85%D9%88%D8%B1"
+    },
+    {
+     "name": "Buraydah Carnival",
+     "url": "https://buraydahcarnival.com/ar/dates-carnival-in-buraydah"
+    }
+   ]
+  },
+  {
+   "id": "jabal-tamiyyah",
+   "name": "جبل طمية",
+   "nameEn": "Jabal Tamiyyah",
+   "region": "القصيم",
+   "regionEn": "Qassim",
+   "city": "عقلة الصقور",
+   "cityEn": "Uqlat Al-Suqur",
+   "category": "طبيعي",
+   "lat": 25.6042,
+   "lng": 42.0003,
+   "summary": "جبل مخروطي أحمر أقصى غرب القصيم بقمة مستوية ونقوش ثمودية وذكر في الشعر القديم.",
+   "summaryEn": "A red conical mountain in far western Qassim with a flat summit and Thamudic inscriptions.",
+   "description": "أقصى غرب منطقة القصيم قرب طريق القصيم–المدينة، جنوب غرب عقلة الصقور بنحو ثلاثين كيلومتراً، ينتصب جبل طمية مخروطاً أحمر معزولاً يرتفع نحو 1300 متر، قمته شبه مستطيلة ومستوية على مساحة تقارب سبعة آلاف متر مربع. على صخوره نقوش ثمودية ورسوم حيوانات تركها عابرو الدروب القديمة، وذكره الجغرافيون والشعراء في معاجم البلدان. الجبل غير بركاني رغم خلط كثيرين بينه وبين فوهة الوعبة المعروفة بمقلع طمية في حرة كشب، وهو اليوم مقصد لمحبي الرحلات البرية والتسلق في غرب القصيم.",
+   "history": "ذُكر طمية في معاجم البلدان والشعر العربي القديم معلماً على دروب غرب نجد، وتحمل صخوره نقوشاً ثمودية تشهد على قدم ارتياد المنطقة.",
+   "importance": "أبرز معلم طبيعي في غرب القصيم ونقطة تجمع بين الجيولوجيا والنقوش والأدب القديم.",
+   "facts": [
+    "يرتفع نحو 1300 متر أقصى غرب القصيم",
+    "قمته مستوية بمساحة نحو 7000 متر مربع",
+    "عليه نقوش ثمودية ورسوم حيوانات",
+    "يقع نحو 30 كم جنوب غرب عقلة الصقور"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%B7%D9%85%D9%8A%D8%A9"
+    },
+    {
+     "name": "SPA",
+     "url": "https://spa.gov.sa/N2567944"
+    }
+   ]
+  },
+  {
+   "id": "ushaiqer-heritage-village",
+   "name": "قرية أشيقر التراثية",
+   "nameEn": "Ushaiqer Heritage Village",
+   "region": "الرياض",
+   "regionEn": "Riyadh",
+   "city": "شقراء",
+   "cityEn": "Shaqra",
+   "category": "أثري",
+   "lat": 25.3425,
+   "lng": 45.18333,
+   "summary": "بلدة نجدية طينية عتيقة شمال غرب الرياض بأزقة ومساجد ومتحف، رممها أهلها منذ 2003.",
+   "summaryEn": "An ancient Najdi mud-brick town northwest of Riyadh, restored by its own people since 2003.",
+   "description": "على بعد نحو مائتي كيلومتر شمال غرب الرياض تقع أشيقر، من أقدم بلدات نجد التي سُكنت قبل نحو 1500 سنة وكانت محطة لقوافل الحجاج والتجار. تحفظ القرية التراثية بيوتها الطينية المتلاصقة وأزقتها المسقوفة ومساجدها القديمة ومتحفها الذي يعرض أدوات الحياة النجدية، وهي موطن أسر عريقة منها آل الشيخ وآل ثاني. منذ سنة 2003 يقود أهالي أشيقر ترميم بلدتهم بمبادرة أهلية صارت نموذجاً يحتذى في إحياء القرى التراثية، وتستقبل الزوار في مواسم وفعاليات تراثية.",
+   "history": "سُكنت أشيقر قبل نحو خمسة عشر قرناً وازدهرت على طرق القوافل في الوشم، ثم هُجرت بيوتها القديمة إلى الأحياء الحديثة قبل أن يبدأ ترميمها الأهلي سنة 2003.",
+   "importance": "نموذج رائد للترميم الأهلي للقرى التراثية في المملكة وشاهد على عمارة نجد الطينية.",
+   "facts": [
+    "تبعد نحو 200 كم شمال غرب الرياض",
+    "سُكنت قبل نحو 1500 سنة وكانت محطة للحجاج",
+    "بدأ ترميمها الأهلي سنة 2003",
+    "موطن أسر منها آل الشيخ وآل ثاني"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ushaiger_Heritage_Village%2C_Najd%2C_Saudi_Arabia.jpg?width=1200",
+     "author": "Richard Mortel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ushaiger_Heritage_Village,_Najd,_Saudi_Arabia.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ushaiger"
+    },
+    {
+     "name": "Saudipedia",
+     "url": "https://saudipedia.com/en/ushayqir-heritage-village"
+    }
+   ]
+  },
+  {
+   "id": "kingdom-centre",
+   "name": "برج المملكة",
+   "nameEn": "Kingdom Centre",
+   "region": "الرياض",
+   "regionEn": "Riyadh",
+   "city": "الرياض",
+   "cityEn": "Riyadh",
+   "category": "ثقافي",
+   "lat": 24.711389,
+   "lng": 46.674444,
+   "summary": "برج الرياض الأيقوني بقوسه المقلوب وجسره السماوي على ارتفاع يقارب 290 متراً.",
+   "summaryEn": "Riyadh's iconic tower with an inverted arch and a sky bridge near 290 metres.",
+   "description": "في حي العليا على طريق الملك فهد بالرياض يرتفع برج المملكة 302.3 متر بتصميمه الشهير: قوس مقلوب يخترق قمته ويصله جسر سماوي بطول نحو 65 متراً على ارتفاع يقارب 290 متراً، يمنح الزوار إطلالة شاملة على العاصمة. يضم البرج فندقاً ومكاتب ومركز تسوق، واكتمل سنة 2002 فكان أطول مباني المملكة حتى سنة 2012. صار شكله المميز رمزاً بصرياً للرياض الحديثة يظهر في صورها ومنتجاتها السياحية.",
+   "history": "افتُتح البرج سنة 2002 ضمن مشاريع تطوير شمال الرياض، وظل الأطول في المملكة عقداً كاملاً قبل أن تتجاوزه أبراج مكة وجدة.",
+   "importance": "أشهر معالم الرياض الحديثة ومنصة مشاهدة رئيسية على العاصمة من جسره السماوي.",
+   "facts": [
+    "ارتفاعه 302.3 متر واكتمل سنة 2002",
+    "كان الأطول في المملكة حتى سنة 2012",
+    "جسره السماوي بطول نحو 65 متراً على ارتفاع 290 متراً",
+    "يقع في حي العليا على طريق الملك فهد"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kingdom_Centre_Riyadh_2024.jpeg?width=1200",
+     "author": "Hamza A. Durrani",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kingdom_Centre_Riyadh_2024.jpeg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Saudi_Arabia"
+    }
+   ]
+  },
+  {
+   "id": "al-ahsa-oasis",
+   "name": "واحة الأحساء",
+   "nameEn": "Al-Ahsa Oasis",
+   "region": "الشرقية",
+   "regionEn": "Eastern Province",
+   "city": "الهفوف",
+   "cityEn": "Al-Hofuf",
+   "category": "طبيعي",
+   "lat": 25.42944,
+   "lng": 49.62194,
+   "summary": "أكبر واحة نخيل في العالم بمليوني نخلة ونيّف ومئات العيون، وموقع تراث عالمي منذ 2018.",
+   "summaryEn": "The world's largest palm oasis with over two million palms, a UNESCO World Heritage site since 2018.",
+   "description": "في المنطقة الشرقية، على بعد نحو ستين كيلومتراً من ساحل الخليج، تمتد واحة الأحساء بحراً أخضر من نحو مليوني نخلة ونصف تسقيها أكثر من 280 عيناً ارتوازية وقنوات ري تاريخية. تحيط بالواحة مدن وقرى مثل الهفوف والمبرز، وتتخللها قصور ومساجد وأسواق ومواقع أثرية تعود لآلاف السنين. أدرجتها اليونسكو سنة 2018 في قائمة التراث العالمي بوصفها مشهداً ثقافياً متطوراً، وتشتهر بتمورها وفي مقدمتها الخلاص، وبعيونها مثل عين نجم وعين الحارة.",
+   "history": "استقر الإنسان في الأحساء منذ عصور ما قبل التاريخ حول عيونها، وتعاقبت عليها حضارات ودول جعلتها مركزاً زراعياً وتجارياً على طريق الخليج.",
+   "importance": "أكبر واحة في العالم وموقع تراث عالمي، وقلب الإنتاج الزراعي في المنطقة الشرقية.",
+   "facts": [
+    "تراث عالمي منذ 2018 برقم اليونسكو 1563",
+    "نحو 2.5 مليون نخلة وأكثر من 280 عيناً ارتوازية",
+    "توصف بأنها أكبر واحة في العالم",
+    "تبعد نحو 60 كم عن ساحل الخليج"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A7%D9%84%D8%A7%D8%AD%D8%B3%D8%A7%D8%A1W5207.jpg?width=1200",
+     "author": "Yafa.naif",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%A7%D8%AD%D8%B3%D8%A7%D8%A1W5207.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Al-Ahsa_Oasis"
+    },
+    {
+     "name": "UNESCO",
+     "url": "https://whc.unesco.org/en/decisions/7129"
+    }
+   ]
+  },
+  {
+   "id": "al-muftaha-village",
+   "name": "قرية المفتاحة",
+   "nameEn": "Al-Muftaha Village",
+   "region": "عسير",
+   "regionEn": "Asir",
+   "city": "أبها",
+   "cityEn": "Abha",
+   "category": "ثقافي",
+   "lat": 18.212984,
+   "lng": 42.495255,
+   "summary": "حي فني وسط أبها بعمارة عسيرية ونقوش القط، يضم مركزاً ثقافياً ومسرح طلال مداح.",
+   "summaryEn": "An arts quarter in central Abha with Asiri architecture and Al-Qatt murals.",
+   "description": "في قلب أبها تقوم قرية المفتاحة، حي تراثي عمره نحو 260 سنة أعيد تأهيله على الطراز العسيري بجدرانه الطينية وصفوف الحجارة المائلة المعروفة بالرقف التي تحمي الواجهات من المطر، ونقوش القط العسيري الملونة على الجدران والأبواب. منذ أواخر الثمانينيات صارت القرية مركزاً للفنون التشكيلية والحرف، وتضم مركز الملك فهد الثقافي ومسرح طلال مداح ومعارض ومقاهي، ويجاورها سوق الثلاثاء الشعبي من أقدم أسواق عسير. وهي محطة أساسية لزائر أبها للتعرف على هوية المنطقة الفنية والعمرانية.",
+   "history": "أُسست القرية الفنية سنة 1989 بمبادرة الأمير خالد الفيصل أمير عسير آنذاك لإحياء الحي القديم، وتولت وزارة الثقافة الإشراف عليها منذ 2019.",
+   "importance": "واجهة عسير الثقافية والفنية ونموذج لإحياء الأحياء التراثية بالفنون والحرف.",
+   "facts": [
+    "حي تراثي وسط أبها عمره نحو 260 سنة",
+    "أُسست قريته الفنية سنة 1989",
+    "يضم مركز الملك فهد الثقافي ومسرح طلال مداح",
+    "تزينه نقوش القط العسيري ويجاوره سوق الثلاثاء"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A7%D9%84%D9%85%D9%81%D8%AA%D8%A7%D8%AD%D8%A9.jpg?width=1200",
+     "author": "Heritage Commission (هيئة التراث)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D9%81%D8%AA%D8%A7%D8%AD%D8%A9.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Saudipedia",
+     "url": "https://saudipedia.com/en/al-muftaha-village"
+    },
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/saudi-arabia/theplace-al-muftaha-village-in-saudi-arabias-abha-region-dates-back-to-260-years-1712891"
+    }
+   ]
+  },
+  {
+   "id": "wadi-tayyib-al-ism",
+   "name": "وادي طيب اسم",
+   "nameEn": "Wadi Tayyib al-Ism",
+   "region": "تبوك",
+   "regionEn": "Tabuk",
+   "city": "مقنا",
+   "cityEn": "Maqna",
+   "category": "ساحلي",
+   "lat": 28.5597,
+   "lng": 34.8053,
+   "summary": "خانق غرانيتي ضيق ينحدر من الجبال إلى شاطئ خليج العقبة شمال مقنا بعين ماء ونخيل.",
+   "summaryEn": "A narrow granite gorge descending to a Gulf of Aqaba beach north of Maqna.",
+   "description": "شمال مقنا بنحو خمسة عشر كيلومتراً على ساحل خليج العقبة ينحدر وادي طيب اسم خانقاً غرانيتياً ضيقاً بين جدران صخرية شاهقة حتى يصب على شاطئ رملي، وفي مجراه عين ماء وبساتين نخيل صغيرة تمنحه واحة خضراء وسط الجبال الجرداء. يُعد من أجمل المواقع الطبيعية على ساحل تبوك الشمالي، غير أن الوصول إليه قد يكون مقيداً ضمن مناطق التطوير والتصاريح، فينبغي التحقق من إمكانية الزيارة قبل التوجه إليه. أما ربطه في بعض الكتابات بقصص دينية قديمة فتقليد غير مثبت تاريخياً.",
+   "history": "عُرف الوادي محطة ماء ونخيل على ساحل خليج العقبة لسكان مقنا والصيادين والرحالة، وورد اسمه في كتابات الرحالة عن شمال الحجاز.",
+   "importance": "من أبرز المعالم الطبيعية الساحلية في منطقة تبوك حيث تلتقي الجبال بالبحر.",
+   "facts": [
+    "خانق غرانيتي ينحدر إلى شاطئ خليج العقبة",
+    "يقع شمال مقنا بنحو 15 كم",
+    "فيه عين ماء وبساتين نخيل",
+    "قد يكون الوصول إليه مقيداً بتصاريح"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tayyib_Al-Ism"
+    }
+   ]
+  }
+,
+  {
+   "id": "fayd-archaeological-site",
+   "name": "مدينة فيد الأثرية",
+   "nameEn": "Fayd Archaeological City",
+   "region": "حائل",
+   "regionEn": "Hail",
+   "city": "فيد",
+   "cityEn": "Fayd",
+   "category": "أثري",
+   "lat": 27.12028,
+   "lng": 42.52222,
+   "summary": "محطة رئيسية على درب زبيدة في منتصف الطريق بين الكوفة ومكة، بحصن وبرك وآبار عباسية.",
+   "summaryEn": "A major station on the Zubaydah Trail midway between Kufa and Makkah, with Abbasid pools and wells.",
+   "description": "على بعد نحو 120 كيلومتراً جنوب شرق حائل تقع فيد، إحدى أهم محطات درب زبيدة، طريق الحج العراقي الشهير، في منتصف المسافة تقريباً بين الكوفة ومكة المكرمة. ازدهرت المدينة في العصر العباسي فبُني فيها حصن وبركتان كبيرتان لتخزين مياه الأمطار وآبار وقصر خراش، وكشفت حفريات هيئة التراث وجامعة حائل أساسات مبانٍ وأسواق ومسجداً. يضم الموقع متحفاً يعرض مكتشفاته، وهو مدرج ضمن ملف درب زبيدة في القائمة التمهيدية لليونسكو.",
+   "history": "ازدهرت فيد في العصر العباسي محطةً للحجاج والقوافل على درب زبيدة الذي أنشأته السيدة زبيدة زوجة هارون الرشيد، واستمرت عامرة قروناً قبل أن تخبو مع تراجع الطريق.",
+   "importance": "من أكمل محطات درب زبيدة الباقية وشاهد على هندسة المياه وخدمة الحجاج في العصر العباسي.",
+   "facts": [
+    "تبعد نحو 120 كم جنوب شرق حائل",
+    "محطة رئيسية على درب زبيدة بين الكوفة ومكة",
+    "فيها حصن وبركتان كبيرتان وآبار وقصر خراش",
+    "مدرجة ضمن ملف درب زبيدة في القائمة التمهيدية لليونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A7%D9%84%D8%AA%D9%86%D9%82%D9%8A%D8%A8%D8%A7%D8%AA_%D8%A7%D9%84%D8%A7%D8%AB%D8%B1%D9%8A%D8%A9_%D8%A8%D9%85%D9%88%D9%82%D8%B9_%D9%81%D9%8A%D8%AF_%D8%A8%D8%AD%D8%A7%D8%A6%D9%84.jpg?width=1200",
+     "author": "Heritage Commission (هيئة التراث)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%AA%D9%86%D9%82%D9%8A%D8%A8%D8%A7%D8%AA_%D8%A7%D9%84%D8%A7%D8%AB%D8%B1%D9%8A%D8%A9_%D8%A8%D9%85%D9%88%D9%82%D8%B9_%D9%81%D9%8A%D8%AF_%D8%A8%D8%AD%D8%A7%D8%A6%D9%84.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Saudipedia",
+     "url": "https://saudipedia.com/en/fayd-archaeological-city"
+    },
+    {
+     "name": "UNESCO Tentative List",
+     "url": "https://whc.unesco.org/en/tentativelists/6577"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Zubaydah_Trail"
+    }
+   ]
+  },
+  {
+   "id": "al-thulaymah-pool",
+   "name": "بركة الثليمة (الهيثم)",
+   "nameEn": "Al-Thulaymah Pool",
+   "region": "الحدود الشمالية",
+   "regionEn": "Northern Borders",
+   "city": "رفحاء",
+   "cityEn": "Rafha",
+   "category": "أثري",
+   "lat": 29.625,
+   "lng": 43.6127778,
+   "summary": "بركة دائرية عباسية على درب زبيدة قرب رفحاء بجدارين ومصفاة ودرج حجري.",
+   "summaryEn": "A circular Abbasid water pool on the Zubaydah Trail near Rafha.",
+   "description": "قرب رفحاء في منطقة الحدود الشمالية تقع بركة الثليمة، المعروفة أيضاً بالهيثم، إحدى برك درب زبيدة التي أنشئت لتجميع مياه الأمطار وسقيا الحجاج والقوافل في طريقهم بين الكوفة ومكة. البركة دائرية قطرها 32 متراً، يحيط بها جداران حجريان بسماكة 160 و80 سنتيمتراً، وتتصل بها مصفاة مستطيلة لتنقية الماء ودرج عريض ينزل إلى قاعها، وحولها أساسات مبانٍ قديمة. تختلف المصادر في بعدها الدقيق عن رفحاء بين نحو 12 و17 كيلومتراً بحسب نقطة القياس.",
+   "history": "بُنيت البركة في العصر العباسي ضمن منظومة برك وآبار درب زبيدة التي موّلتها السيدة زبيدة، وظلت مورد ماء للمسافرين قروناً.",
+   "importance": "شاهد باقٍ على هندسة المياه العباسية في صحراء الشمال ومحطات درب زبيدة في الحدود الشمالية.",
+   "facts": [
+    "بركة دائرية قطرها 32 متراً على درب زبيدة",
+    "جداراها بسماكة 160 و80 سنتيمتراً",
+    "فيها مصفاة مستطيلة ودرج عرضه 6.5 متر",
+    "من منشآت العصر العباسي قرب رفحاء"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AB%D9%84%D9%8A%D9%85%D8%A9_(%D8%A8%D8%B1%D9%83%D8%A9)"
+    },
+    {
+     "name": "Ajel",
+     "url": "https://ajel.sa/tourism/yv8iyg3ewn"
+    }
+   ]
+  },
+  {
+   "id": "fayfa-mountains",
+   "name": "جبال فيفاء",
+   "nameEn": "Fayfa Mountains",
+   "region": "جازان",
+   "regionEn": "Jazan",
+   "city": "فيفاء",
+   "cityEn": "Fayfa",
+   "category": "طبيعي",
+   "lat": 17.25,
+   "lng": 43.1,
+   "summary": "جبال خضراء مدرّجة تُلّقب بجارة القمر، قممها تقارب ألفي متر فوق سهول جازان.",
+   "summaryEn": "Green terraced mountains nicknamed 'Neighbour of the Moon', rising near 2,000 metres above Jazan.",
+   "description": "شرق جازان بنحو مائة كيلومتر ترتفع جبال فيفاء كتلة خضراء مدرّجة تُلّقب بجارة القمر لارتفاع قممها التي تقارب ألفي متر وملامستها السحاب والضباب. غطت المدرجات الزراعية سفوحها منذ قرون بمحاصيل البن الخولاني والذرة والفواكه، وتناثرت القرى الحجرية على القمم والمنحدرات تصلها طرق جبلية متعرجة. في مواسم الأمطار تكسو الخضرة الجبال وتجري الشلالات في أوديتها، فتغدو من أجمل وجهات جازان الجبلية وأكثرها تصويراً.",
+   "history": "سكنت قبائل فيفاء جبالها منذ قرون وطوّرت مدرجاتها الزراعية وبنّها الخولاني الذي صار منتجاً مسجلاً في التراث العالمي غير المادي ضمن بن خولان.",
+   "importance": "أيقونة جازان الجبلية وموطن البن الخولاني والمدرجات الزراعية التاريخية.",
+   "facts": [
+    "تُلّقب بجارة القمر وقممها تقارب 2000 متر",
+    "تشتهر بالمدرجات الزراعية والبن الخولاني",
+    "تبعد نحو 100 كم شرق جازان",
+    "قراها الحجرية متناثرة على القمم والمنحدرات"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clouds_Embrace_Fayfa_Mountains_in_Jazan_(2025).jpg?width=1200",
+     "author": "Saudi Press Agency (SPA)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Clouds_Embrace_Fayfa_Mountains_in_Jazan_(2025).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Fifa_Mountains"
+    },
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/saudi-arabia/ksas-fayfa-mountains-a-scenic-delight-at-2000-meters-above-sea-level-2561016"
+    }
+   ]
+  },
+  {
+   "id": "wadi-lajab",
+   "name": "وادي لجب",
+   "nameEn": "Wadi Lajab",
+   "region": "جازان",
+   "regionEn": "Jazan",
+   "city": "الريث",
+   "cityEn": "Al-Rayth",
+   "category": "طبيعي",
+   "lat": 17.6095,
+   "lng": 42.9339,
+   "summary": "صدع صخري طوله نحو 11 كم في جبل القهر بشلالات وبرك ونخيل بين جدران شاهقة.",
+   "summaryEn": "An 11-kilometre rock rift in Jabal al-Qahar with waterfalls, pools and palms between towering walls.",
+   "description": "في محافظة الريث شمال شرق جازان بنحو 150 كيلومتراً يشق وادي لجب طريقه صدعاً وانكساراً في الطرف الشرقي لجبل القهر، بطول يقارب 11 كيلومتراً من الشمال إلى الجنوب. يدخل الزائر بالسيارة نحو كيلومترين ثم يضيق الممر فيواصل مشياً بين جدران صخرية يتراوح ارتفاعها بين 300 و800 متر، تتدلى منها الأشجار المعمرة وتجري في قاعها المياه والشلالات والبرك على مدار العام تقريباً، تحفها النخيل والنباتات الاستوائية. اختير الوادي ضمن مواقع الحدائق الجيولوجية المرشحة في المملكة.",
+   "history": "تشكل الوادي بصدع جيولوجي في جبال الريث، وعرفه الأهالي مورد ماء ومرعى، ثم صار في السنوات الأخيرة وجهة مغامرات وسياحة طبيعية بارزة في جازان.",
+   "importance": "من أبرز الأودية الصدعية في المملكة ووجهة رئيسية للسياحة الطبيعية في جازان.",
+   "facts": [
+    "صدع طوله نحو 11 كم في الطرف الشرقي لجبل القهر",
+    "يبعد نحو 150 كم شمال شرق جازان",
+    "جدرانه بين 300 و800 متر وفيه شلالات وبرك",
+    "يُدخل بالسيارة نحو 2 كم ثم مشياً"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "NCVC",
+     "url": "https://ncvc.gov.sa/en/digitalKnowledge/NationalParks/Pages/Wadi-Lajab.aspx"
+    },
+    {
+     "name": "SPA",
+     "url": "https://spa.gov.sa/en/N2397645"
+    }
+   ]
+  },
+  {
+   "id": "najran-valley-dam",
+   "name": "سد وادي نجران",
+   "nameEn": "Najran Valley Dam",
+   "region": "نجران",
+   "regionEn": "Najran",
+   "city": "نجران",
+   "cityEn": "Najran",
+   "category": "طبيعي",
+   "lat": 17.4080889,
+   "lng": 44.0140028,
+   "summary": "سد خرساني مقوس جنوب غرب نجران يحجز مياه الوادي بسعة تقارب 86 مليون متر مكعب.",
+   "summaryEn": "A concrete arch dam southwest of Najran storing about 86 million cubic metres of wadi water.",
+   "description": "جنوب غرب مدينة نجران يقف سد وادي نجران، سد خرساني مقوس يعترض مجرى الوادي بين الجبال ويحجز بحيرة موسمية تغذي المياه الجوفية وتحمي المدينة والمزارع من السيول. اكتمل بناؤه سنة 1981 وافتُتح سنة 1982، ويبلغ أقصى ارتفاعه من الأساسات 73 متراً وطاقته التخزينية نحو 85–86 مليون متر مكعب. تحيط بالبحيرة الجبال والبساتين، وصار الموقع متنزهاً يقصده الأهالي خاصة بعد الأمطار حين يمتلئ السد وتفيض مياهه في مشهد مهيب.",
+   "history": "أُنشئ السد في عهد الملك خالد بن عبدالعزيز وافتُتح سنة 1982 بتكلفة بلغت 277 مليون ريال، ضمن مشاريع حصاد المياه وحماية نجران من السيول.",
+   "importance": "من أكبر سدود المملكة الجنوبية وركيزة الأمن المائي والحماية من السيول في نجران.",
+   "facts": [
+    "سد خرساني مقوس اكتمل سنة 1981 وافتُتح 1982",
+    "أقصى ارتفاعه من الأساسات 73 متراً",
+    "طاقته التخزينية نحو 85–86 مليون متر مكعب",
+    "كلفة إنشائه 277 مليون ريال"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_najran_dam.jpg?width=1200",
+     "author": "Retlaw Snellac Photography",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Wadi_najran_dam.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Najran_Valley_Dam"
+    },
+    {
+     "name": "Najran Municipality",
+     "url": "https://www.najran.gov.sa/en/AboutNajran/TouristAttractions"
+    }
+   ]
+  },
+  {
+   "id": "khairah-forest",
+   "name": "غابة خيرة وشلالها",
+   "nameEn": "Khairah Forest and Waterfall",
+   "region": "الباحة",
+   "regionEn": "Al-Baha",
+   "city": "بني حسن",
+   "cityEn": "Bani Hasan",
+   "category": "طبيعي",
+   "lat": 20.05224,
+   "lng": 41.39772,
+   "summary": "غابة عرعر ومدرجات وشلال شمال غرب الباحة تكسوها الأمطار والضباب في المواسم.",
+   "summaryEn": "A juniper forest with terraces and a waterfall northwest of Al-Baha, green in the rainy season.",
+   "description": "شمال غرب مدينة الباحة قرب مستشفى الملك فهد تمتد غابة خيرة في محافظة بني حسن، غطاء من أشجار العرعر والزيتون البري والطلح يتناثر بين المدرجات الزراعية والصخور. في قلبها يتدفق شلال خيرة المعروف أيضاً بشلال جدر بعد الأمطار، ويقرب منه بئر القلت التاريخي، ويضم الموقع منتزه الأمير مشاري بمرافقه للزوار. في مواسم المطر والضباب تتحول الغابة إلى مشهد أخضر رطب يمثل طبيعة جبال الباحة السروية.",
+   "history": "عُرفت خيرة بمدرجاتها وبئر القلت الذي سقى المزارع قديماً، ثم طُوّرت منتزهاً طبيعياً ضمن منتزهات منطقة الباحة الجبلية.",
+   "importance": "من أبرز منتزهات الباحة الطبيعية ووجهة للتنزه والشلالات الموسمية.",
+   "facts": [
+    "تقع شمال غرب الباحة في محافظة بني حسن",
+    "فيها شلال خيرة (جدر) وبئر القلت",
+    "تضم منتزه الأمير مشاري",
+    "أشجارها العرعر والزيتون البري والطلح"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albaha3.jpg?width=1200",
+     "author": "BrHoOoM",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Albaha3.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%BA%D8%A7%D8%A8%D8%A9_%D8%AE%D9%8A%D8%B1%D8%A9"
+    },
+    {
+     "name": "SPA",
+     "url": "https://www.spa.gov.sa/en/N2373913"
+    }
+   ]
+  },
+  {
+   "id": "zaabal-castle",
+   "name": "قلعة زعبل",
+   "nameEn": "Zaabal Castle",
+   "region": "الجوف",
+   "regionEn": "Al-Jouf",
+   "city": "سكاكا",
+   "cityEn": "Sakaka",
+   "category": "أثري",
+   "lat": 29.9931,
+   "lng": 40.2019,
+   "summary": "حصن حجر وطين على تل شمال سكاكا بأربعة أبراج مخروطية يطل على واحة الجوف.",
+   "summaryEn": "A stone-and-mud fortress on a hill north of Sakaka with four conical towers over the Al-Jouf oasis.",
+   "description": "على تل صخري شمال سكاكا يرتفع نحو خمسين متراً تقوم قلعة زعبل، حصن من الحجر والطين مساحته نحو 5600 متر مربع تحيط به أربعة أبراج ركنية مخروطية للمراقبة، وفي داخله غرف ومجالس وخزان ماء محفور في الصخر، ويُصعد إليه بطريق وحيد متعرج. تشرف القلعة على واحة سكاكا وبساتينها، ويقرب منها بئر سيسرا المنحوتة في الصخر. تُنسب أساسات الموقع أحياناً إلى عصور قديمة منها النبطية، أما البناء الظاهر فأحدث بكثير وتقدر أعماره بين مائتي وأربعمائة سنة، وقد رُممت القلعة حديثاً.",
+   "history": "استُخدم التل موقع مراقبة وحماية لسكاكا عبر قرون، وجُدد بناء القلعة مرات كان آخرها قبل نحو مائتي سنة، وأتمت هيئة التراث ترميمها سنة 2020.",
+   "importance": "أبرز حصون الجوف وأيقونة سكاكا التاريخية المطلة على الواحة.",
+   "facts": [
+    "على تل شمال سكاكا يرتفع نحو 50 متراً",
+    "مساحتها نحو 5600 متر مربع ولها 4 أبراج مخروطية",
+    "يقرب منها بئر سيسرا المنحوتة في الصخر",
+    "رُممت واكتمل ترميمها سنة 2020"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Zabal_Castle"
+    },
+    {
+     "name": "Visit Saudi",
+     "url": "https://www.visitsaudi.com/en/destinations/al-jouf/attractions/zaabal-castle-in-al-jouf"
+    },
+    {
+     "name": "Saudipedia",
+     "url": "https://saudipedia.com/en/antiquities-in-al-jawf-province"
+    }
+   ]
+  }
+ ]
+}

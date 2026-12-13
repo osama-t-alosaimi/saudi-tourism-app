@@ -1,32 +1,6 @@
 {
  "regions": [
   {
-   "about": "مقر العاصمة وأكبر مناطق المملكة سكاناً، تجمع بين الدرعية التاريخية وحي الطريف المسجل في اليونسكو، وأحياء حديثة وأودية وكثبان تحيط بها من كل جهة.",
-   "areaKm2": 404240,
-   "capital": "الرياض",
-   "highlights": [
-    "حي الطريف بالدرعية",
-    "وادي حنيفة",
-    "حافة العالم",
-    "المصمك"
-   ],
-   "lat": 24.7136,
-   "lng": 46.6753,
-   "name": "الرياض",
-   "population2022": 8591748,
-   "tagline": "العاصمة والدرعية وقلب نجد",
-   "nameEn": "Riyadh",
-   "capitalEn": "Riyadh",
-   "taglineEn": "The capital, Diriyah and the heart of Najd",
-   "aboutEn": "Home of the capital and the Kingdom's most populous region, combining historic Diriyah and UNESCO-listed At-Turaif with modern districts, valleys and dunes.",
-   "highlightsEn": [
-    "At-Turaif, Diriyah",
-    "Wadi Hanifa",
-    "Edge of the World",
-    "Al Masmak"
-   ]
-  },
-  {
    "about": "أقدس بقاع الأرض بوجود المسجد الحرام والكعبة المشرفة، وتمتد من ساحل جدة التاريخية على البحر الأحمر إلى جبال الطائف الخضراء ومزارع الورد.",
    "areaKm2": 153128,
    "capital": "مكة المكرمة",
@@ -79,6 +53,32 @@
    ]
   },
   {
+   "about": "مقر العاصمة وأكبر مناطق المملكة سكاناً، تجمع بين الدرعية التاريخية وحي الطريف المسجل في اليونسكو، وأحياء حديثة وأودية وكثبان تحيط بها من كل جهة.",
+   "areaKm2": 404240,
+   "capital": "الرياض",
+   "highlights": [
+    "حي الطريف بالدرعية",
+    "وادي حنيفة",
+    "حافة العالم",
+    "المصمك"
+   ],
+   "lat": 24.7136,
+   "lng": 46.6753,
+   "name": "الرياض",
+   "population2022": 8591748,
+   "tagline": "العاصمة والدرعية وقلب نجد",
+   "nameEn": "Riyadh",
+   "capitalEn": "Riyadh",
+   "taglineEn": "The capital, Diriyah and the heart of Najd",
+   "aboutEn": "Home of the capital and the Kingdom's most populous region, combining historic Diriyah and UNESCO-listed At-Turaif with modern districts, valleys and dunes.",
+   "highlightsEn": [
+    "At-Turaif, Diriyah",
+    "Wadi Hanifa",
+    "Edge of the World",
+    "Al Masmak"
+   ]
+  },
+  {
    "about": "قلب نجد الزراعي، تشتهر بتمورها ومزارعها وبريدة وعنيزة والرس والمذنب، وبأسواق التمور والمهرجانات الزراعية وبيوت الطين التراثية.",
    "areaKm2": 58046,
    "capital": "بريدة",
@@ -102,32 +102,6 @@
     "Heritage Unaizah",
     "Al-Shinanah Tower, Ar Rass",
     "Al-Mudhnab"
-   ]
-  },
-  {
-   "about": "أكبر مناطق المملكة مساحة، على ساحل الخليج العربي، وفيها الأحساء أكبر واحة نخيل في العالم المسجلة في اليونسكو، والخبر والدمام والجبيل.",
-   "areaKm2": 672522,
-   "capital": "الدمام",
-   "highlights": [
-    "واحة الأحساء",
-    "كورنيش الخبر",
-    "إثراء",
-    "جزيرة تاروت"
-   ],
-   "lat": 26.4207,
-   "lng": 50.0888,
-   "name": "الشرقية",
-   "population2022": 5125254,
-   "tagline": "الخليج والأحساء أكبر واحة نخيل",
-   "nameEn": "Eastern Province",
-   "capitalEn": "Dammam",
-   "taglineEn": "The Gulf and Al-Ahsa, the largest palm oasis",
-   "aboutEn": "Saudi Arabia's Gulf coast and Al-Ahsa Oasis, with Qatif, Tarout Island and the Ithra cultural centre in Dhahran.",
-   "highlightsEn": [
-    "Al-Ahsa Oasis",
-    "Al Khobar Corniche",
-    "Ithra",
-    "Tarout Island"
    ]
   },
   {
@@ -183,6 +157,32 @@
    ]
   },
   {
+   "about": "أكبر مناطق المملكة مساحة، على ساحل الخليج العربي، وفيها الأحساء أكبر واحة نخيل في العالم المسجلة في اليونسكو، والخبر والدمام والجبيل.",
+   "areaKm2": 672522,
+   "capital": "الدمام",
+   "highlights": [
+    "واحة الأحساء",
+    "كورنيش الخبر",
+    "إثراء",
+    "جزيرة تاروت"
+   ],
+   "lat": 26.4207,
+   "lng": 50.0888,
+   "name": "الشرقية",
+   "population2022": 5125254,
+   "tagline": "الخليج والأحساء أكبر واحة نخيل",
+   "nameEn": "Eastern Province",
+   "capitalEn": "Dammam",
+   "taglineEn": "The Gulf and Al-Ahsa, the largest palm oasis",
+   "aboutEn": "Saudi Arabia's Gulf coast and Al-Ahsa Oasis, with Qatif, Tarout Island and the Ithra cultural centre in Dhahran.",
+   "highlightsEn": [
+    "Al-Ahsa Oasis",
+    "Al Khobar Corniche",
+    "Ithra",
+    "Tarout Island"
+   ]
+  },
+  {
    "about": "بين جبلي أجا وسلمى، عاصمة الكرم العربي وموطن حاتم الطائي، وفيها نقوش جبة والشويمس الصخرية المسجلة في اليونسكو وقصر القشلة.",
    "areaKm2": 103887,
    "capital": "حائل",
@@ -209,29 +209,29 @@
    ]
   },
   {
-   "about": "بوابة المملكة الشمالية على حدود العراق والأردن، عرعر ورفحاء وطريف، وبادية واسعة ومحميات طبيعية ومراعي ربيعية.",
-   "areaKm2": 111797,
-   "capital": "عرعر",
+   "about": "أصغر مناطق المملكة مساحة وأكثرها خضرة، غابات رغدان والزرائب وقرية ذي عين الرخامية وعقبة الباحة المطلة على تهامة.",
+   "areaKm2": 9921,
+   "capital": "الباحة",
    "highlights": [
-    "عرعر",
-    "رفحاء",
-    "محمية الشمال",
-    "درب زبيدة"
+    "غابة رغدان",
+    "قرية ذي عين",
+    "عقبة الباحة",
+    "المخواة"
    ],
-   "lat": 30.9753,
-   "lng": 41.0381,
-   "name": "الحدود الشمالية",
-   "population2022": 373577,
-   "tagline": "عرعر ورفحاء وبادية الشمال",
-   "nameEn": "Northern Borders",
-   "capitalEn": "Arar",
-   "taglineEn": "Arar, Rafha and the northern desert",
-   "aboutEn": "A northern border region of desert routes and historic stations such as Linah and Zubala on the Darb Zubaydah.",
+   "lat": 20.0129,
+   "lng": 41.4677,
+   "name": "الباحة",
+   "population2022": 339174,
+   "tagline": "غابات رغدان وقرية ذي عين",
+   "nameEn": "Al-Baha",
+   "capitalEn": "Al-Baha",
+   "taglineEn": "Raghadan Forest and Thee Ain Village",
+   "aboutEn": "Sarawat highlands of juniper forests and stone villages such as Thee Ain above Tihama farms.",
    "highlightsEn": [
-    "Arar",
-    "Rafha",
-    "Northern Reserve",
-    "Darb Zubaydah"
+    "Raghadan Forest",
+    "Thee Ain Village",
+    "Al-Baha Aqaba",
+    "Al-Makhwah"
    ]
   },
   {
@@ -287,32 +287,6 @@
    ]
   },
   {
-   "about": "أصغر مناطق المملكة مساحة وأكثرها خضرة، غابات رغدان والزرائب وقرية ذي عين الرخامية وعقبة الباحة المطلة على تهامة.",
-   "areaKm2": 9921,
-   "capital": "الباحة",
-   "highlights": [
-    "غابة رغدان",
-    "قرية ذي عين",
-    "عقبة الباحة",
-    "المخواة"
-   ],
-   "lat": 20.0129,
-   "lng": 41.4677,
-   "name": "الباحة",
-   "population2022": 339174,
-   "tagline": "غابات رغدان وقرية ذي عين",
-   "nameEn": "Al-Baha",
-   "capitalEn": "Al-Baha",
-   "taglineEn": "Raghadan Forest and Thee Ain Village",
-   "aboutEn": "Sarawat highlands of juniper forests and stone villages such as Thee Ain above Tihama farms.",
-   "highlightsEn": [
-    "Raghadan Forest",
-    "Thee Ain Village",
-    "Al-Baha Aqaba",
-    "Al-Makhwah"
-   ]
-  },
-  {
    "about": "شمال المملكة، سكاكا ودومة الجندل التاريخية وقلعة مارد وأعمدة الرجاجيل، ومزارع الزيتون والنخيل وبحيرة دومة الجندل.",
    "areaKm2": 100212,
    "capital": "سكاكا",
@@ -336,6 +310,32 @@
     "Rajajil Columns",
     "Dumat Al-Jandal Lake",
     "Zaabal Castle"
+   ]
+  },
+  {
+   "about": "بوابة المملكة الشمالية على حدود العراق والأردن، عرعر ورفحاء وطريف، وبادية واسعة ومحميات طبيعية ومراعي ربيعية.",
+   "areaKm2": 111797,
+   "capital": "عرعر",
+   "highlights": [
+    "عرعر",
+    "رفحاء",
+    "محمية الشمال",
+    "درب زبيدة"
+   ],
+   "lat": 30.9753,
+   "lng": 41.0381,
+   "name": "الحدود الشمالية",
+   "population2022": 373577,
+   "tagline": "عرعر ورفحاء وبادية الشمال",
+   "nameEn": "Northern Borders",
+   "capitalEn": "Arar",
+   "taglineEn": "Arar, Rafha and the northern desert",
+   "aboutEn": "A northern border region of desert routes and historic stations such as Linah and Zubala on the Darb Zubaydah.",
+   "highlightsEn": [
+    "Arar",
+    "Rafha",
+    "Northern Reserve",
+    "Darb Zubaydah"
    ]
   }
  ],

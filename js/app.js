@@ -1,5 +1,5 @@
 "use strict";
-/* سياحة السعودية — تطبيق مستقل. البيانات من data/places.json + data/regions.json
+/* رحّال السعودية — تطبيق مستقل. البيانات من data/places.json + data/regions.json
    المفضلة/التقييم/التعليقات/الخطط محلية على الجهاز في هذا الإصدار. */
 const $ = (s, r=document) => r.querySelector(s);
 const $$ = (s, r=document) => [...r.querySelectorAll(s)];
@@ -148,7 +148,10 @@ function currentList(){
   if(state.sort==="nearest" && state.userLoc) withDist.sort((a,b)=>(a._dist??1e9)-(b._dist??1e9));
   else if(state.sort==="rated") withDist.sort((a,b)=>((r[b.id]||0)-(r[a.id]||0)) || pName(a).localeCompare(pName(b),langInfo().locale));
   else if(state.sort==="alpha") withDist.sort((a,b)=>pName(a).localeCompare(pName(b),langInfo().locale));
-  else withDist.sort((a,b)=>((b.images?.length?1:0)-(a.images?.length?1:0)));
+  else { // الافتراضي: مكة أولاً ثم ترتيب المناطق المنطقي، والصورة أولاً داخل المنطقة
+    const order = {}; state.regions.forEach((x,i)=>order[x.name]=i);
+    withDist.sort((a,b)=>((order[a.region]??99)-(order[b.region]??99)) || ((b.images?.length?1:0)-(a.images?.length?1:0)));
+  }
   return withDist;
 }
 
@@ -345,6 +348,9 @@ function renderDetail(){
         <button class="btn ghost" id="dSpeak" type="button"><span class="tab-ic">${ICONS.sound}</span>${esc(t("listen"))}</button>
         <button class="btn ghost" id="dShare" type="button"><span class="tab-ic">${ICONS.share}</span>${esc(t("share"))}</button>
       </div>
+      <div class="audio-wrap hidden" id="dAudioWrap"><audio id="dAudio" preload="none" src="audio/${esc(p.id)}${isAr()?"":".en"}.mp3"></audio>
+        <input type="range" id="dAudioSeek" min="0" max="100" value="0" aria-label="audio progress">
+        <span id="dAudioTime">0:00</span></div>
       ${isAr()
         ? detailSection("book", t(isHotel?"aboutHotel":"aboutPlace"), p.description?`<p>${esc(p.description)}</p>`:"") +
           detailSection("history", t("history"), p.history?`<p>${esc(p.history)}</p>`:"") +
@@ -392,7 +398,7 @@ function renderDetail(){
     store.set("visited",[...v]); renderDetail();
     toast(t(v.has(p.id)?"visitSaved":"visitRemoved"));
   };
-  $("#dSpeak").onclick=()=>speak(p);
+  $("#dSpeak").onclick=()=>toggleAudio(p);
   $("#dShare").onclick=()=>shareText(`${pName(p)} — ${pCity(p)}, ${t("regionPrefix",{region:pRegion(p)})}\n${pSummary(p)}`, location.href);
   $$("[data-open]").forEach(a=>a.onclick=e=>{ e.preventDefault(); openDetail(a.dataset.open); $("#detail").scrollTop=0; });
   $$(".rate-star").forEach(b=>b.onclick=()=>{
@@ -407,13 +413,33 @@ function renderDetail(){
     store.set("comments",all); renderDetail(); toast(t("commentSaved"));
   };
 }
+let currentAudio=null;
+function toggleAudio(p){
+  const wrap=$("#dAudioWrap"), audio=$("#dAudio"), seek=$("#dAudioSeek"), time=$("#dAudioTime"), btn=$("#dSpeak");
+  if(!audio){ speak(p); return; }
+  if(currentAudio && currentAudio!==audio){ currentAudio.pause(); }
+  currentAudio=audio;
+  const fmt=s=>`${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,"0")}`;
+  audio.ontimeupdate=()=>{ if(audio.duration){ seek.value=Math.round(audio.currentTime/audio.duration*100); time.textContent=fmt(audio.currentTime)+" / "+fmt(audio.duration); } };
+  seek.oninput=()=>{ if(audio.duration) audio.currentTime=seek.value/100*audio.duration; };
+  audio.onended=()=>{ btn.innerHTML=`<span class="tab-ic">${ICONS.sound}</span>${esc(t("listen"))}`; };
+  audio.onerror=()=>{ wrap.classList.add("hidden"); speak(p); };
+  if(audio.paused){
+    wrap.classList.remove("hidden");
+    audio.play().then(()=>{ btn.innerHTML=`<span class="tab-ic">${ICONS.sound}</span>❚❚`; })
+      .catch(()=>{ wrap.classList.add("hidden"); speak(p); });
+  } else {
+    audio.pause();
+    btn.innerHTML=`<span class="tab-ic">${ICONS.sound}</span>${esc(t("listen"))}`;
+  }
+}
 function speak(p){
   if(!("speechSynthesis" in window)){ toast(t("speechUnsupported")); return; }
   speechSynthesis.cancel();
   const text=isAr() ? [p.name,p.summary,p.description,p.history].filter(Boolean).join(". ")
                     : [pName(p),pSummary(p)].filter(Boolean).join(". ");
   const u=new SpeechSynthesisUtterance(text);
-  u.lang=isAr()?"ar-SA":"en-US"; u.rate=.95;
+  u.lang={ar:"ar-SA",en:"en-US",fr:"fr-FR",es:"es-ES",ur:"ur-PK",zh:"zh-CN"}[state.lang]||"en-US"; u.rate=.95;
   const v=speechSynthesis.getVoices().find(v=>v.lang.startsWith(u.lang.slice(0,2)));
   if(v) u.voice=v;
   speechSynthesis.speak(u);
@@ -448,9 +474,8 @@ function updateHero(){
     i++;
   };
   show();
-  state.heroTimer=setInterval(show,5200);
+  state.heroTimer=setInterval(show,6000);
   const r=state.regions.find(x=>x.name===state.region);
-  $("#heroKicker").textContent=r?t("heroKickerRegion",{region:regionName(r),tagline:isAr()?r.tagline:(r.taglineEn||r.tagline)}):t("heroKicker");
   $("#heroTitle").textContent=r?t("heroTitleRegion",{region:regionName(r)}):t("heroTitle");
 }
 

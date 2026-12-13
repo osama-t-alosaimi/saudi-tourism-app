@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>سياحة السعودية | معالم وفنادق المناطق الـ13</title>
+<title>رحّال السعودية | معالم وتراث وفنادق</title>
 <meta name="description" content="دليل سياحي مستقل لمعالم المملكة العربية السعودية وفنادقها في المناطق الثلاث عشرة: الدرعية والعلا والحجر وجدة التاريخية والقصيم وعسير وفرسان وغيرها، مع خريطة تفاعلية ومخطط رحلات.">
 <meta name="theme-color" content="#faf3e3">
 <meta name="color-scheme" content="light dark">
@@ -13,18 +13,16 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="سياحة السعودية">
+<meta name="apple-mobile-web-app-title" content="رحّال السعودية">
 <link rel="preconnect" href="https://commons.wikimedia.org">
 <link rel="preconnect" href="https://upload.wikimedia.org">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header class="hero" id="hero">
-  <div class="hero-media" id="heroMedia" aria-hidden="true"></div>
-  <div class="hero-shade"></div>
-  <div class="wrap hero-inner">
+<header class="app-head">
+  <div class="wrap">
     <div class="topbar">
-      <div class="brand"><img src="icons/icon-192.png" alt="" class="brand-icon"><span id="brandText">سياحة <b>السعودية</b></span></div>
+      <div class="brand"><img src="icons/icon-192.png" alt="" class="brand-icon"><span id="brandText">رحّال <b>السعودية</b></span></div>
       <div class="top-actions">
         <div class="lang-wrap">
           <button class="lang-btn" id="langBtn" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="تغيير اللغة"><span class="lang-globe" aria-hidden="true"></span><span id="langCurrent">ع</span></button>
@@ -32,12 +30,17 @@
         </div>
         <button class="icon-btn" id="themeBtn" type="button" aria-label="الوضع الليلي/النهاري" title="ليلي/نهاري"></button>
         <button class="icon-btn" id="notifyBtn" type="button" aria-label="تنبيهات داخل التطبيق" title="التنبيهات"></button>
+        <button class="account-btn" id="accountBtn" type="button" aria-label="تسجيل الدخول" title="تسجيل الدخول"><span class="account-ic" aria-hidden="true"></span><span class="account-label">تسجيل الدخول</span></button>
         <button class="btn gold small hidden" id="installBtn" type="button" data-i18n="install">ثبّت التطبيق</button>
       </div>
     </div>
-    <p class="hero-kicker" id="heroKicker">من الدرعية إلى فرسان</p>
+  </div>
+  <figure class="hero" id="hero">
+    <div class="hero-media" id="heroMedia" aria-hidden="true"></div>
+    <figcaption class="hero-place" id="heroPlace"></figcaption>
+  </figure>
+  <div class="wrap hero-below">
     <h1 id="heroTitle">اكتشف معالم السعودية</h1>
-    <p class="hero-place" id="heroPlace"></p>
     <div class="search-box">
       <span class="search-ic" aria-hidden="true"></span>
       <input id="searchInput" type="search" placeholder="ابحث: العلا، تمور، شاطئ، جبال، فندق…" aria-label="بحث ذكي">
@@ -138,9 +141,10 @@
 </main>
 
 <footer class="wrap footer">
-  <p id="footerAbout"><strong>سياحة السعودية</strong> — دليل سياحي مستقل، ليس جهة رسمية ولا يدّعي اعتماداً حكومياً.</p>
+  <p id="footerAbout"><strong>رحّال السعودية</strong> — دليل سياحي مستقل، ليس جهة رسمية ولا يدّعي اعتماداً حكومياً.</p>
   <p class="fine" id="footerFine">الصور من Wikimedia Commons بتراخيص حرة مع نسبة المصور أسفل كل صفحة، أو أنماط تصميمية عند تعذر صورة مرخصة. الأسعار لا تظهر إلا موثقة ومؤرخة، وإلا «السعر عند التواصل». المفضلة والتقييمات والتعليقات تُحفظ على جهازك في هذا الإصدار.</p>
   <p class="fine" id="dataVersion"></p>
+  <p class="fine"><a href="privacy.html" id="privacyLink">سياسة الخصوصية · Privacy Policy</a></p>
 </footer>
 
 <div class="detail hidden" id="detail" role="dialog" aria-modal="true" aria-label="تفاصيل المكان">
@@ -149,6 +153,8 @@
 <div class="toast hidden" id="toast" role="status"></div>
 
 <script src="js/i18n.js"></script>
+<script src="js/config.js"></script>
 <script src="js/app.js"></script>
+<script src="js/auth.js"></script>
 </body>
 </html>

@@ -5,13 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>سياحة السعودية | معالم وفنادق المناطق الـ13</title>
 <meta name="description" content="دليل سياحي مستقل لمعالم المملكة العربية السعودية وفنادقها في المناطق الثلاث عشرة: الدرعية والعلا والحجر وجدة التاريخية والقصيم وعسير وفرسان وغيرها، مع خريطة تفاعلية ومخطط رحلات.">
-<meta name="theme-color" content="#2b1a0e">
+<meta name="theme-color" content="#faf3e3">
+<meta name="color-scheme" content="light dark">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="سياحة السعودية">
 <link rel="preconnect" href="https://commons.wikimedia.org">
 <link rel="preconnect" href="https://upload.wikimedia.org">
@@ -32,7 +33,6 @@
     </div>
     <p class="hero-kicker" id="heroKicker">من الدرعية إلى فرسان</p>
     <h1 id="heroTitle">اكتشف معالم السعودية</h1>
-    <p class="hero-sub" id="heroSub">ثلاث عشرة منطقة، من حي الطريف وحجر العلا إلى جبال عسير وجزر فرسان وواحات القصيم — معالم موثقة وفنادق وخريطة ومخطط رحلة في جيبك.</p>
     <p class="hero-place" id="heroPlace"></p>
     <div class="search-box">
       <span class="search-ic" aria-hidden="true"></span>
@@ -55,18 +55,19 @@
     <article class="region-card hidden" id="regionCard"></article>
 
     <div class="toolbar">
+      <div class="tools-strip">
       <div class="chips" id="catChips" aria-label="تصنيفات"></div>
-      <div class="toolbar-row">
-        <label class="sort-label">فرز
-          <select id="sortSelect">
+      <span class="tools-sep" aria-hidden="true"></span>
+        <label class="sort-label"><span class="sr-only">فرز</span>
+          <select id="sortSelect" aria-label="فرز النتائج">
             <option value="featured">المميزة أولاً</option>
             <option value="nearest">الأقرب إليّ</option>
             <option value="rated">الأعلى تقييماً في التطبيق</option>
             <option value="alpha">أبجدي</option>
           </select>
         </label>
-        <button class="btn ghost small" id="locateBtn" type="button">حدد موقعي</button>
-        <button class="btn ghost small" id="favFilterBtn" type="button" aria-pressed="false">مفضلتي</button>
+        <button class="btn ghost small tool-btn" id="locateBtn" type="button">موقعي</button>
+        <button class="btn ghost small tool-btn" id="favFilterBtn" type="button" aria-pressed="false">مفضلتي</button>
         <div class="view-toggle" role="group" aria-label="طريقة العرض">
           <button class="view-btn active" id="viewGrid" type="button">بطاقات</button>
           <button class="view-btn" id="viewMap" type="button">خريطة</button>
@@ -122,13 +123,13 @@
   <section class="share-card">
     <div>
       <h2>شارك التطبيق</h2>
-      <p>أرسل الرابط أو امسح الرمز لفتح «سياحة السعودية» على جوال آخر، وثبّته من Chrome بخيار «تثبيت التطبيق».</p>
+      <p>أرسل الرابط أو امسح الرمز لفتحه على جوال آخر.</p>
       <div class="share-row">
-        <button class="btn gold" id="shareBtn" type="button">مشاركة الرابط</button>
-        <button class="btn ghost" id="copyLinkBtn" type="button">نسخ الرابط</button>
+        <button class="btn gold small" id="shareBtn" type="button">مشاركة</button>
+        <button class="btn ghost small" id="copyLinkBtn" type="button">نسخ الرابط</button>
       </div>
     </div>
-    <img id="qrImg" alt="رمز QR لرابط التطبيق" width="132" height="132" loading="lazy">
+    <img id="qrImg" alt="رمز QR لرابط التطبيق" width="88" height="88" loading="lazy">
   </section>
 </main>
 

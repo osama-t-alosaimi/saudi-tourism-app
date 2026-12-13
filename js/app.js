@@ -128,9 +128,7 @@ function renderCounts(){
   $("#countLandmarks").textContent = state.data.landmarks.length;
   $("#countHotels").textContent = state.data.hotels.length;
   $("#heroStats").innerHTML =
-    `<div class="stat"><b>${state.data.landmarks.length}</b><span>معلم موثق</span></div>
-     <div class="stat"><b>${state.data.hotels.length}</b><span>فندق</span></div>
-     <div class="stat"><b>13</b><span>منطقة</span></div>`;
+    `<span class="stat-line">${state.data.landmarks.length} معلماً · ${state.data.hotels.length} فندقاً · 13 منطقة</span>`;
 }
 function renderRegions(){
   const strip = $("#regionStrip");
@@ -143,7 +141,10 @@ function renderRegions(){
   const lm = state.data.landmarks.filter(p=>p.region===r.name).length;
   const ht = state.data.hotels.filter(p=>p.region===r.name).length;
   card.classList.remove("hidden");
-  card.innerHTML = `<h2>منطقة ${esc(r.name)}</h2><p class="region-tag">${esc(r.tagline||"")}</p>
+  card.innerHTML = `<div class="region-head"><div><h2>منطقة ${esc(r.name)}</h2>
+    <p class="region-tag">${esc(r.tagline||"")} · العاصمة ${esc(r.capital)} · ${lm} معلماً و${ht} فندقاً في التطبيق</p></div>
+    <button class="btn ghost small" id="regionMore" type="button" aria-expanded="false">التفاصيل</button></div>
+    <div class="region-more hidden" id="regionMoreBody">
     <p>${esc(r.about||"")}</p>
     <div class="region-facts">
       <span class="fact">العاصمة: <b>${esc(r.capital)}</b></span>
@@ -151,7 +152,13 @@ function renderRegions(){
       <span class="fact">السكان: <b>${fmtNum(r.population2022)}</b> (تعداد 2022)</span>
       <span class="fact">في التطبيق: <b>${lm} معلم · ${ht} فندق</b></span>
     </div>
-    <div class="highlight-chips">${(r.highlights||[]).map(h=>`<span>${esc(h)}</span>`).join("")}</div>`;
+    <div class="highlight-chips">${(r.highlights||[]).map(h=>`<span>${esc(h)}</span>`).join("")}</div></div>`;
+  const moreBtn=$("#regionMore",card);
+  moreBtn.onclick=()=>{
+    const body=$("#regionMoreBody",card), open=body.classList.toggle("hidden")===false;
+    moreBtn.textContent=open?"إخفاء":"التفاصيل";
+    moreBtn.setAttribute("aria-expanded",String(open));
+  };
 }
 function renderCats(){
   const wrap = $("#catChips");
@@ -167,14 +174,14 @@ function cardHTML(p){
     : `<span class="dist">${esc(p.category||"")}</span>`;
   return `<article class="card" data-id="${esc(p.id)}" tabindex="0" role="button" aria-label="${esc(p.name)}">
     <div class="card-media">${mediaHTML(p)}
-      <div class="card-badges"><span class="badge">${esc(p.region)}</span>${p.stars?`<span class="badge gold">${"★".repeat(p.stars)}</span>`:""}</div>
+      <div class="card-badges"><span class="badge">${esc(p.region)}</span></div>
       <button class="fav-btn ${fav?"on":""}" data-fav="${esc(p.id)}" type="button" aria-label="مفضلة">${ICONS.heart}</button>
     </div>
     <div class="card-body">
       <h3>${esc(p.name)}</h3>
-      <div class="card-meta"><span>${esc(p.city||"")}</span>${p._dist!=null?`<span class="dist">يبعد ${fmtDist(p._dist)}</span>`:""}${vis?`<span class="visited-tag">زرتها</span>`:""}${myRate?`<span class="stars">${"★".repeat(myRate)}</span>`:""}</div>
+      <div class="card-meta"><span>${esc(p.city||"")}</span>${p.stars?`<span class="stars">${"★".repeat(p.stars)}</span>`:""}${p._dist!=null?`<span class="dist">يبعد ${fmtDist(p._dist)}</span>`:""}${vis?`<span class="visited-tag">زرتها</span>`:""}${myRate?`<span class="stars">${"★".repeat(myRate)}</span>`:""}</div>
       <p class="card-sum">${esc(p.summary||"")}</p>
-      <div class="card-foot">${price}<span class="dist">${isHotel?"عرض الفندق":"اكتشف المعلم"} ←</span></div>
+      <div class="card-foot">${price}<span class="card-go" aria-hidden="true">←</span></div>
     </div></article>`;
 }
 function renderGrid(){
@@ -277,13 +284,13 @@ function renderDetail(){
       ${rooms.length?`<h3>الغرف والشقق</h3><table class="rooms"><tr><th>النوع</th><th>السعة</th><th>السعر</th><th>الحالة</th></tr>
         ${rooms.map(r=>`<tr><td>${esc(r.name)}</td><td>${esc(r.capacity||"—")}</td><td>${r.price?fmtNum(r.price)+" ر.س":"عند التواصل"}</td><td>${r.status==="booked"?"محجوزة":"متاحة"}</td></tr>`).join("")}</table>`:""}
       <div class="detail-actions">
-        <button class="btn ${fav?"gold":"ghost"}" id="dFav" type="button">${fav?"في مفضلتي":"أضف للمفضلة"}</button>
-        <button class="btn ${vis?"teal":"ghost"}" id="dVisited" type="button">${vis?"زرتها ✓":"علّم: زرتها"}</button>
-        <button class="btn ghost" id="dSpeak" type="button">استمع للوصف</button>
-        <button class="btn ghost" id="dShare" type="button">مشاركة</button>
-        <a class="btn ghost" href="${mapUrl}" target="_blank" rel="noopener">الموقع على الخرائط</a>
-        ${isHotel && p.officialUrl?`<a class="btn gold" href="${esc(p.officialUrl)}" target="_blank" rel="noopener">الحجز / الموقع الرسمي</a>`:""}
-        ${isHotel && !p.officialUrl?`<a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name+" "+(p.city||""))}" target="_blank" rel="noopener">تواصل عبر الخرائط</a>`:""}
+        <button class="btn small ${fav?"gold":"ghost"}" id="dFav" type="button">${fav?"في مفضلتي":"أضف للمفضلة"}</button>
+        <button class="btn small ${vis?"teal":"ghost"}" id="dVisited" type="button">${vis?"زرتها ✓":"علّم: زرتها"}</button>
+        <button class="btn ghost small" id="dSpeak" type="button">استمع للوصف</button>
+        <button class="btn ghost small" id="dShare" type="button">مشاركة</button>
+        <a class="btn ghost small" href="${mapUrl}" target="_blank" rel="noopener">الموقع على الخرائط</a>
+        ${isHotel && p.officialUrl?`<a class="btn gold small" href="${esc(p.officialUrl)}" target="_blank" rel="noopener">الحجز / الموقع الرسمي</a>`:""}
+        ${isHotel && !p.officialUrl?`<a class="btn gold small" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name+" "+(p.city||""))}" target="_blank" rel="noopener">تواصل عبر الخرائط</a>`:""}
       </div>
       <div class="near-box">
         ${nearLand?`<div>أقرب معلم: <a href="#" data-open="${esc(nearLand.place.id)}">${esc(nearLand.place.name)}</a> · ${fmtDist(nearLand.km)}</div>`:""}
@@ -444,14 +451,15 @@ function setTab(tab){
 async function init(){
   $$(".tab-ic[data-ic]").forEach(el=>el.innerHTML=ICONS[el.dataset.ic]||"");
   $(".search-ic").innerHTML=ICONS.search;
-  const theme=store.get("theme", matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+  /* الافتراضي فاتح دافئ دائماً (v1.1.0)؛ الليلي اختيار يدوي فقط بمفتاح جديد يعيد ضبط التلقائي السابق */
+  const theme=store.get("themeV2","light")==="dark"?"dark":"light";
   document.documentElement.dataset.theme=theme;
   const themeBtn=$("#themeBtn");
   const paintTheme=()=>themeBtn.innerHTML=document.documentElement.dataset.theme==="dark"?ICONS.sun:ICONS.moon;
   paintTheme();
   themeBtn.onclick=()=>{
     const next=document.documentElement.dataset.theme==="dark"?"light":"dark";
-    document.documentElement.dataset.theme=next; store.set("theme",next); paintTheme();
+    document.documentElement.dataset.theme=next; store.set("themeV2",next); paintTheme();
   };
   $("#notifyBtn").innerHTML=ICONS.bell;
   $("#notifyBtn").onclick=async()=>{

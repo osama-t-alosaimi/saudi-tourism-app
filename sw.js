@@ -1,5 +1,5 @@
 /* سياحة السعودية — Service Worker: هيكل التطبيق دون اتصال، البيانات شبكة أولاً */
-const CACHE = "saudi-tourism-v1";
+const CACHE = "saudi-tourism-v2";
 const CORE = ["./", "index.html", "admin.html", "css/style.css", "js/app.js", "js/admin.js",
   "manifest.webmanifest", "admin.webmanifest", "icons/icon-192.png", "icons/icon-512.png",
   "data/regions.json", "data/places.json"];

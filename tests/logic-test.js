@@ -1,6 +1,6 @@
 /* اختبار منطق app.js دون متصفح: تحميل الملف في سياق وهمي وفحص الدوال الأساسية */
 const fs = require("fs"), vm = require("vm"), assert = require("assert");
-const code = fs.readFileSync(__dirname + "/../js/app.js", "utf8");
+const code = fs.readFileSync(__dirname + "/../js/i18n.js", "utf8") + "\n" + fs.readFileSync(__dirname + "/../js/app.js", "utf8");
 const places = JSON.parse(fs.readFileSync(__dirname + "/../data/places.json", "utf8"));
 const regions = JSON.parse(fs.readFileSync(__dirname + "/../data/regions.json", "utf8"));
 const sandbox = {
@@ -13,7 +13,7 @@ const sandbox = {
 sandbox.window = sandbox;
 vm.createContext(sandbox);
 vm.runInContext(code + `
-;globalThis.__t = { haversine, fmtDist, catKey, matchesQuery, nearestOf, currentList, state, cardHTML, patternHTML };`, sandbox);
+;globalThis.__t = { haversine, fmtDist, catKey, matchesQuery, nearestOf, currentList, state, cardHTML, patternHTML, STRINGS, LANGS, setLang, t };`, sandbox);
 const t = sandbox.__t;
 t.state.data = places; t.state.regions = regions.regions;
 
@@ -64,4 +64,20 @@ assert(t.cardHTML(noImg).includes("pattern"), "card pattern");
 const regs = new Set(places.landmarks.map(p => p.region));
 assert.strictEqual(regs.size, 13, "13 regions landmarks");
 assert(places.landmarks.length >= 39 && places.hotels.length >= 26, "minimum counts");
+// v1.3.0: لغات وبحث متعدد اللغات وبيانات إنجليزية كاملة
+const arKeys = Object.keys(t.STRINGS.ar).sort().join(",");
+for (const l of t.LANGS) assert.strictEqual(Object.keys(t.STRINGS[l.code]).sort().join(","), arKeys, "string keys " + l.code);
+assert.strictEqual(t.LANGS.length, 6, "six languages");
+for (const p of [...places.landmarks, ...places.hotels])
+  assert(p.nameEn && p.cityEn && p.regionEn && p.summaryEn, "english fields " + p.id);
+for (const r of regions.regions) assert(r.nameEn && r.capitalEn && r.aboutEn, "region english " + r.name);
+const searchCount = q => places.landmarks.filter(p => t.matchesQuery(p, q)).length;
+assert(searchCount("AlUla") >= 2, "search AlUla " + searchCount("AlUla"));
+assert(searchCount("Hegra") >= 1, "search Hegra");
+assert(places.landmarks.some(p => t.matchesQuery(p, "Riyadh")), "search Riyadh");
+assert(searchCount("beach") >= 3, "search beach " + searchCount("beach"));
+assert(searchCount("plage") >= 3, "search plage " + searchCount("plage"));
+assert(searchCount("playa") >= 3, "search playa " + searchCount("playa"));
+assert(searchCount("العلا") >= 2, "search العلا");
+assert(places.hotels.some(p => t.matchesQuery(p, "hotel")), "search hotel");
 console.log("LOGIC TESTS PASSED:", places.landmarks.length, "landmarks,", places.hotels.length, "hotels");

@@ -1,5 +1,5 @@
 {
- "version": "1.0",
+ "version": "1.3",
  "updatedAt": "2026-12-13",
  "note": "صور Wikimedia Commons بتراخيص حرة مع النسبة؛ الأسعار لا تظهر إلا موثقة ومؤرخة.",
  "landmarks": [
@@ -39,7 +39,11 @@
      "name": "Wikipedia",
      "url": "https://ar.wikipedia.org/wiki/%D8%AD%D8%A7%D9%81%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85_(%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9)"
     }
-   ]
+   ],
+   "nameEn": "Edge of the World (Jabal Fihrayn)",
+   "cityEn": "Huraymila",
+   "summaryEn": "Towering Tuwaiq cliffs overlooking a desert plain stretching to the horizon.",
+   "regionEn": "Riyadh"
   },
   {
    "id": "at-turaif-diriyah",
@@ -81,7 +85,11 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/At-Turaif_District"
     }
-   ]
+   ],
+   "nameEn": "At-Turaif District, Diriyah",
+   "cityEn": "Diriyah",
+   "summaryEn": "Capital of the First Saudi State and a mud-brick district listed as a UNESCO World Heritage Site.",
+   "regionEn": "Riyadh"
   },
   {
    "id": "murabba-palace",
@@ -119,7 +127,11 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Murabba_Palace"
     }
-   ]
+   ],
+   "nameEn": "Murabba Palace",
+   "cityEn": "Riyadh",
+   "summaryEn": "King Abdulaziz's mud palace inside the King Abdulaziz Historical Centre in Riyadh.",
+   "regionEn": "Riyadh"
   },
   {
    "id": "masmak-fortress",
@@ -161,7 +173,11 @@
      "name": "Visit Saudi",
      "url": "https://www.visitsaudi.com/en/riyadh/attractions/al-masmak-fortress"
     }
-   ]
+   ],
+   "nameEn": "Al Masmak Palace",
+   "cityEn": "Riyadh",
+   "summaryEn": "A mud-brick fortress in old Riyadh, linked to King Abdulaziz's recapture of the city in 1902.",
+   "regionEn": "Riyadh"
   },
   {
    "id": "wadi-hanifa",
@@ -199,7 +215,11 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Wadi_Hanifa"
     }
-   ]
+   ],
+   "nameEn": "Wadi Hanifa",
+   "cityEn": "Riyadh",
+   "summaryEn": "A long valley running through Riyadh from northwest to south, rehabilitated as a natural park.",
+   "regionEn": "Riyadh"
   },
   {
    "category": "ديني",
@@ -232,7 +252,11 @@
      "url": "https://en.wikipedia.org/wiki/Al-Haram_Mosque"
     }
    ],
-   "summary": "أقدس مساجد الإسلام، يتوسطه الكعبة المشرفة قبلة المسلمين في صلاتهم."
+   "summary": "أقدس مساجد الإسلام، يتوسطه الكعبة المشرفة قبلة المسلمين في صلاتهم.",
+   "nameEn": "Masjid al-Haram (Grand Mosque)",
+   "cityEn": "Makkah",
+   "summaryEn": "The holiest mosque in Islam, centred on the Kaaba, the direction of Muslim prayer.",
+   "regionEn": "Makkah"
   },
   {
    "category": "ديني",
@@ -273,7 +297,11 @@
      "url": "https://saudipedia.com/en/jabal-al-nour"
     }
    ],
-   "summary": "الجبل الذي يضم غار حراء، حيث نزل الوحي على النبي محمد ﷺ أول مرة."
+   "summary": "الجبل الذي يضم غار حراء، حيث نزل الوحي على النبي محمد ﷺ أول مرة.",
+   "nameEn": "Jabal al-Nour & Hira Cave",
+   "cityEn": "Makkah",
+   "summaryEn": "The mountain holding Hira Cave, where revelation first came to Prophet Muhammad ﷺ.",
+   "regionEn": "Makkah"
   },
   {
    "category": "ثقافي",
@@ -320,7 +348,11 @@
      "url": "https://saudipedia.com/en/historic-jeddah"
     }
    ],
-   "summary": "نواة جدة القديمة بمبانيها الحجرية المرجانية ورواشينها الخشبية، موقع تراث عالمي منذ 2014."
+   "summary": "نواة جدة القديمة بمبانيها الحجرية المرجانية ورواشينها الخشبية، موقع تراث عالمي منذ 2014.",
+   "nameEn": "Historic Jeddah (Al-Balad)",
+   "cityEn": "Jeddah",
+   "summaryEn": "Jeddah's old core of coral-stone buildings and wooden Roshan balconies, a World Heritage Site since 2014.",
+   "regionEn": "Makkah"
   },
   {
    "category": "ثقافي",
@@ -357,7 +389,11 @@
      "url": "https://saudipedia.com/en/the-historical-shubra-palace"
     }
    ],
-   "summary": "قصر تاريخي في الطائف تحوّل إلى متحف، وكان مقراً صيفياً للملك عبدالعزيز."
+   "summary": "قصر تاريخي في الطائف تحوّل إلى متحف، وكان مقراً صيفياً للملك عبدالعزيز.",
+   "nameEn": "Shubra Palace",
+   "cityEn": "Taif",
+   "summaryEn": "A historic Taif palace turned museum, once a summer residence of King Abdulaziz.",
+   "regionEn": "Makkah"
   },
   {
    "category": "ساحلي",
@@ -394,7 +430,11 @@
      "url": "https://www.spa.gov.sa/en/N2097293"
     }
    ],
-   "summary": "أطول نافورة في العالم على كورنيش جدة، تدفع مياه البحر الأحمر إلى ارتفاع 312 متراً."
+   "summary": "أطول نافورة في العالم على كورنيش جدة، تدفع مياه البحر الأحمر إلى ارتفاع 312 متراً.",
+   "nameEn": "King Fahd's Fountain",
+   "cityEn": "Jeddah",
+   "summaryEn": "The world's tallest fountain on Jeddah Corniche, jetting Red Sea water 312 metres high.",
+   "regionEn": "Makkah"
   },
   {
    "category": "أثري",
@@ -431,7 +471,11 @@
      "url": "https://en.wikipedia.org/wiki/Hegra"
     }
    ],
-   "summary": "أكبر موقع نبطي محفوظ جنوب البتراء، وأول موقع سعودي في قائمة التراث العالمي."
+   "summary": "أكبر موقع نبطي محفوظ جنوب البتراء، وأول موقع سعودي في قائمة التراث العالمي.",
+   "nameEn": "Hegra (Madain Salih)",
+   "cityEn": "AlUla",
+   "summaryEn": "The largest preserved Nabataean site south of Petra and Saudi Arabia's first World Heritage Site.",
+   "regionEn": "Madinah"
   },
   {
    "category": "ديني",
@@ -464,7 +508,11 @@
      "url": "https://en.wikipedia.org/wiki/Prophet%27s_Mosque"
     }
    ],
-   "summary": "ثاني أقدس مساجد الإسلام، أسسه النبي محمد ﷺ بعد الهجرة ويضم حجرته الشريفة."
+   "summary": "ثاني أقدس مساجد الإسلام، أسسه النبي محمد ﷺ بعد الهجرة ويضم حجرته الشريفة.",
+   "nameEn": "Al-Masjid an-Nabawi (Prophet's Mosque)",
+   "cityEn": "Madinah",
+   "summaryEn": "The second holiest mosque in Islam, founded by Prophet Muhammad ﷺ after the Hijra.",
+   "regionEn": "Madinah"
   },
   {
    "category": "طبيعي",
@@ -501,7 +549,11 @@
      "url": "https://saudipedia.com/en/elephant-rock-jabal-alfil"
     }
    ],
-   "summary": "تكوين صخري رملي في العلا يشبه فيلاً عملاقاً نحتته عوامل التعرية عبر ملايين السنين."
+   "summary": "تكوين صخري رملي في العلا يشبه فيلاً عملاقاً نحتته عوامل التعرية عبر ملايين السنين.",
+   "nameEn": "Elephant Rock",
+   "cityEn": "AlUla",
+   "summaryEn": "A sandstone formation in AlUla resembling a giant elephant, sculpted by erosion over millions of years.",
+   "regionEn": "Madinah"
   },
   {
    "category": "ديني",
@@ -538,7 +590,11 @@
      "url": "https://www.islamicarchitecturalheritage.com/listings/masjid-quba"
     }
    ],
-   "summary": "أول مسجد أُسس في الإسلام، بناه النبي ﷺ عند وصوله إلى المدينة المنورة."
+   "summary": "أول مسجد أُسس في الإسلام، بناه النبي ﷺ عند وصوله إلى المدينة المنورة.",
+   "nameEn": "Quba Mosque",
+   "cityEn": "Madinah",
+   "summaryEn": "The first mosque founded in Islam, built by the Prophet ﷺ on reaching Madinah.",
+   "regionEn": "Madinah"
   },
   {
    "id": "al-shinanah-tower",
@@ -580,7 +636,11 @@
      "name": "سعوديبيديا",
      "url": "https://saudipedia.com/en/visual-icons-in-al-qassim-region"
     }
-   ]
+   ],
+   "nameEn": "Al-Shinanah Tower",
+   "cityEn": "Ar Rass",
+   "summaryEn": "A conical mud watchtower near Ar Rass, among Qassim's best-known heritage landmarks.",
+   "regionEn": "Qassim"
   },
   {
    "id": "buraydah-water-tower",
@@ -622,7 +682,11 @@
      "name": "Wikipedia",
      "url": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D9%85%D9%8A%D8%A7%D9%87_%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9"
     }
-   ]
+   ],
+   "nameEn": "Buraydah Water Tower",
+   "cityEn": "Buraydah",
+   "summaryEn": "A spherical tower dominating Buraydah's skyline, a modern landmark of Qassim's capital.",
+   "regionEn": "Qassim"
   },
   {
    "id": "al-bassam-house",
@@ -664,7 +728,11 @@
      "name": "Wikipedia",
      "url": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%A8%D8%B3%D8%A7%D9%85"
     }
-   ]
+   ],
+   "nameEn": "Al-Bassam Heritage House",
+   "cityEn": "Unaizah",
+   "summaryEn": "A large mud palace in Unaizah representing the height of Najdi residential architecture in Qassim.",
+   "regionEn": "Qassim"
   },
   {
    "id": "al-musawkaf-market",
@@ -706,7 +774,11 @@
      "name": "Wikipedia",
      "url": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D9%85%D8%B3%D9%88%D9%83%D9%81"
     }
-   ]
+   ],
+   "nameEn": "Al-Musawkaf Traditional Market",
+   "cityEn": "Unaizah",
+   "summaryEn": "A traditional market in central Unaizah, rebuilt in old mud style beside Al-Bassam House.",
+   "regionEn": "Qassim"
   },
   {
    "id": "al-mudhnab-heritage-village",
@@ -736,7 +808,11 @@
      "url": "https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%B0%D9%86%D8%A8"
     }
    ],
-   "imageNote": "لم يُعثر على صورة حرة الترخيص لهذا المعلم في Wikimedia Commons عند البحث بتاريخ 2026-12-13، فتُركت الصور فارغة بدل استخدام صورة غير موثقة أو لمعلم آخر."
+   "imageNote": "لم يُعثر على صورة حرة الترخيص لهذا المعلم في Wikimedia Commons عند البحث بتاريخ 2026-12-13، فتُركت الصور فارغة بدل استخدام صورة غير موثقة أو لمعلم آخر.",
+   "nameEn": "Al-Mudhnab Heritage Village & Al-Majlis Market",
+   "cityEn": "Al-Mudhnab",
+   "summaryEn": "A complete mud town in Al-Mudhnab centred on the historic Al-Majlis market square.",
+   "regionEn": "Qassim"
   },
   {
    "id": "jabal-al-qarah",
@@ -768,7 +844,11 @@
      "name": "Wikimedia Commons",
      "url": "https://commons.wikimedia.org/wiki/File:Jabal_Qara,_al-Ahsa_(5)_(50619817793).jpg"
     }
-   ]
+   ],
+   "nameEn": "Al-Qarah Mountain",
+   "cityEn": "Al-Ahsa",
+   "summaryEn": "A sedimentary mountain in Al-Ahsa Oasis pierced by cool caves and grottoes.",
+   "regionEn": "Eastern Province"
   },
   {
    "id": "qasr-ibrahim-al-ahsa",
@@ -800,7 +880,11 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Qasr_Ibrahim"
     }
-   ]
+   ],
+   "nameEn": "Ibrahim Palace",
+   "cityEn": "Hofuf, Al-Ahsa",
+   "summaryEn": "A historic fortress in central Hofuf blending military and Islamic architecture.",
+   "regionEn": "Eastern Province"
   },
   {
    "id": "tarout-castle",
@@ -832,7 +916,11 @@
      "name": "Wikimedia Commons",
      "url": "https://commons.wikimedia.org/wiki/File:PANO_20160923_170835.jpg"
     }
-   ]
+   ],
+   "nameEn": "Tarout Castle",
+   "cityEn": "Tarout Island, Qatif",
+   "summaryEn": "A stone castle on a hill on Tarout Island overlooking the Arabian Gulf.",
+   "regionEn": "Eastern Province"
   },
   {
    "id": "ithra-dhahran",
@@ -868,7 +956,11 @@
      "name": "Saudipedia",
      "url": "https://saudipedia.com/en/ithra"
     }
-   ]
+   ],
+   "nameEn": "King Abdulaziz Center for World Culture (Ithra)",
+   "cityEn": "Dhahran",
+   "summaryEn": "A landmark cultural and architectural centre in Dhahran combining museum, library and theatre.",
+   "regionEn": "Eastern Province"
   },
   {
    "id": "green-mountain-abha",
@@ -900,7 +992,11 @@
      "name": "Saudipedia",
      "url": "https://saudipedia.com/en/abha-city"
     }
-   ]
+   ],
+   "nameEn": "Green Mountain (Jabal Thera)",
+   "cityEn": "Abha",
+   "summaryEn": "A hill lit green at night, overlooking the city of Abha from above.",
+   "regionEn": "Asir"
   },
   {
    "id": "jabal-sawda",
@@ -932,7 +1028,11 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Jabal_as-S%C5%ABda"
     }
-   ]
+   ],
+   "nameEn": "Jabal Sawda",
+   "cityEn": "Al Soudah, west of Abha",
+   "summaryEn": "Saudi Arabia's highest peaks, with juniper forests and fog over the Sarawat mountains.",
+   "regionEn": "Asir"
   },
   {
    "id": "habala-village",
@@ -964,7 +1064,11 @@
      "name": "Wikimedia Commons",
      "url": "https://commons.wikimedia.org/wiki/File:Alhabalah_in_Aseer.jpg"
     }
-   ]
+   ],
+   "nameEn": "Habala Hanging Village",
+   "cityEn": "Southeast of Abha",
+   "summaryEn": "A stone village suspended on the edge of a rocky cliff south of Abha.",
+   "regionEn": "Asir"
   },
   {
    "id": "rijal-almaa",
@@ -996,7 +1100,11 @@
      "name": "Wikimedia Commons",
      "url": "https://commons.wikimedia.org/wiki/File:Rijal_Almaa_village_2021.jpg"
     }
-   ]
+   ],
+   "nameEn": "Rijal Almaa Heritage Village",
+   "cityEn": "Rijal Almaa",
+   "summaryEn": "A centuries-old village of colourful stone towers on a mountainside in Asir.",
+   "regionEn": "Asir"
   },
   {
    "id": "shada-palace-abha",
@@ -1026,7 +1134,11 @@
      "name": "Saudipedia",
      "url": "https://saudipedia.com/en/shadda-palace"
     }
-   ]
+   ],
+   "nameEn": "Shada Palace (White Palace)",
+   "cityEn": "Abha",
+   "summaryEn": "A white stone palace in central Abha turned into a museum of Asiri heritage.",
+   "regionEn": "Asir"
   },
   {
    "category": "أثري",
@@ -1067,7 +1179,11 @@
      "url": "https://saudi-archaeology.com/sites/tayma/"
     }
    ],
-   "summary": "واحة أثرية عريقة في تبوك اشتهرت ببئر هداج الضخمة وارتبطت بالملك البابلي نابونيد."
+   "summary": "واحة أثرية عريقة في تبوك اشتهرت ببئر هداج الضخمة وارتبطت بالملك البابلي نابونيد.",
+   "nameEn": "Ancient Tayma & Bir Haddaj",
+   "cityEn": "Tayma",
+   "summaryEn": "An ancient archaeological oasis in Tabuk famous for the great Bir Haddaj well, linked to Babylonian king Nabonidus.",
+   "regionEn": "Tabuk"
   },
   {
    "category": "ساحلي",
@@ -1098,7 +1214,11 @@
      "url": "https://wreck.boats/wreck/georgios-g-33608"
     }
    ],
-   "summary": "حطام سفينة شحن يونانية جانحة على شعاب مرجانية قرب حقل منذ عام 1978م."
+   "summary": "حطام سفينة شحن يونانية جانحة على شعاب مرجانية قرب حقل منذ عام 1978م.",
+   "nameEn": "Georgios G Shipwreck",
+   "cityEn": "Haql",
+   "summaryEn": "A Greek cargo ship wrecked on coral reefs near Haql since 1978.",
+   "regionEn": "Tabuk"
   },
   {
    "category": "أثري",
@@ -1139,7 +1259,11 @@
      "url": "https://www.islamicarchitecturalheritage.com/listings/tabuk-castle"
     }
    ],
-   "summary": "قلعة عثمانية من القرن السادس عشر كانت محطة رئيسية على طريق الحج الشامي."
+   "summary": "قلعة عثمانية من القرن السادس عشر كانت محطة رئيسية على طريق الحج الشامي.",
+   "nameEn": "Tabuk Castle",
+   "cityEn": "Tabuk",
+   "summaryEn": "A 16th-century Ottoman castle that was a main station on the Levantine Hajj route.",
+   "regionEn": "Tabuk"
   },
   {
    "category": "أثري",
@@ -1180,7 +1304,11 @@
      "url": "https://destinationksa.com/en/prophet-shuaibs-ancient-town/"
     }
    ],
-   "summary": "مقابر نبطية منحوتة في الصخر قرب البدع، في منطقة ترتبط في التراث بقوم مدين والنبي شعيب عليه السلام."
+   "summary": "مقابر نبطية منحوتة في الصخر قرب البدع، في منطقة ترتبط في التراث بقوم مدين والنبي شعيب عليه السلام.",
+   "nameEn": "Maghair Shuayb",
+   "cityEn": "Al-Bad'",
+   "summaryEn": "Nabataean rock-cut tombs near Al-Bad', in an area linked in tradition to the people of Midian and Prophet Shuayb.",
+   "regionEn": "Tabuk"
   },
   {
    "category": "طبيعي",
@@ -1217,7 +1345,11 @@
      "url": "https://www.arabnews.com/saudi-arabia/theplace-wadi-al-disah-in-saudi-arabias-tabuk-region-1772651"
     }
    ],
-   "summary": "وادٍ أخضر بين جبال رملية شاهقة جنوب غرب تبوك، تعانق فيه العيون والنخيل الصخور الحمراء."
+   "summary": "وادٍ أخضر بين جبال رملية شاهقة جنوب غرب تبوك، تعانق فيه العيون والنخيل الصخور الحمراء.",
+   "nameEn": "Wadi Al-Disah",
+   "cityEn": "Al-Disah",
+   "summaryEn": "A green valley between towering sandstone mountains southwest of Tabuk, where springs and palms embrace red rocks.",
+   "regionEn": "Tabuk"
   },
   {
    "id": "jubbah-rock-art",
@@ -1259,7 +1391,11 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Rock_Art_of_Hail_Province"
     }
-   ]
+   ],
+   "nameEn": "Jubbah Rock Art (Jabal Umm Sinman)",
+   "cityEn": "Jubbah",
+   "summaryEn": "Rock drawings and inscriptions on Jabal Umm Sinman documenting ten thousand years of human life.",
+   "regionEn": "Hail"
   },
   {
    "id": "qishlah-palace",
@@ -1297,7 +1433,11 @@
      "name": "Wikipedia",
      "url": "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%82%D8%B4%D9%84%D8%A9"
     }
-   ]
+   ],
+   "nameEn": "Qishlah Palace",
+   "cityEn": "Hail",
+   "summaryEn": "A huge mud palace in central Hail built under King Abdulaziz as a barracks and seat of government.",
+   "regionEn": "Hail"
   },
   {
    "id": "aarif-fort",
@@ -1333,7 +1473,11 @@
      "name": "Wikipedia",
      "url": "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B9%D9%8A%D8%B1%D9%81"
     }
-   ]
+   ],
+   "nameEn": "A'arif Fort",
+   "cityEn": "Hail",
+   "summaryEn": "A mud fort on a hilltop in central Hail, visible from most of the city's districts.",
+   "regionEn": "Hail"
   },
   {
    "id": "old-emirate-palace-arar",
@@ -1369,7 +1513,11 @@
      "name": "Wikipedia",
      "url": "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85_%D9%81%D9%8A_%D8%B9%D8%B1%D8%B9%D8%B1"
     }
-   ]
+   ],
+   "nameEn": "Old Emirate Palace, Arar",
+   "cityEn": "Arar",
+   "summaryEn": "A stone palace in central Arar built under King Saud as the regional governor's seat.",
+   "regionEn": "Northern Borders"
   },
   {
    "id": "king-abdulaziz-palace-linah",
@@ -1399,7 +1547,11 @@
      "url": "https://ar.wikipedia.org/wiki/%D9%84%D9%8A%D9%86%D8%A9"
     }
    ],
-   "imageNote": "لم يُعثر على صورة حرة الترخيص لهذا المعلم في Wikimedia Commons عند البحث بتاريخ 2026-12-13، فتُركت الصور فارغة بدل استخدام صورة غير موثقة أو لمعلم آخر."
+   "imageNote": "لم يُعثر على صورة حرة الترخيص لهذا المعلم في Wikimedia Commons عند البحث بتاريخ 2026-12-13، فتُركت الصور فارغة بدل استخدام صورة غير موثقة أو لمعلم آخر.",
+   "nameEn": "King Abdulaziz Palace, Linah",
+   "cityEn": "Linah (Rafha)",
+   "summaryEn": "A mud palace in the historic village of Linah on the caravan route between Najd and Iraq.",
+   "regionEn": "Northern Borders"
   },
   {
    "id": "zubala-archaeological-site",
@@ -1429,7 +1581,11 @@
      "url": "https://ar.wikipedia.org/wiki/%D8%B2%D8%A8%D8%A7%D9%84%D8%A7"
     }
    ],
-   "imageNote": "لم يُعثر على صورة حرة الترخيص لهذا المعلم في Wikimedia Commons عند البحث بتاريخ 2026-12-13، فتُركت الصور فارغة بدل استخدام صورة غير موثقة أو لمعلم آخر."
+   "imageNote": "لم يُعثر على صورة حرة الترخيص لهذا المعلم في Wikimedia Commons عند البحث بتاريخ 2026-12-13، فتُركت الصور فارغة بدل استخدام صورة غير موثقة أو لمعلم آخر.",
+   "nameEn": "Zubala Archaeological Site",
+   "cityEn": "Zubala (Rafha)",
+   "summaryEn": "A main station on the Darb Zubaydah pilgrim route south of Rafha, with water pools, a square well and an ancient palace.",
+   "regionEn": "Northern Borders"
   },
   {
    "id": "ottoman-fort-farasan",
@@ -1461,7 +1617,11 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Farasan_Islands"
     }
-   ]
+   ],
+   "nameEn": "Ottoman Fort, Farasan",
+   "cityEn": "Farasan Island",
+   "summaryEn": "A white fort on a coral rise north of Farasan town overlooking the sea.",
+   "regionEn": "Jazan"
   },
   {
    "id": "beit-al-rifai-farasan",
@@ -1497,7 +1657,11 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Farasan_Islands"
     }
-   ]
+   ],
+   "nameEn": "Beit Al-Rifai",
+   "cityEn": "Farasan Island",
+   "summaryEn": "A pearl merchant's palace decorated with gypsum and stained glass in Farasan.",
+   "regionEn": "Jazan"
   },
   {
    "id": "al-qassar-village-farasan",
@@ -1529,7 +1693,11 @@
      "name": "Saudipedia",
      "url": "https://saudipedia.com/en/al-qassar-heritage-village"
     }
-   ]
+   ],
+   "nameEn": "Al-Qassar Heritage Village",
+   "cityEn": "Farasan Island",
+   "summaryEn": "An old coral village among palms and wells south of Farasan Island.",
+   "regionEn": "Jazan"
   },
   {
    "id": "al-najdi-mosque-farasan",
@@ -1561,7 +1729,11 @@
      "name": "Saudipedia",
      "url": "https://saudipedia.com/en/al-najdi-mosque"
     }
-   ]
+   ],
+   "nameEn": "Al-Najdi Mosque",
+   "cityEn": "Farasan Island",
+   "summaryEn": "A historic mosque with decorated domes in the heart of Farasan town.",
+   "regionEn": "Jazan"
   },
   {
    "id": "bir-hima-najran",
@@ -1593,7 +1765,11 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Bir_Hima_Rock_Petroglyphs_and_Inscriptions"
     }
-   ]
+   ],
+   "nameEn": "Bir Hima & Hima Cultural Area",
+   "cityEn": "North of Najran",
+   "summaryEn": "Thousands-of-years-old wells and rock inscriptions north of Najran, a World Heritage Site.",
+   "regionEn": "Najran"
   },
   {
    "id": "imarah-palace-najran",
@@ -1625,7 +1801,11 @@
      "name": "Saudipedia",
      "url": "https://saudipedia.com/en/list-of-the-most-notable-historical-palaces-in-najran-province"
     }
-   ]
+   ],
+   "nameEn": "Historic Emirate Palace, Najran",
+   "cityEn": "Najran",
+   "summaryEn": "A mud palace with corner towers in Najran's historic Aba Al-Saud district.",
+   "regionEn": "Najran"
   },
   {
    "id": "al-ukhdood-najran",
@@ -1657,7 +1837,11 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Al-Okhdood"
     }
-   ]
+   ],
+   "nameEn": "Al-Ukhdood Archaeological Site",
+   "cityEn": "Najran",
+   "summaryEn": "Ruins of an ancient South Arabian city southeast of Najran.",
+   "regionEn": "Najran"
   },
   {
    "id": "jabal-shada",
@@ -1683,7 +1867,11 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Shada_Mountain_Reserve"
     }
-   ]
+   ],
+   "nameEn": "Jabal Shada Al-A'la",
+   "cityEn": "Al-Makhwah",
+   "summaryEn": "A protected granite massif near Al-Makhwah famous for its caves and Shadawi coffee.",
+   "regionEn": "Al-Baha"
   },
   {
    "id": "raghadan-forest",
@@ -1713,7 +1901,11 @@
      "name": "Visit Saudi",
      "url": "https://www.visitsaudi.com/en/al-baha/attractions/raghadan-forest-in-al-baha"
     }
-   ]
+   ],
+   "nameEn": "Raghadan Forest",
+   "cityEn": "Al-Baha",
+   "summaryEn": "A juniper forest on the edge of the Sarawat escarpment west of Al-Baha city.",
+   "regionEn": "Al-Baha"
   },
   {
    "id": "thee-ain-village",
@@ -1745,7 +1937,11 @@
      "name": "Wikipedia",
      "url": "http://en.wikipedia.org/wiki/Thee_Ain"
     }
-   ]
+   ],
+   "nameEn": "Thee Ain Heritage Village",
+   "cityEn": "Al-Makhwah",
+   "summaryEn": "A stone village on a white hill above banana and palm farms in Tihama Al-Baha.",
+   "regionEn": "Al-Baha"
   },
   {
    "id": "rajajil-columns",
@@ -1787,7 +1983,11 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Columns_of_Rajajil"
     }
-   ]
+   ],
+   "nameEn": "Rajajil Columns",
+   "cityEn": "Sakaka",
+   "summaryEn": "Groups of standing stone columns south of Sakaka dating back some six thousand years.",
+   "regionEn": "Al-Jouf"
   },
   {
    "id": "kaf-palace",
@@ -1823,7 +2023,11 @@
      "name": "Wikipedia",
      "url": "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%86_%D8%B4%D8%B9%D9%84%D8%A7%D9%86"
     }
-   ]
+   ],
+   "nameEn": "Kaf Palace (Ibn Shaalan Palace)",
+   "cityEn": "Qurayyat",
+   "summaryEn": "A stone palace on a hill in Kaf village north of Qurayyat, once a seat of rule.",
+   "regionEn": "Al-Jouf"
   },
   {
    "id": "marid-castle",
@@ -1865,7 +2069,11 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Marid_Castle"
     }
-   ]
+   ],
+   "nameEn": "Marid Castle",
+   "cityEn": "Dumat Al-Jandal",
+   "summaryEn": "A rocky fortress dominating ancient Dumat Al-Jandal, linked to its stand against Queen Zenobia.",
+   "regionEn": "Al-Jouf"
   }
  ],
  "hotels": [
@@ -1895,7 +2103,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "InterContinental Riyadh",
+   "cityEn": "Riyadh",
+   "summaryEn": "A hotel amid lush gardens on King Saud Road, near Kingdom Centre, Diriyah and the National Museum.",
+   "regionEn": "Riyadh"
   },
   {
    "id": "ritz-carlton-riyadh",
@@ -1927,7 +2139,11 @@
    "coordNote": "من إحداثيات تصنيف Wikimedia Commons للفندق",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "The Ritz-Carlton, Riyadh",
+   "cityEn": "Riyadh",
+   "summaryEn": "A five-star hotel amid wide gardens near the King Abdulaziz International Conference Center.",
+   "regionEn": "Riyadh"
   },
   {
    "id": "hyatt-regency-riyadh-olaya",
@@ -1950,7 +2166,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Hyatt Regency Riyadh Olaya",
+   "cityEn": "Riyadh",
+   "summaryEn": "A five-star hotel on Olaya Street near Tahlia and King Abdullah Financial District.",
+   "regionEn": "Riyadh"
   },
   {
    "id": "four-seasons-riyadh-kingdom-centre",
@@ -1983,7 +2203,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Four Seasons Hotel Riyadh at Kingdom Centre",
+   "cityEn": "Riyadh",
+   "summaryEn": "A luxury hotel inside Riyadh's famous Kingdom Centre, blending Saudi heritage with modern luxury.",
+   "regionEn": "Riyadh"
   },
   {
    "id": "fairmont-riyadh",
@@ -2015,7 +2239,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Fairmont Riyadh",
+   "cityEn": "Riyadh",
+   "summaryEn": "A five-star hotel in the Business Gate near King Khalid International Airport.",
+   "regionEn": "Riyadh"
   },
   {
    "id": "intercontinental-taif",
@@ -2043,7 +2271,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "InterContinental Taif",
+   "cityEn": "Taif",
+   "summaryEn": "A hotel on Airport Road in Taif, known for its mild climate and green nature.",
+   "regionEn": "Makkah"
   },
   {
    "id": "intercontinental-jeddah",
@@ -2072,7 +2304,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "InterContinental Jeddah",
+   "cityEn": "Jeddah",
+   "summaryEn": "A waterfront hotel with views of King Fahd's Fountain and the Red Sea.",
+   "regionEn": "Makkah"
   },
   {
    "id": "intercontinental-dar-al-tawhid-makkah",
@@ -2104,7 +2340,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "InterContinental Dar Al Tawhid Makkah",
+   "cityEn": "Makkah",
+   "summaryEn": "A five-star hotel steps from the Kaaba and King Fahd Gate.",
+   "regionEn": "Makkah"
   },
   {
    "id": "rosewood-jeddah",
@@ -2130,7 +2370,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Rosewood Jeddah",
+   "cityEn": "Jeddah",
+   "summaryEn": "A hotel on Jeddah Corniche overlooking the Red Sea.",
+   "regionEn": "Makkah"
   },
   {
    "id": "fairmont-makkah-clock-royal-tower",
@@ -2161,7 +2405,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Fairmont Makkah Clock Royal Tower",
+   "cityEn": "Makkah",
+   "summaryEn": "A five-star hotel in the Clock Towers, steps from Masjid al-Haram with Kaaba views.",
+   "regionEn": "Makkah"
   },
   {
    "id": "le-meridien-al-hada-taif",
@@ -2188,7 +2436,11 @@
    "coordNote": "إحداثيات موقع الفندق كما ظهرت في نتيجة البحث",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Le Méridien Al Hada",
+   "cityEn": "Taif",
+   "summaryEn": "A hotel atop the Al-Hada mountains in Taif with views over the city and countryside.",
+   "regionEn": "Makkah"
   },
   {
    "id": "waldorf-astoria-jeddah-qasr-al-sharq",
@@ -2215,7 +2467,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Waldorf Astoria Jeddah – Qasr Al Sharq",
+   "cityEn": "Jeddah",
+   "summaryEn": "A grand hotel on the northern Jeddah Corniche overlooking the Red Sea.",
+   "regionEn": "Makkah"
   },
   {
    "id": "anwar-al-madinah-movenpick",
@@ -2241,7 +2497,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Anwar Al Madinah Mövenpick",
+   "cityEn": "Madinah",
+   "summaryEn": "A five-star hotel in the central area near the Prophet's Mosque, connected to a shopping centre.",
+   "regionEn": "Madinah"
   },
   {
    "id": "intercontinental-dar-al-iman-madinah",
@@ -2273,7 +2533,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Dar Al Iman InterContinental Madinah",
+   "cityEn": "Madinah",
+   "summaryEn": "A five-star hotel on the Prophet's Mosque plaza in the central area.",
+   "regionEn": "Madinah"
   },
   {
    "id": "madinah-hilton",
@@ -2305,7 +2569,11 @@
    "coordNote": "إحداثيات موقع الفندق كما ظهرت في نتيجة بحث هيلتون",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Madinah Hilton",
+   "cityEn": "Madinah",
+   "summaryEn": "A hotel facing the Prophet's Mosque on King Fahd Road, a short walk from Gate 25.",
+   "regionEn": "Madinah"
   },
   {
    "id": "golden-tulip-al-waha-unaizah",
@@ -2332,7 +2600,11 @@
    "coordNote": "إحداثيات موقع الفندق كما ظهرت في نتيجة بحث العنوان",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Golden Tulip Al-Waha Unaizah",
+   "cityEn": "Unaizah",
+   "summaryEn": "A hotel on King Abdulaziz Road in Al-Salihiyah, Unaizah, also known as Al-Waha Hotel.",
+   "regionEn": "Qassim"
   },
   {
    "id": "radisson-blu-buraidah",
@@ -2364,7 +2636,11 @@
    "coordNote": "إحداثيات منصة وجهات القصيم الرسمية",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Radisson Blu Hotel, Buraidah",
+   "cityEn": "Buraydah",
+   "summaryEn": "A hotel in Al-Rayyan district, Buraydah, near the industrial area and Qassim Chamber.",
+   "regionEn": "Qassim"
   },
   {
    "id": "movenpick-qassim-buraidah",
@@ -2391,7 +2667,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Mövenpick Hotel Al Qassim",
+   "cityEn": "Buraydah",
+   "summaryEn": "A five-star hotel on King Khalid Road in Buraydah near the commercial districts.",
+   "regionEn": "Qassim"
   },
   {
    "id": "intercontinental-al-ahsa",
@@ -2419,7 +2699,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "InterContinental Al Ahsa",
+   "cityEn": "Hofuf",
+   "summaryEn": "A five-star hotel in Hofuf's business and shopping district, near Ibrahim Palace, Qaisariyah Souq and Al-Qarah Mountain.",
+   "regionEn": "Eastern Province"
   },
   {
    "id": "sheraton-dammam",
@@ -2447,7 +2731,11 @@
    "coordNote": "إحداثيات موقع الفندق كما ظهرت في نتيجة بحث ماريوت",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Sheraton Dammam Hotel & Convention Centre",
+   "cityEn": "Dammam",
+   "summaryEn": "A five-star hotel in central Dammam with Gulf views and a large convention centre.",
+   "regionEn": "Eastern Province"
   },
   {
    "id": "kempinski-al-othman-al-khobar",
@@ -2474,7 +2762,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Kempinski Al Othman Hotel Al Khobar",
+   "cityEn": "Al Khobar",
+   "summaryEn": "A five-star hotel on King Saud Road in the heart of Al Khobar's business and shopping district.",
+   "regionEn": "Eastern Province"
   },
   {
    "id": "movenpick-al-khobar",
@@ -2500,7 +2792,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Mövenpick Hotel Al Khobar",
+   "cityEn": "Al Khobar",
+   "summaryEn": "A five-star hotel on Al Khobar Corniche overlooking the Arabian Gulf.",
+   "regionEn": "Eastern Province"
   },
   {
    "id": "intercontinental-abha-al-soudah",
@@ -2526,7 +2822,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "InterContinental Abha – Al Soudah",
+   "cityEn": "Abha",
+   "summaryEn": "A hotel in the mountainous Al-Soudah area near Abha.",
+   "regionEn": "Asir"
   },
   {
    "id": "blue-inn-boutique-abha",
@@ -2554,7 +2854,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Blue Inn Boutique Abha",
+   "cityEn": "Abha",
+   "summaryEn": "A boutique hotel with contemporary design on King Saud Street in Abha, near Al-Andalus Park.",
+   "regionEn": "Asir"
   },
   {
    "id": "citadines-abha",
@@ -2581,7 +2885,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Citadines Abha",
+   "cityEn": "Abha",
+   "summaryEn": "Hotel apartments on King Fahd Road in Abha, near the airport and Asir mountains.",
+   "regionEn": "Asir"
   },
   {
    "id": "banyan-tree-alula",
@@ -2613,7 +2921,11 @@
    "coordNote": "إحداثيات GPS من صفحة أكور للفندق",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Banyan Tree AlUla",
+   "cityEn": "AlUla",
+   "summaryEn": "A five-star villa resort in Ashar Valley, AlUla, near Hegra.",
+   "regionEn": "Tabuk"
   },
   {
    "id": "habitas-alula",
@@ -2645,7 +2957,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Habitas AlUla",
+   "cityEn": "AlUla",
+   "summaryEn": "A sustainable five-star resort in Ashar Valley among palm groves and sandstone cliffs.",
+   "regionEn": "Tabuk"
   },
   {
    "id": "hilton-garden-inn-tabuk",
@@ -2674,7 +2990,11 @@
    "coordNote": "إحداثيات موقع الفندق كما ظهرت في نتيجة البحث",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Hilton Garden Inn Tabuk",
+   "cityEn": "Tabuk",
+   "summaryEn": "A hotel on Prince Sultan Road in Tabuk, near the airport and Tabuk Castle.",
+   "regionEn": "Tabuk"
   },
   {
    "id": "millennium-hail",
@@ -2703,7 +3023,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Millennium Hail Hotel",
+   "cityEn": "Hail",
+   "summaryEn": "A business hotel facing Hail Economic City.",
+   "regionEn": "Hail"
   },
   {
    "id": "hala-inn-arar",
@@ -2730,7 +3054,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Hala Inn Arar",
+   "cityEn": "Arar",
+   "summaryEn": "A hotel near central Arar, shopping centres and government facilities.",
+   "regionEn": "Northern Borders"
   },
   {
    "id": "grand-millennium-jazan",
@@ -2759,7 +3087,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Grand Millennium Jazan",
+   "cityEn": "Jazan",
+   "summaryEn": "A five-star hotel on the Jazan University campus near Jazan Airport.",
+   "regionEn": "Jazan"
   },
   {
    "id": "park-inn-najran",
@@ -2786,7 +3118,11 @@
    "coordNote": "تقريبية على مستوى المدينة",
    "rooms": [],
    "pricePerNight": null,
-   "currency": "ر.س"
+   "currency": "ر.س",
+   "nameEn": "Park Inn by Radisson Najran",
+   "cityEn": "Najran",
+   "summaryEn": "A hotel in central Najran near Turki Al-Madi Palace, Ra'um Castle and Wadi Najran Dam.",
+   "regionEn": "Najran"
   }
  ]
 }

@@ -24,11 +24,15 @@
   <div class="hero-shade"></div>
   <div class="wrap hero-inner">
     <div class="topbar">
-      <div class="brand"><img src="icons/icon-192.png" alt="" class="brand-icon"><span>سياحة <b>السعودية</b></span></div>
+      <div class="brand"><img src="icons/icon-192.png" alt="" class="brand-icon"><span id="brandText">سياحة <b>السعودية</b></span></div>
       <div class="top-actions">
+        <div class="lang-wrap">
+          <button class="lang-btn" id="langBtn" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="تغيير اللغة"><span class="lang-globe" aria-hidden="true"></span><span id="langCurrent">ع</span></button>
+          <div class="lang-menu hidden" id="langMenu" role="menu" aria-label="اللغة"></div>
+        </div>
         <button class="icon-btn" id="themeBtn" type="button" aria-label="الوضع الليلي/النهاري" title="ليلي/نهاري"></button>
         <button class="icon-btn" id="notifyBtn" type="button" aria-label="تنبيهات داخل التطبيق" title="التنبيهات"></button>
-        <button class="btn gold small hidden" id="installBtn" type="button">ثبّت التطبيق</button>
+        <button class="btn gold small hidden" id="installBtn" type="button" data-i18n="install">ثبّت التطبيق</button>
       </div>
     </div>
     <p class="hero-kicker" id="heroKicker">من الدرعية إلى فرسان</p>
@@ -43,10 +47,10 @@
   </div>
 </header>
 
-<nav class="main-tabs wrap" role="tablist" aria-label="الأقسام">
-  <button class="main-tab active" id="tabLandmarks" role="tab" type="button"><span class="tab-ic" data-ic="landmark"></span>المعالم السياحية<span class="tab-count" id="countLandmarks"></span></button>
-  <button class="main-tab" id="tabHotels" role="tab" type="button"><span class="tab-ic" data-ic="hotel"></span>الفنادق<span class="tab-count" id="countHotels"></span></button>
-  <button class="main-tab" id="tabPlan" role="tab" type="button"><span class="tab-ic" data-ic="route"></span>خطط رحلتك</button>
+<nav class="main-tabs wrap" role="tablist" id="mainTabs" aria-label="الأقسام">
+  <button class="main-tab active" id="tabLandmarks" role="tab" type="button"><span class="tab-ic" data-ic="landmark"></span><span data-i18n="tabLandmarks">المعالم السياحية</span><span class="tab-count" id="countLandmarks"></span></button>
+  <button class="main-tab" id="tabHotels" role="tab" type="button"><span class="tab-ic" data-ic="hotel"></span><span data-i18n="tabHotels">الفنادق</span><span class="tab-count" id="countHotels"></span></button>
+  <button class="main-tab" id="tabPlan" role="tab" type="button"><span class="tab-ic" data-ic="route"></span><span data-i18n="tabPlan">خطط رحلتك</span></button>
 </nav>
 
 <main class="wrap" id="main">
@@ -58,19 +62,19 @@
       <div class="tools-strip">
       <div class="chips" id="catChips" aria-label="تصنيفات"></div>
       <span class="tools-sep" aria-hidden="true"></span>
-        <label class="sort-label"><span class="sr-only">فرز</span>
+        <label class="sort-label"><span class="sr-only" data-i18n="sortLabel">فرز</span>
           <select id="sortSelect" aria-label="فرز النتائج">
-            <option value="featured">المميزة أولاً</option>
-            <option value="nearest">الأقرب إليّ</option>
-            <option value="rated">الأعلى تقييماً في التطبيق</option>
-            <option value="alpha">أبجدي</option>
+            <option value="featured" data-i18n="sortFeatured">المميزة أولاً</option>
+            <option value="nearest" data-i18n="sortNearest">الأقرب إليّ</option>
+            <option value="rated" data-i18n="sortRated">الأعلى تقييماً في التطبيق</option>
+            <option value="alpha" data-i18n="sortAlpha">أبجدي</option>
           </select>
         </label>
-        <button class="btn ghost small tool-btn" id="locateBtn" type="button">موقعي</button>
-        <button class="btn ghost small tool-btn" id="favFilterBtn" type="button" aria-pressed="false">مفضلتي</button>
-        <div class="view-toggle" role="group" aria-label="طريقة العرض">
-          <button class="view-btn active" id="viewGrid" type="button">بطاقات</button>
-          <button class="view-btn" id="viewMap" type="button">خريطة</button>
+        <button class="btn ghost small tool-btn" id="locateBtn" type="button" data-i18n="myLocation">موقعي</button>
+        <button class="btn ghost small tool-btn" id="favFilterBtn" type="button" aria-pressed="false" data-i18n="myFavs">مفضلتي</button>
+        <div class="view-toggle" role="group" id="viewToggle" aria-label="طريقة العرض">
+          <button class="view-btn active" id="viewGrid" type="button" data-i18n="viewCards">بطاقات</button>
+          <button class="view-btn" id="viewMap" type="button" data-i18n="viewMap">خريطة</button>
         </div>
       </div>
       <p class="loc-note hidden" id="locNote"></p>
@@ -79,42 +83,42 @@
     <div id="mapWrap" class="map-wrap hidden">
       <div class="map-head">
         <strong id="mapTitle">خريطة المعالم</strong>
-        <span class="map-hint">اضغط أي نقطة لفتح المكان · الخريطة تخطيطية مدمجة تعمل دون اتصال</span>
+        <span class="map-hint" data-i18n="mapHint">اضغط أي نقطة لفتح المكان · الخريطة تخطيطية مدمجة تعمل دون اتصال</span>
         <span class="map-zoom">
           <button class="btn ghost small" id="mapZoomIn" type="button" aria-label="تكبير">+</button>
           <button class="btn ghost small" id="mapZoomOut" type="button" aria-label="تصغير">−</button>
         </span>
       </div>
       <div class="map-stage" id="mapStage"></div>
-      <div class="map-legend"><span class="dot dot-landmark"></span>معلم <span class="dot dot-hotel"></span>فندق <span class="dot dot-me"></span>موقعك</div>
+      <div class="map-legend"><span class="dot dot-landmark"></span><span data-i18n="legendLandmark">معلم</span> <span class="dot dot-hotel"></span><span data-i18n="legendHotel">فندق</span> <span class="dot dot-me"></span><span data-i18n="legendMe">موقعك</span></div>
     </div>
 
     <p class="results-note" id="resultsNote"></p>
     <div class="grid" id="grid"></div>
     <div class="empty hidden" id="emptyState">
-      <h3>لا نتائج مطابقة</h3>
-      <p>جرّب كلمة أخرى أو امسح المرشحات. البحث يفهم مرادفات مثل: بحر، جبل، تراث، تمور، واحة.</p>
-      <button class="btn gold" id="resetFilters" type="button">إعادة تعيين المرشحات</button>
+      <h3 data-i18n="emptyTitle">لا نتائج مطابقة</h3>
+      <p data-i18n="emptyText">جرّب كلمة أخرى أو امسح المرشحات. البحث يفهم مرادفات مثل: بحر، جبل، تراث، تمور، واحة.</p>
+      <button class="btn gold" id="resetFilters" type="button" data-i18n="resetFilters">إعادة تعيين المرشحات</button>
     </div>
   </section>
 
   <section id="planSection" class="hidden">
     <div class="plan-card">
-      <h2>خطط رحلتك</h2>
-      <p>اختر المنطقة وعدد الأيام واهتمامك، ونبني لك مساراً مقترحاً من المعالم الموجودة فعلاً في التطبيق، مع أقرب فندق لكل يوم. احفظه أو شاركه.</p>
+      <h2 data-i18n="planTitle">خطط رحلتك</h2>
+      <p data-i18n="planIntro">اختر المنطقة وعدد الأيام واهتمامك، ونبني لك مساراً مقترحاً من المعالم الموجودة فعلاً في التطبيق، مع أقرب فندق لكل يوم. احفظه أو شاركه.</p>
       <div class="plan-form">
-        <label>المنطقة<select id="planRegion"></select></label>
-        <label>عدد الأيام<select id="planDays"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select></label>
-        <label>الاهتمام<select id="planInterest">
-          <option value="">الكل</option><option value="تراث">تراث وتاريخ</option><option value="طبيعة">طبيعة</option>
-          <option value="ساحل">ساحل وبحر</option><option value="جبال">جبال</option><option value="مدينة">مدينة وعائلي</option>
+        <label><span data-i18n="planRegion">المنطقة</span><select id="planRegion"></select></label>
+        <label><span data-i18n="planDays">عدد الأيام</span><select id="planDays"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select></label>
+        <label><span data-i18n="planInterest">الاهتمام</span><select id="planInterest">
+          <option value="" data-i18n="planAll">الكل</option><option value="تراث" data-i18n="catHeritage">تراث وتاريخ</option><option value="طبيعة" data-i18n="catNature">طبيعة</option>
+          <option value="ساحل" data-i18n="catCoast">ساحل وبحر</option><option value="جبال" data-i18n="catMountain">جبال</option><option value="مدينة" data-i18n="catCity">مدينة وعائلي</option>
         </select></label>
-        <button class="btn gold" id="planBuild" type="button">ابنِ المسار</button>
+        <button class="btn gold" id="planBuild" type="button" data-i18n="planBuild">ابنِ المسار</button>
       </div>
       <div id="planResult"></div>
       <div class="plan-actions hidden" id="planActions">
-        <button class="btn ghost" id="planSave" type="button">حفظ في جهازي</button>
-        <button class="btn ghost" id="planShare" type="button">مشاركة المسار</button>
+        <button class="btn ghost" id="planSave" type="button" data-i18n="planSave">حفظ في جهازي</button>
+        <button class="btn ghost" id="planShare" type="button" data-i18n="planShare">مشاركة المسار</button>
       </div>
       <div id="savedPlans"></div>
     </div>
@@ -122,11 +126,11 @@
 
   <section class="share-card">
     <div>
-      <h2>شارك التطبيق</h2>
-      <p>أرسل الرابط أو امسح الرمز لفتحه على جوال آخر.</p>
+      <h2 data-i18n="shareTitle">شارك التطبيق</h2>
+      <p data-i18n="shareText">أرسل الرابط أو امسح الرمز لفتحه على جوال آخر.</p>
       <div class="share-row">
-        <button class="btn gold small" id="shareBtn" type="button">مشاركة</button>
-        <button class="btn ghost small" id="copyLinkBtn" type="button">نسخ الرابط</button>
+        <button class="btn gold small" id="shareBtn" type="button" data-i18n="share">مشاركة</button>
+        <button class="btn ghost small" id="copyLinkBtn" type="button" data-i18n="copyLink">نسخ الرابط</button>
       </div>
     </div>
     <img id="qrImg" alt="رمز QR لرابط التطبيق" width="88" height="88" loading="lazy">
@@ -134,8 +138,8 @@
 </main>
 
 <footer class="wrap footer">
-  <p><strong>سياحة السعودية</strong> — دليل سياحي مستقل، ليس جهة رسمية ولا يدّعي اعتماداً حكومياً.</p>
-  <p class="fine">الصور من Wikimedia Commons بتراخيص حرة مع نسبة المصور أسفل كل صفحة، أو أنماط تصميمية عند تعذر صورة مرخصة. الأسعار لا تظهر إلا موثقة ومؤرخة، وإلا «السعر عند التواصل». المفضلة والتقييمات والتعليقات تُحفظ على جهازك في هذا الإصدار.</p>
+  <p id="footerAbout"><strong>سياحة السعودية</strong> — دليل سياحي مستقل، ليس جهة رسمية ولا يدّعي اعتماداً حكومياً.</p>
+  <p class="fine" id="footerFine">الصور من Wikimedia Commons بتراخيص حرة مع نسبة المصور أسفل كل صفحة، أو أنماط تصميمية عند تعذر صورة مرخصة. الأسعار لا تظهر إلا موثقة ومؤرخة، وإلا «السعر عند التواصل». المفضلة والتقييمات والتعليقات تُحفظ على جهازك في هذا الإصدار.</p>
   <p class="fine" id="dataVersion"></p>
 </footer>
 
@@ -144,6 +148,7 @@
 </div>
 <div class="toast hidden" id="toast" role="status"></div>
 
+<script src="js/i18n.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

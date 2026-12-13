@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "index.html",
+      "sha256": "a95a24fe94accda5b15eee2a88680d7414c46b92fb68389c7a3fe9971a7ed90f",
+      "bytes": 10537
+    },
+    {
+      "path": "manifest.webmanifest",
+      "sha256": "78bc054d33b30bc8067b6bed5c0f7796b02df9ff4c87ad69036760cf5164aa2b",
+      "bytes": 745
+    },
+    {
+      "path": "sw.js",
+      "sha256": "625e31b49f3294a3b63334ff894c463af8f1f8900138fb022a21baec229a80c1",
+      "bytes": 1531
+    },
+    {
+      "path": "css/style.css",
+      "sha256": "a4022f66b5d517ec849030a39900a0a57b950a8327c1e74eace1f72e61f03192",
+      "bytes": 22717
+    },
+    {
+      "path": "js/i18n.js",
+      "sha256": "1032d34ffc6bf150c489ad1ac0288a286dfa51c8a947d7624ef514a290c7063b",
+      "bytes": 54080
+    },
+    {
+      "path": "js/app.js",
+      "sha256": "85ead9985f4b3d9f680c136a2094657caba4b91548a2067102d3e4783d92384c",
+      "bytes": 47840
+    },
+    {
+      "path": "data/places.json",
+      "sha256": "8906d4669787f31f67dcafc329595c079eb0402f779ae964f57d04654dd8f51d",
+      "bytes": 181781
+    },
+    {
+      "path": "data/regions.json",
+      "sha256": "c3562ab11fcff234ed4eb92fceeee686cb54a360fee7d8169d5b2ffbad10a336",
+      "bytes": 12796
+    },
+    {
+      "path": "icons/icon-192.png",
+      "sha256": "9ae99d71e5cc4256385dbd2cbda0f7a25b66bacef337581879ed726fa566adcd",
+      "bytes": 32203
+    },
+    {
+      "path": "icons/icon-512.png",
+      "sha256": "c59a03c35baa887a3f0ebf6091925070170a715036164b6c0804b537ec365418",
+      "bytes": 126361
+    },
+    {
+      "path": "icons/icon-maskable-512.png",
+      "sha256": "83cee3c5ba1f191598e0a972d6e2b4ef43008a6b62d663da53cf6299dae32811",
+      "bytes": 98840
+    },
+    {
+      "path": "icons/apple-touch-icon.png",
+      "sha256": "6e6c98e3ad43e646e775d4e61313e8a5592933d8989973388a54d5449c9c8fbd",
+      "bytes": 29284
+    }
+  ]
+}

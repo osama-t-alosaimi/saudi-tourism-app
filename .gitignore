@@ -2,3 +2,9 @@
 *.log
 node_modules/
 tests/screenshots/
+
+# Android: signing key and build output never enter the repo
+android/*.keystore
+android/build/
+android/assets/
+*.apk

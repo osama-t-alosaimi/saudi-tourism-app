@@ -9,3 +9,6 @@ android/build/
 android/assets/
 *.apk
 *.aab
+
+android-admin/build/
+android-admin/assets/

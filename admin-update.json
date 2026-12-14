@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "admin.html",
+      "sha256": "875d1ff3605f16d04e19cdd53a5fd3372dd99dda34d968eb6fc57d6a7c473599",
+      "bytes": 5196
+    },
+    {
+      "path": "admin.webmanifest",
+      "sha256": "8a3c6837890640695801a50f0f1fe2d84087b4f9bb0fbef95fd43fe4c6235131",
+      "bytes": 717
+    },
+    {
+      "path": "css/style.css",
+      "sha256": "27fa4598752d30d6cca7c24c6281fb4b1072e488c1b004c6f50281764839879e",
+      "bytes": 28210
+    },
+    {
+      "path": "js/admin.js",
+      "sha256": "5979b6fbe6158cb67aa74e461c4c03013de5058bc59e877b6f938e1aef4fa48b",
+      "bytes": 15855
+    },
+    {
+      "path": "data/places.json",
+      "sha256": "a61213f9ce49d03b58334b30fc17ab9d0f79b148a8f01217c70ecf5557b9d1a5",
+      "bytes": 265990
+    },
+    {
+      "path": "data/regions.json",
+      "sha256": "a2912bdca239575c65bf1ae7c4ae87c3f9c0f55182ec1d840e0b3104dacb0f0c",
+      "bytes": 12796
+    },
+    {
+      "path": "icons/admin-192.png",
+      "sha256": "633084ec62cf55ab28c47b4793fff59320c20b472f63045585ad2b62bd0d6b36",
+      "bytes": 30258
+    },
+    {
+      "path": "icons/admin-512.png",
+      "sha256": "e35afb8f7f5484e6626d2c994aeae1a250b8eb2478969f96dd3ca7a08c4e16e3",
+      "bytes": 117427
+    }
+  ]
+}

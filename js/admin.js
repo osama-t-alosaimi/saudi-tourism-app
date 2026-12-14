@@ -132,14 +132,28 @@ function bindFormExtras(){
   });
   document.querySelectorAll("[data-device-img]").forEach(inp=>inp.onchange=()=>{
     const f=inp.files[0]; if(!f) return;
-    const reader=new FileReader();
-    reader.onload=()=>{
-      const form=inp.dataset.deviceImg==="landmark"?$("#landmarkForm"):$("#hotelForm");
-      form.querySelector('[name="imgUrl"]').value=reader.result;
-      const lic=form.querySelector('[name="imgLicense"]'); if(lic) lic.value="صورة المالك/بإذن — للمعاينة المحلية";
-      toast("أُرفقت الصورة للمعاينة المحلية؛ للنشر العام ارفعها للمستودع أولاً");
+    const form=inp.dataset.deviceImg==="landmark"?$("#landmarkForm"):$("#hotelForm");
+    const apply=dataUrl=>{
+      form.querySelector('[name="imgUrl"]').value=dataUrl;
+      const lic=form.querySelector('[name="imgLicense"]'); if(lic) lic.value="صورة المالك/بإذن — محلية حتى النشر";
+      let prev=form.querySelector(".device-preview");
+      if(!prev){prev=document.createElement("img");prev.className="device-preview full";form.appendChild(prev);}
+      prev.src=dataUrl;
+      toast("أُرفقت الصورة وحُفظت محلياً؛ للنشر العام صدّر JSON وارفعه للمستودع");
     };
-    reader.readAsDataURL(f);
+    const url=URL.createObjectURL(f); const img=new Image();
+    img.onload=()=>{
+      try{
+        const max=1280, scale=Math.min(1,max/Math.max(img.width,img.height));
+        const c=document.createElement("canvas");
+        c.width=Math.round(img.width*scale); c.height=Math.round(img.height*scale);
+        c.getContext("2d").drawImage(img,0,0,c.width,c.height);
+        apply(c.toDataURL("image/jpeg",0.82));
+      }catch{ const r=new FileReader(); r.onload=()=>apply(r.result); r.readAsDataURL(f); }
+      URL.revokeObjectURL(url);
+    };
+    img.onerror=()=>{ const r=new FileReader(); r.onload=()=>apply(r.result); r.readAsDataURL(f); };
+    img.src=url;
   });
 }
 function listHTML(list,kind){
@@ -201,7 +215,13 @@ async function init(){
   $("#adminSearchL").addEventListener("input",renderAll);
   $("#adminSearchH").addEventListener("input",renderAll);
   $("#exportBtn").onclick=()=>{
-    const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});
+    const text=JSON.stringify(data,null,2);
+    if(window.AdminBridge&&window.AdminBridge.saveJson){
+      window.AdminBridge.saveJson("places.json",text);
+      $("#adminMsg").textContent="حُفظ places.json في التنزيلات — ضعه في data/ بالمستودع وانشره ليصل كل الزوار.";
+      return;
+    }
+    const blob=new Blob([text],{type:"application/json"});
     const a=document.createElement("a");
     a.href=URL.createObjectURL(blob); a.download="places.json"; a.click();
     URL.revokeObjectURL(a.href);
@@ -222,10 +242,42 @@ async function init(){
     renderAll(); toast("عادت بيانات النشر");
   };
   let deferred=null;
-  addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferred=e;$("#installAdmin").classList.remove("hidden");});
-  $("#installAdmin").onclick=async()=>{if(!deferred)return;deferred.prompt();await deferred.userChoice;deferred=null;$("#installAdmin").classList.add("hidden");};
+  const installBtn=$("#installAdmin");
+  if(installBtn){
+    addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferred=e;installBtn.classList.remove("hidden");});
+    installBtn.onclick=async()=>{if(!deferred)return;deferred.prompt();await deferred.userChoice;deferred=null;installBtn.classList.add("hidden");};
+  }
   if("serviceWorker" in navigator && location.protocol.startsWith("http")){
     navigator.serviceWorker.register("sw.js").catch(()=>{});
   }
 }
-document.addEventListener("DOMContentLoaded",init);
+/* زر رجوع الهاتف: يغلق القسم المفتوح أخيراً خطوة خطوة، والخروج فقط
+   عندما لا قسم مفتوحاً فوق الحالة الابتدائية. */
+const openStack=[];
+function trackSections(){
+  document.querySelectorAll("details").forEach(d=>{
+    if(d._tracked) return; d._tracked=true;
+    d.addEventListener("toggle",()=>{
+      const i=openStack.indexOf(d);
+      if(d.open&&i<0) openStack.push(d);
+      if(!d.open&&i>=0) openStack.splice(i,1);
+    });
+  });
+}
+window.__adminBack=function(){
+  while(openStack.length){
+    const d=openStack[openStack.length-1];
+    if(d.open){ d.open=false; d.scrollIntoView({behavior:"smooth",block:"start"}); return true; }
+    openStack.pop();
+  }
+  return false;
+};
+window.AdminLayers={depth:()=>openStack.filter(d=>d.open).length};
+document.addEventListener("DOMContentLoaded",()=>{
+  if(window.AdminBridge){
+    const i=$("#installAdmin"); if(i) i.remove();
+    const o=$("#openVisitor"); if(o) o.remove();
+  }
+  trackSections();
+  init();
+});

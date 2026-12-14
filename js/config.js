@@ -13,7 +13,7 @@
      املأها فقط إن أردت فرض عنوان عودة ثابت، ويجب أن يكون مضافاً أيضاً
      في Supabase ← Authentication ← URL Configuration ← Redirect URLs. */
 window.RAHHAL_CONFIG = {
-  SUPABASE_URL: "",
-  SUPABASE_ANON_KEY: "",
+  SUPABASE_URL: "https://oovloitemzpxwoodobqa.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_yxX6mo3kgKhQ6lZ5WWqeNQ_8LSq-f7M",
   AUTH_REDIRECT_URL: ""
 };

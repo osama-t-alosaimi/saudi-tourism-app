@@ -301,18 +301,26 @@
 
   function openAuth() {
     if (!overlay) buildOverlay();
+    if (!overlay.classList.contains("hidden")) return;
     view = currentUser() ? "account" : (view === "code" && pendingEmail ? "code" : "email");
     renderSheet();
     overlay.classList.remove("hidden");
     document.body.classList.add("auth-open");
+    /* طبقة رجوع: زر الهاتف يغلق الدخول ويرجع خطوة لا يخرج من التطبيق */
+    if (typeof window !== "undefined" && window.RahhalLayers) window.RahhalLayers.push("auth", hideAuth);
     const first = overlay.querySelector("input") || overlay.querySelector("button");
     if (first) first.focus();
   }
-  function closeAuth() {
+  function hideAuth() {
     if (!overlay) return;
     overlay.classList.add("hidden");
     document.body.classList.remove("auth-open");
     clearInterval(resendTimer);
+  }
+  function closeAuth() {
+    if (!overlay || overlay.classList.contains("hidden")) return;
+    if (typeof window !== "undefined" && window.RahhalLayers && window.RahhalLayers.requestClose("auth")) return;
+    hideAuth();
   }
   function buildOverlay() {
     overlay = document.createElement("div");
@@ -323,9 +331,6 @@
     overlay.innerHTML = '<div class="auth-sheet"></div>';
     document.body.appendChild(overlay);
     overlay.addEventListener("click", e => { if (e.target === overlay) closeAuth(); });
-    document.addEventListener("keydown", e => {
-      if (e.key === "Escape" && overlay && !overlay.classList.contains("hidden")) closeAuth();
-    });
   }
 
   async function initAuth() {

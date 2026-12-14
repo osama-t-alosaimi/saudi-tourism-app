@@ -1,5 +1,5 @@
 /* رحّال السعودية — Service Worker: هيكل التطبيق دون اتصال، البيانات شبكة أولاً */
-const CACHE = "rahhal-saudi-v5";
+const CACHE = "rahhal-saudi-v7";
 const CORE = ["./", "index.html", "admin.html", "css/style.css", "js/app.js", "js/i18n.js", "js/config.js", "js/auth.js", "js/admin.js",
   "manifest.webmanifest", "admin.webmanifest", "icons/icon-192.png", "icons/icon-512.png",
   "data/regions.json", "data/places.json"];

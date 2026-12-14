@@ -9,6 +9,40 @@ const store = {
   set(k, v){ try{ localStorage.setItem("saudiTourism."+k, JSON.stringify(v)); }catch{} }
 };
 
+/* ---------- طبقات الرجوع (v1.5.2) ----------
+   كل طبقة مفتوحة (تفاصيل/دخول/لغة/تبويب/خريطة) تدفع حالة history،
+   فزر رجوع الهاتف يغلق الطبقة العليا فقط ويرجع خطوة، ولا يخرج إلا من الرئيسية. */
+const layerStack = [];
+function pushLayer(name, onClose, url){
+  layerStack.push({name, onClose});
+  try{ history.pushState({rahhalLayer:name, depth:layerStack.length}, "", url || location.href); }catch(e){}
+}
+function requestCloseLayer(name){
+  const top = layerStack[layerStack.length-1];
+  if(top && top.name === name){ history.back(); return true; }
+  return false;
+}
+function closeTopLayer(){
+  const top = layerStack.pop();
+  if(!top) return false;
+  top.onClose();
+  return true;
+}
+if(typeof addEventListener === "function"){
+  addEventListener("popstate", ()=>{ closeTopLayer(); });
+  document.addEventListener("keydown", e=>{
+    if(e.key === "Escape" && layerStack.length){
+      e.preventDefault(); e.stopPropagation(); history.back();
+    }
+  }, true);
+}
+if(typeof window !== "undefined"){
+  window.RahhalLayers = { push:pushLayer, requestClose:requestCloseLayer,
+    depth:()=>layerStack.length, top:()=>layerStack.length ? layerStack[layerStack.length-1].name : null };
+  /* يستدعيه Android onBackPressed: true = أُغلقت طبقة، false = رئيسية فيخرج */
+  window.__rahhalBack = ()=>{ if(layerStack.length){ history.back(); return true; } return false; };
+}
+
 /* ---------- اللغة (v1.3.0) ---------- */
 let LANG = "ar";
 const langInfo = () => LANGS.find(l=>l.code===LANG) || LANGS[0];
@@ -265,8 +299,12 @@ let detailState = {place:null, img:0};
 function openDetail(id){
   const p = [...state.data.landmarks, ...state.data.hotels].find(x=>x.id===id);
   if(!p) return;
+  const prev = (!$("#detail").classList.contains("hidden") && detailState.place) ? detailState.place : null;
   detailState = {place:p, img:0};
-  history.replaceState(null,"","#/place/"+id);
+  pushLayer("detail", ()=>{
+    if(prev){ detailState = {place:prev, img:0}; renderDetail(); $("#detail").scrollTop = 0; }
+    else { $("#detail").classList.add("hidden"); document.body.style.overflow=""; renderGrid(); }
+  }, "#/place/"+id);
   renderDetail();
   $("#detail").classList.remove("hidden");
   document.body.style.overflow="hidden";
@@ -274,8 +312,8 @@ function openDetail(id){
   stats.views[id]=(stats.views[id]||0)+1; store.set("stats",stats);
 }
 function closeDetail(){
+  if(requestCloseLayer("detail")) return;
   $("#detail").classList.add("hidden"); document.body.style.overflow="";
-  history.replaceState(null,"",location.pathname+location.search);
   renderGrid();
 }
 function detailSection(icon, title, body){
@@ -583,21 +621,27 @@ function initLang(){
   const menu=$("#langMenu");
   menu.innerHTML=LANGS.map(l=>`<button class="lang-item" data-lang="${l.code}" type="button" role="menuitemradio" aria-checked="false" lang="${l.code}"><span>${esc(l.label)}</span><span class="lang-check" aria-hidden="true">✓</span></button>`).join("");
   const btn=$("#langBtn");
-  const closeMenu=()=>{ menu.classList.add("hidden"); btn.setAttribute("aria-expanded","false"); };
+  const hideMenu=()=>{ menu.classList.add("hidden"); btn.setAttribute("aria-expanded","false"); };
+  const closeMenu=()=>{ if(!menu.classList.contains("hidden") && !requestCloseLayer("lang")) hideMenu(); };
   btn.onclick=e=>{
     e.stopPropagation();
-    const open=menu.classList.toggle("hidden")===false;
-    btn.setAttribute("aria-expanded",String(open));
+    if(menu.classList.contains("hidden")){
+      menu.classList.remove("hidden"); btn.setAttribute("aria-expanded","true");
+      pushLayer("lang", hideMenu);
+    } else closeMenu();
   };
   $$(".lang-item",menu).forEach(b=>b.onclick=()=>{ setLang(b.dataset.lang); closeMenu(); });
   document.addEventListener("click",e=>{ if(!e.target.closest(".lang-wrap")) closeMenu(); });
-  document.addEventListener("keydown",e=>{ if(e.key==="Escape") closeMenu(); });
   applyStaticLang();
 }
 
 /* ---------- التهيئة ---------- */
 function renderAll(){ renderRegions(); renderCats(); renderGrid(); }
-function setTab(tab){
+function setTab(tab, fromBack){
+  if(!fromBack && tab!==state.tab){
+    const prev=state.tab;
+    pushLayer("tab", ()=>setTab(prev, true));
+  }
   state.tab=tab;
   $("#tabLandmarks").classList.toggle("active",tab==="landmarks");
   $("#tabHotels").classList.toggle("active",tab==="hotels");
@@ -673,8 +717,9 @@ async function init(){
     e.currentTarget.setAttribute("aria-pressed",String(state.favOnly));
     renderGrid();
   };
-  $("#viewGrid").onclick=()=>{ state.view="grid"; $("#viewGrid").classList.add("active"); $("#viewMap").classList.remove("active"); renderGrid(); };
-  $("#viewMap").onclick=()=>{ state.view="map"; $("#viewMap").classList.add("active"); $("#viewGrid").classList.remove("active"); renderGrid(); };
+  const setView=v=>{ state.view=v; $("#viewGrid").classList.toggle("active",v==="grid"); $("#viewMap").classList.toggle("active",v==="map"); renderGrid(); };
+  $("#viewGrid").onclick=()=>{ if(state.view==="map" && requestCloseLayer("map")) return; setView("grid"); };
+  $("#viewMap").onclick=()=>{ if(state.view!=="map"){ pushLayer("map", ()=>setView("grid")); setView("map"); } };
   $("#mapZoomIn").onclick=()=>{ state.mapZoom=Math.min(4,state.mapZoom*1.4); renderGrid(); };
   $("#mapZoomOut").onclick=()=>{ state.mapZoom=Math.max(1,state.mapZoom/1.4); renderGrid(); };
   $("#resetFilters").onclick=()=>{
@@ -683,7 +728,6 @@ async function init(){
     renderAll(); updateHero();
   };
   $("#detail").addEventListener("click",e=>{ if(e.target.id==="detail") closeDetail(); });
-  document.addEventListener("keydown",e=>{ if(e.key==="Escape") closeDetail(); });
 
   $("#planBuild").onclick=buildPlan;
   $("#planSave").onclick=()=>{
@@ -722,7 +766,10 @@ async function init(){
     navigator.serviceWorker.register("sw.js").catch(()=>{});
   }
   const m=location.hash.match(/#\/place\/(.+)/);
-  if(m) openDetail(decodeURIComponent(m[1]));
+  if(m){ /* رابط عميق: الرئيسية أسفل الطبقة حتى يرجع لها زر الهاتف لا يخرج */
+    try{ history.replaceState(null,"",location.pathname+location.search); }catch(e){}
+    openDetail(decodeURIComponent(m[1]));
+  }
 }
 function locate(fromSort){
   if(!navigator.geolocation){ toast(t("geoUnsupported")); return; }

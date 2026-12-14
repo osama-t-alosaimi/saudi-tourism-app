@@ -25,7 +25,7 @@ const assert = require("assert");
   // اختيار منطقة القصيم
   [...doc.querySelectorAll(".region-pill")].find(b => b.dataset.region === "القصيم").click();
   await wait(300);
-  assert.strictEqual(cards(), 5, "Qassim cards " + cards());
+  assert.strictEqual(cards(), 11, "Qassim cards " + cards());
   assert(!doc.querySelector("#regionCard").classList.contains("hidden"), "region card visible");
   assert(doc.querySelector("#regionCard").textContent.includes("بريدة"), "region capital");
 

@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 6,
   "files": [
     {
       "path": "index.html",
@@ -8,8 +8,8 @@
     },
     {
       "path": "privacy.html",
-      "sha256": "5a230ff297393692d2df0c04754521c69dc18340d3d51087f834fa9731e3eb31",
-      "bytes": 12474
+      "sha256": "2a81ad4319671c2e6db59f6bb752c67020ca04aad03a1cb98e079d2023f2076a",
+      "bytes": 13098
     },
     {
       "path": "manifest.webmanifest",
@@ -18,7 +18,7 @@
     },
     {
       "path": "sw.js",
-      "sha256": "6a3ac3d855c7e3d4eca1ba45ba57e2efebd1a90f73ab08e967e55afe905ad02c",
+      "sha256": "a01a902d27fbf0fbe86a84738d2680a6c0da4485aac6e20182f8b260e033e3f6",
       "bytes": 1560
     },
     {
@@ -33,18 +33,18 @@
     },
     {
       "path": "js/app.js",
-      "sha256": "e813a7328c0e834eec7b99bc746c8e82144d078430b8ad835d02abcc64800be2",
-      "bytes": 49472
+      "sha256": "3f0449c231bb5c5632b48b720c1c9589365d81737df98246166c2c253251a4d3",
+      "bytes": 51702
     },
     {
       "path": "js/auth.js",
-      "sha256": "ee0e9e368d731d9e5b95d3e53207baa658679ccecc2992de14730259be568a5f",
-      "bytes": 16962
+      "sha256": "4260721e8c1301fbd5fd006e9f1b364aac62fdfb38eb24e75f6ebd4212015b40",
+      "bytes": 17319
     },
     {
       "path": "js/config.js",
-      "sha256": "31bb61d7bed3fa9f825dcf42daff1ad252a5c3e260133f64935fdcaf30ae64b3",
-      "bytes": 1409
+      "sha256": "f51f9078ec8ab40894fd0e29b0cc66ffc8bba8abeb9edc61413e3b6948b30237",
+      "bytes": 1495
     },
     {
       "path": "data/places.json",

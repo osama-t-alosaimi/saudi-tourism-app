@@ -1,7 +1,7 @@
 /* اختبار منطق تسجيل الدخول (js/auth.js) دون مشروع Supabase حقيقي:
    - دون إعداد: غير مفعّل، ولا أي طلب شبكة، ولا ادعاء نجاح.
    - بإعداد وهمي + fetch محاكى: إرسال رمز، تأكيد، حفظ جلسة، تجديد، خروج، رابط دخول.
-   ملاحظة صادقة: هذا لا يختبر دخولاً فعلياً؛ ذلك يحتاج مشروع rahhal-saudi. */
+   ملاحظة صادقة: هذا لا يرسل رمزاً ولا يختبر دخولاً حياً؛ الاختبار الحي بعد النشر. */
 const fs = require("fs"), vm = require("vm"), assert = require("assert");
 const read = f => fs.readFileSync(__dirname + "/../" + f, "utf8");
 
@@ -38,7 +38,14 @@ const jsonRes = (data, ok = true, status = 200) => ({ ok, status, json: async ()
     assert(STRINGS[l.code][k], `missing ${k} in ${l.code}`);
   console.log("auth i18n keys:", keys.length, "x", LANGS.length, "langs OK");
 
+  /* الإعداد الحقيقي مفعّل في v1.5.3 (مشروع rahhal-saudi، مفتاح publishable) */
+  assert.strictEqual(auth.isConfigured(), true, "rahhal-saudi config present");
+  assert(/^https:\/\/[a-z0-9]+\.supabase\.co$/.test(sandbox.RAHHAL_CONFIG.SUPABASE_URL));
+  assert(sandbox.RAHHAL_CONFIG.SUPABASE_ANON_KEY.startsWith("sb_publishable_"), "publishable key only");
+  console.log("configured: rahhal-saudi publishable config OK");
+
   /* دون إعداد: صادق ولا شبكة */
+  sandbox.RAHHAL_CONFIG.SUPABASE_URL = ""; sandbox.RAHHAL_CONFIG.SUPABASE_ANON_KEY = "";
   assert.strictEqual(auth.isConfigured(), false, "empty config = not configured");
   await assert.rejects(() => auth.sendOtp("a@b.com"), /not-configured/);
   await assert.rejects(() => auth.verifyOtp("a@b.com", "123456"), /not-configured/);

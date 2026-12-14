@@ -8,6 +8,7 @@ import android.net.Uri;
 import android.os.Bundle;
 import android.view.ViewGroup;
 import android.webkit.GeolocationPermissions;
+import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
@@ -289,11 +290,18 @@ public class MainActivity extends Activity {
 
     @Override
     public void onBackPressed() {
-        if (webView != null && webView.canGoBack()) {
-            webView.goBack();
-        } else {
-            super.onBackPressed();
-        }
+        if (webView == null) { super.onBackPressed(); return; }
+        /* أولاً اسأل التطبيق: إن كانت طبقة مفتوحة (تفاصيل/دخول/لغة/تبويب/خريطة)
+           يغلقها ويرجع خطوة؛ الخروج فقط من الرئيسية دون أي طبقة. */
+        webView.evaluateJavascript(
+            "(window.__rahhalBack && window.__rahhalBack()) ? '1' : '0'",
+            new ValueCallback<String>() {
+                @Override public void onReceiveValue(String value) {
+                    if ("\"1\"".equals(value)) return;
+                    if (webView.canGoBack()) webView.goBack();
+                    else MainActivity.super.onBackPressed();
+                }
+            });
     }
 
     @Override

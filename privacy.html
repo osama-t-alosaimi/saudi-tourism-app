@@ -32,8 +32,8 @@ a{color:#0a6b63}.en{direction:ltr;text-align:left}
 <li>لا نصل إلى جهات اتصالك أو صورك أو ملفاتك أو ميكروفونك.</li>
 </ul>
 
-<h2>تسجيل الدخول الاختياري (قيد التجهيز)</h2>
-<p>نجهّز تسجيل دخول اختيارياً بالبريد الإلكتروني (رمز أو رابط دخول، دون كلمة مرور). <strong>حتى يُفعَّل، لا يُرسل بريدك إلى أي جهة ولا يُنشأ أي حساب.</strong> عند التفعيل، وإن اخترت الدخول بنفسك: يُحفظ بريدك — والاسم الذي تكتبه اختيارياً — لدى خدمة <strong>Supabase</strong> (مزود قاعدة البيانات والمصادقة) لغرض تسجيل الدخول وإرسال رمز/رابط الدخول فقط، ولا يُستخدم للإعلانات ولا يُباع ولا يُشارك لأغراض تسويقية. تُحفظ جلسة دخولك على جهازك، وتسجيل الخروج يحذفها منه. تبقى المفضلة والتعليقات على جهازك كما هي في هذا الإصدار ما لم نعلن تغييراً مستقبلياً هنا وداخل التطبيق قبل تفعيله. يمكنك طلب حذف حسابك وبريدك في أي وقت بمراسلتنا على بريد التواصل أدناه، وسنحذفهما من Supabase.</p>
+<h2>تسجيل الدخول الاختياري</h2>
+<p>تسجيل الدخول مفعّل واختياري تماماً بالبريد الإلكتروني (رمز دخول أو رابط، دون كلمة مرور)، ويصلك الرمز برسالة من «رحّال السعودية» عبر خدمة Brevo للبريد. إن لم تختر الدخول، لا يُرسل بريدك إلى أي جهة ولا يُنشأ أي حساب. وإن اخترت الدخول بنفسك: يُحفظ بريدك — والاسم الذي تكتبه اختيارياً — لدى خدمة <strong>Supabase</strong> (مزود قاعدة البيانات والمصادقة) لغرض تسجيل الدخول وإرسال رمز/رابط الدخول فقط، ولا يُستخدم للإعلانات ولا يُباع ولا يُشارك لأغراض تسويقية. تُحفظ جلسة دخولك على جهازك، وتسجيل الخروج يحذفها منه. تبقى المفضلة والتعليقات على جهازك كما هي في هذا الإصدار ما لم نعلن تغييراً مستقبلياً هنا وداخل التطبيق قبل تفعيله. يمكنك طلب حذف حسابك وبريدك في أي وقت بمراسلتنا على بريد التواصل أدناه، وسنحذفهما من Supabase.</p>
 
 <h2>الموقع الجغرافي (اختياري)</h2>
 <p>عند ضغطك زر «موقعي» فقط، يطلب التطبيق إذن الموقع لحساب المسافات وترتيب المعالم والفنادق من الأقرب إليك. يُعالج موقعك على جهازك فقط، ولا يُرسل إلى المطور ولا يُحفظ على أي خادم. يمكنك رفض الإذن واستخدام التطبيق كاملاً بدونه، ويمكنك إلغاؤه في أي وقت من إعدادات جهازك.</p>
@@ -45,6 +45,7 @@ a{color:#0a6b63}.en{direction:ltr;text-align:left}
 <ul>
 <li><strong>صور المعالم:</strong> تُحمّل من Wikimedia Commons؛ يصل خادمها عنوان IP الخاص باتصالك كما في أي طلب ويب، وفق سياسة خصوصية Wikimedia.</li>
 <li><strong>تحديثات المحتوى:</strong> تتحقق نسخة أندرويد من وجود تحديث لمحتوى التطبيق وواجهته عبر مرآة jsDelivr لمستودع GitHub العام للمشروع، وتنزّله بعد التحقق من بصمته. لا تُرسل مع هذا الطلب أي بيانات شخصية عدا ما يلزم لأي طلب ويب (مثل عنوان IP).</li>
+<li><strong>تسجيل الدخول الاختياري:</strong> عند اختيارك الدخول فقط، يتصل التطبيق بخدمة Supabase للمصادقة، وتُرسل رسالة رمز الدخول عبر Brevo باسم «رحّال السعودية».</li>
 <li><strong>رمز QR للمشاركة</strong> في نسخة الويب يُولّد عبر خدمة qrserver.com ويُرسل إليها رابط التطبيق العام فقط.</li>
 <li><strong>روابط خارجية:</strong> أزرار الموقع والاتجاهات تفتح خرائط Google، وأزرار الفنادق تفتح مواقعها الرسمية؛ تخضع تلك الخدمات لسياسات خصوصيتها. لا نرسل إليها موقعك؛ نرسل إحداثيات المكان الذي اخترته فقط.</li>
 </ul>
@@ -74,8 +75,8 @@ a{color:#0a6b63}.en{direction:ltr;text-align:left}
 <li>No access to your contacts, photos, files, or microphone.</li>
 </ul>
 
-<h2>Optional sign-in (being prepared)</h2>
-<p>We are preparing optional email sign-in (a sign-in code or link, no password). <strong>Until it is enabled, your email is not sent anywhere and no account is created.</strong> Once enabled, if you choose to sign in: your email — and the name you optionally enter — is stored with <strong>Supabase</strong> (our database and authentication provider) solely to sign you in and send your sign-in code/link. It is never used for advertising, sold, or shared for marketing. Your session is stored on your device, and signing out removes it. Favorites and comments remain on your device in this release unless we announce a future change here and in the app before enabling it. You may request deletion of your account and email at any time via the contact email below, and we will delete them from Supabase.</p>
+<h2>Optional sign-in</h2>
+<p>Sign-in is enabled and entirely optional, using email only (a sign-in code or link, no password); the code arrives in a message from “Rahhal Saudi” sent via the Brevo email service. If you do not choose to sign in, your email is not sent anywhere and no account is created. If you do choose to sign in: your email — and the name you optionally enter — is stored with <strong>Supabase</strong> (our database and authentication provider) solely to sign you in and send your sign-in code/link. It is never used for advertising, sold, or shared for marketing. Your session is stored on your device, and signing out removes it. Favorites and comments remain on your device in this release unless we announce a future change here and in the app before enabling it. You may request deletion of your account and email at any time via the contact email below, and we will delete them from Supabase.</p>
 
 <h2>Location (optional)</h2>
 <p>Only when you tap “My location” does the app request location permission, to calculate distances and sort landmarks and hotels nearest-first. Your location is processed on your device only; it is never sent to the developer or stored on any server. You may decline and use the full app without it, and revoke it anytime in device settings.</p>
@@ -87,6 +88,7 @@ a{color:#0a6b63}.en{direction:ltr;text-align:left}
 <ul>
 <li><strong>Landmark photos</strong> load from Wikimedia Commons; its servers receive your connection's IP address as with any web request, under Wikimedia's privacy policy.</li>
 <li><strong>Content updates:</strong> the Android version checks for app content/interface updates via the jsDelivr mirror of the project's public GitHub repository and downloads them after checksum verification. No personal data is sent beyond what any web request requires (such as IP address).</li>
+<li><strong>Optional sign-in:</strong> only when you choose to sign in, the app contacts Supabase for authentication, and the sign-in code message is sent via Brevo under the name “Rahhal Saudi”.</li>
 <li><strong>Share QR code</strong> on the web version is generated via qrserver.com, which receives only the app's public URL.</li>
 <li><strong>External links:</strong> location/directions buttons open Google Maps and hotel buttons open official hotel sites, governed by their own privacy policies. We do not send them your location; only the coordinates of the place you chose.</li>
 </ul>
